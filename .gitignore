@@ -5,3 +5,5 @@ tools/.elev_cache.json
 tools/.terrain_done.json
 data/tours_javaslat.json
 tools/.dem/
+tools/.auto_done.json
+results/

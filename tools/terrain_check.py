@@ -309,5 +309,5 @@ if __name__ == "__main__":
         print("\nLeallitva. Ujrainditaskor ott folytatja.")
     except Exception as e:
         print("Hiba:", e)
-    if os.name == "nt":
+    if os.name == "nt" and not os.environ.get("AUTO"):
         input("\nNyomj Entert a bezarashoz...")

@@ -244,5 +244,5 @@ if __name__ == "__main__":
     except Exception:
         import traceback
         traceback.print_exc()
-    if os.name == "nt":
+    if os.name == "nt" and not os.environ.get("AUTO"):
         input("\nNyomj Entert a bezarashoz...")
