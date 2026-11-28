@@ -136,7 +136,7 @@ def seg_cost(a, b, alt):
     return blocked, cost
 
 
-def cleanup(coords, snap, alt):
+def cleanup(coords, snap, shape, alt):
     """A felesleges (a program altal betett) igazito pontok elhagyasa: ami nem javit erdemben a meredeksegen, vagy hegyes kiszogelest / hajtut csinal."""
     keep = list(range(len(coords)))
     changed = True
@@ -147,15 +147,18 @@ def cleanup(coords, snap, alt):
         k = 1
         while k < len(keep) - 1:
             i = keep[k]
-            if not snap[i]:
+            if not (snap[i] or shape[i]):
                 k += 1
                 continue
             a, q, b = coords[keep[k - 1]], coords[i], coords[keep[k + 1]]
+            t = f.turn(a, q, b)
+            if not snap[i] and t <= 120:           # a rajzolt "~" pontot csak hajtu eseten hagyjuk el
+                k += 1
+                continue
             bl, c_ab = f.retry(seg_cost, a, b, alt)
             if bl:
                 k += 1
                 continue
-            t = f.turn(a, q, b)
             _, c1 = f.retry(seg_cost, a, q, alt)
             _, c2 = f.retry(seg_cost, q, b, alt)
             if t > 110 or c_ab <= (c1 + c2) * (1.0 + CLEANUP):
@@ -213,7 +216,28 @@ def main():
                     coords.append((pts[k + 1][1], pts[k + 1][2]))
                     snapf.append(False)
                 before = len(newpts)
-                keep = f.retry(cleanup, coords, snapf, alt)
+                shapef = [isinstance(p, list) and str(p[0]).startswith("~") for p in newpts]
+                keep = f.retry(cleanup, coords, snapf, shapef, alt)
+                # megnevezett pont, amely hajtut csinal: a latnivalo a helyen marad (tour "pois"), az utvonal csak elhalad mellette
+                moved = []
+                chg = True
+                while chg:
+                    chg = False
+                    for k in range(1, len(keep) - 1):
+                        i = keep[k]
+                        p = newpts[i]
+                        if isinstance(p, list) and not str(p[0]).startswith("~") and f.turn(coords[keep[k - 1]], coords[i], coords[keep[k + 1]]) > 120:
+                            bl, _ = f.retry(seg_cost, coords[keep[k - 1]], coords[keep[k + 1]], alt)
+                            if not bl:
+                                moved.append((p[0], p[1], p[2]))
+                                del keep[k]
+                                chg = True
+                                break
+                for nm, la0, lo0 in moved:
+                    pl = out["tours"][ti].setdefault("pois", [])
+                    if not any(x[0] == nm for x in pl):
+                        pl.append([nm, la0, lo0])
+                    notes.append("%s: hajtut csinalt -> latnivalokent a helyen marad, az utvonal elhalad mellette" % nm)
                 newpts = [newpts[i] for i in keep]
                 if before != len(newpts):
                     notes.append("felesleges igazito pont elhagyva: %d -> %d pont" % (before, len(newpts)))
