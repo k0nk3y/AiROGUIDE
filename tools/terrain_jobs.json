@@ -15,6 +15,13 @@
     "bagan/mid",
     "machu-picchu/full"
    ]
+  },
+  {
+   "id": "map-machu-1",
+   "cmd": [
+    "terrain_map.py",
+    "machu-picchu/full"
+   ]
   }
  ]
 }
