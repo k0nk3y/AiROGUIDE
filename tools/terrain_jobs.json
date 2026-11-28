@@ -53,6 +53,16 @@
    "env": {
     "ONLY_NAMED": "1"
    }
+  },
+  {
+   "id": "route-machu-4-named",
+   "cmd": [
+    "terrain_route.py",
+    "machu-picchu/full"
+   ],
+   "env": {
+    "ONLY_NAMED": "1"
+   }
   }
  ]
 }

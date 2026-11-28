@@ -32,6 +32,7 @@ ROK = float(os.environ.get("ROK", 300))
 MARGIN = float(os.environ.get("MARGIN", 10))
 CLEAR = tc.CLEAR
 MAXN = 700
+SMOOTH = float(os.environ.get("SMOOTH", 1.35))      # a leegyszerusitett szakasz legfeljebb ennyiszer lehet dragabb (meredekseg-koltseg) a racs-utnal
 
 
 class Grid:
@@ -151,7 +152,7 @@ class Grid:
             j = len(path) - 1
             while j > i + 1:
                 ok, c = self.seg_ok(path[i], path[j])
-                if ok and c <= (cum[j] - cum[i]) * 1.15 + 0.2:
+                if ok and c <= (cum[j] - cum[i]) * SMOOTH + 0.4:
                     break
                 j -= 1
             out.append(path[j])
