@@ -35,10 +35,47 @@ def sh(args, cwd=None, env=None, check=False):
 
 def remote_url():
     r = sh(["git", "config", "--get", "remote.origin.url"])
-    return r.stdout.strip() or "https://github.com/k0nk3y/airoguide"
+    return r.stdout.strip() or "https://github.com/k0nk3y/AiROGUIDE"
+
+
+REPO = "k0nk3y/AiROGUIDE"
+SYNC = ["tools/terrain_auto.py", "tools/terrain_auto.bat", "tools/terrain_fix.py", "tools/terrain_snap.py", "tools/terrain_check.py", "tools/terrain_jobs.json", "data/tours.json"]
+
+
+def raw_update():
+    """Nem git-mappa (a program ZIP-bol kicsomagolt mappaja): a legujabb eszkozoket es a tours.json-t a GitHubrol toltjuk le (ugyanonnan, ahonnan a program frissul)."""
+    import re
+    import urllib.request
+    ref = "main"
+    try:
+        rq = urllib.request.Request("https://api.github.com/repos/%s/commits/main" % REPO, headers={"User-Agent": "terrain-auto", "Accept": "application/vnd.github.sha"})
+        h = urllib.request.urlopen(rq, timeout=10).read().decode("ascii", "ignore").strip()
+        if re.fullmatch(r"[0-9a-f]{40}", h):
+            ref = h
+    except Exception:
+        pass
+    changed = False
+    for name in SYNC:
+        try:
+            rq = urllib.request.Request("https://raw.githubusercontent.com/%s/%s/%s" % (REPO, ref, name), headers={"User-Agent": "terrain-auto", "Cache-Control": "no-cache"})
+            data = urllib.request.urlopen(rq, timeout=60).read()
+        except Exception as e:
+            print("Letoltes sikertelen: %s (%s)" % (name, e))
+            continue
+        p = os.path.join(ROOT, *name.split("/"))
+        old = open(p, "rb").read() if os.path.exists(p) else None
+        if old != data:
+            os.makedirs(os.path.dirname(p), exist_ok=True)
+            open(p, "wb").write(data)
+            print("frissitve:", name)
+            if name.startswith("tools/") and name.endswith(".py"):
+                changed = True
+    return changed
 
 
 def pull():
+    if not os.path.isdir(os.path.join(ROOT, ".git")):
+        return raw_update()
     r = sh(["git", "pull", "--ff-only"])
     out = (r.stdout + r.stderr).strip()
     print("git pull:", out.splitlines()[-1] if out else "ok")
