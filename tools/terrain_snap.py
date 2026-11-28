@@ -112,6 +112,60 @@ def snap_leg(a, b, alt):
     return [grid[(round(u / step), round(v / CELL))] for u, v in simp[1:-1]]
 
 
+CLEANUP = float(os.environ.get("CLEANUP", 0.25))     # az igazito pont elhagyhato, ha az egyenes szakasz legfeljebb ennyivel (25%) "dragabb" a meredeksegi koltseg szerint
+
+
+def seg_cost(a, b, alt):
+    """(tiltott-e, meredekseg-koltseg) az a -> b egyenes szakaszra (0,5 km-es mintak)."""
+    L = max(0.01, tc.hav(a[0], a[1], b[0], b[1]))
+    n = max(1, int(L / 0.5))
+    d = 0.4 / 111.0
+    probe = []
+    for i in range(n + 1):
+        la, lo = a[0] + (b[0] - a[0]) * i / n, a[1] + (b[1] - a[1]) * i / n
+        dl = d / max(0.2, math.cos(math.radians(la)))
+        probe += [(la, lo), (la + d, lo), (la - d, lo), (la, lo + dl), (la, lo - dl)]
+    el = tc.elev_fetch(probe)
+    blocked, cost = False, 0.0
+    for i in range(n + 1):
+        e0, eN, eS, eE, eW = el[5 * i:5 * i + 5]
+        if max(e0, eN, eS, eE, eW) + CLEAR > alt:
+            blocked = True
+        st = math.hypot((eE - eW) / 0.8, (eN - eS) / 0.8)
+        cost += (L / n) * (1.0 + PEN * max(0.0, st - SLOPE_OK) / SLOPE_STEEP)
+    return blocked, cost
+
+
+def cleanup(coords, snap, alt):
+    """A felesleges (a program altal betett) igazito pontok elhagyasa: ami nem javit erdemben a meredeksegen, vagy hegyes kiszogelest / hajtut csinal."""
+    keep = list(range(len(coords)))
+    changed = True
+    rounds = 0
+    while changed and rounds < 6:
+        changed = False
+        rounds += 1
+        k = 1
+        while k < len(keep) - 1:
+            i = keep[k]
+            if not snap[i]:
+                k += 1
+                continue
+            a, q, b = coords[keep[k - 1]], coords[i], coords[keep[k + 1]]
+            bl, c_ab = f.retry(seg_cost, a, b, alt)
+            if bl:
+                k += 1
+                continue
+            t = f.turn(a, q, b)
+            _, c1 = f.retry(seg_cost, a, q, alt)
+            _, c2 = f.retry(seg_cost, q, b, alt)
+            if t > 110 or c_ab <= (c1 + c2) * (1.0 + CLEANUP):
+                del keep[k]
+                changed = True
+            else:
+                k += 1
+    return keep
+
+
 def main():
     only = set(x for x in sys.argv[1:] if not x.startswith("-"))
     if os.path.exists(tc.CACHE):
@@ -143,6 +197,7 @@ def main():
                     continue
                 alt = float(v["alt_ft"])
                 newpts, notes = [v["pts"][0]], []
+                coords, snapf = [(pts[0][1], pts[0][2])], [False]
                 for k in range(len(pts) - 1):
                     a, b = pts[k], pts[k + 1]
                     via = f.retry(snap_leg, (a[1], a[2]), (b[1], b[2]), alt)
@@ -152,7 +207,16 @@ def main():
                         notes.append("%s -> %s: %d igazito pont" % (a[0], b[0], len(via)))
                         for la, lo in via:
                             newpts.append(["~", round(la, 4), round(lo, 4)])
+                            coords.append((la, lo))
+                            snapf.append(True)
                     newpts.append(v["pts"][k + 1])
+                    coords.append((pts[k + 1][1], pts[k + 1][2]))
+                    snapf.append(False)
+                before = len(newpts)
+                keep = f.retry(cleanup, coords, snapf, alt)
+                newpts = [newpts[i] for i in keep]
+                if before != len(newpts):
+                    notes.append("felesleges igazito pont elhagyva: %d -> %d pont" % (before, len(newpts)))
                 out["tours"][ti]["variants"][vi]["pts"] = newpts
                 rep.append((t["id"], v["id"], notes))
                 print("%s/%s" % (t["id"], v["id"]))
