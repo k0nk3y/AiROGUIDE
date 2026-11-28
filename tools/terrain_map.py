@@ -11,7 +11,7 @@ Magenta vonal = a tura utvonala, feher pont = latnivalo, sarga csillag = repter
 
 Hasznalat:  py tools\\terrain_map.py tura/valtozat [...]   (pl. machu-picchu/full)
 Kimenet: data/terrain_map/<tura>__<valtozat>.png + .txt (meretek, lepték, a medence merete)
-Beallitasok (kornyezeti valtozo): MAPCELL (alap 0.5 km), WALL (alap 450 ft/km), MARGIN (alap 8 km), PX (alap 3 px/cella), CLEAR (alap 500 ft)."""
+Beallitasok (kornyezeti valtozo): MAPCELL (alap 0.5 km), WALL (alap 450,800,1200 ft/km - mindegyikbol kulon kep), MARGIN (alap 8 km), PX (alap 3 px/cella), CLEAR (alap 500 ft)."""
 import os
 import sys
 import gzip
@@ -25,7 +25,8 @@ import terrain_check as tc
 
 ROOT = tc.ROOT
 MAPCELL = float(os.environ.get("MAPCELL", 0.5))
-WALL = float(os.environ.get("WALL", 450))
+WALLS = [float(x) for x in os.environ.get("WALL", "450,800,1200").split(",")]
+WALL = WALLS[0]
 MARGIN = float(os.environ.get("MARGIN", 8))
 PX = int(os.environ.get("PX", 3))
 CLEAR = tc.CLEAR
@@ -76,7 +77,7 @@ def dot(img, w, h, c, col, r=4):
                     img[yy][xx] = col
 
 
-def make(t, v, ap, alt_override=None):
+def make(t, v, ap, alt_override=None, WALL=WALL):
     pts, names = [], []
     for p in v["pts"]:
         if isinstance(p, str):
@@ -183,7 +184,7 @@ def make(t, v, ap, alt_override=None):
                 img[y][x] = c
     base = os.path.join(ROOT, "data", "terrain_map")
     os.makedirs(base, exist_ok=True)
-    name = "%s__%s" % (t["id"], v["id"])
+    name = "%s__%s__fal%d" % (t["id"], v["id"], WALL)
     png(os.path.join(base, name + ".png"), w, h, [[c for px_ in r for c in px_] for r in img])
     nb = sum(1 for y in range(H) for x in range(W) if reach[y][x])
     ntot = W * H
@@ -210,8 +211,9 @@ def main():
             if sel and ("%s/%s" % (t["id"], v["id"])) not in sel and t["id"] not in sel:
                 continue
             print("%s/%s" % (t["id"], v["id"]))
-            if make(t, v, ap):
-                n += 1
+            for wl in WALLS:
+                if make(t, v, ap, WALL=wl):
+                    n += 1
     print("\nKESZ. %d terkep." % n)
 
 
