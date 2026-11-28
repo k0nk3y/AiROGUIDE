@@ -29,6 +29,13 @@
     "terrain_map.py",
     "machu-picchu/full"
    ]
+  },
+  {
+   "id": "route-machu-1",
+   "cmd": [
+    "terrain_route.py",
+    "machu-picchu/full"
+   ]
   }
  ]
 }

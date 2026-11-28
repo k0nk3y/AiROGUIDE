@@ -77,7 +77,7 @@ def dot(img, w, h, c, col, r=4):
                     img[yy][xx] = col
 
 
-def make(t, v, ap, alt_override=None, WALL=WALL):
+def make(t, v, ap, alt_override=None, WALL=WALL, suffix=""):
     pts, names = [], []
     for p in v["pts"]:
         if isinstance(p, str):
@@ -184,7 +184,7 @@ def make(t, v, ap, alt_override=None, WALL=WALL):
                 img[y][x] = c
     base = os.path.join(ROOT, "data", "terrain_map")
     os.makedirs(base, exist_ok=True)
-    name = "%s__%s__fal%d" % (t["id"], v["id"], WALL)
+    name = "%s__%s__%s" % (t["id"], v["id"], suffix) if suffix else "%s__%s__fal%d" % (t["id"], v["id"], WALL)
     png(os.path.join(base, name + ".png"), w, h, [[c for px_ in r for c in px_] for r in img])
     nb = sum(1 for y in range(H) for x in range(W) if reach[y][x])
     ntot = W * H

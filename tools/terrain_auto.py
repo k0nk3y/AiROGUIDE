@@ -39,7 +39,7 @@ def remote_url():
 
 
 REPO = "k0nk3y/AiROGUIDE"
-SYNC = ["tools/terrain_auto.py", "tools/terrain_auto.bat", "tools/terrain_fix.py", "tools/terrain_snap.py", "tools/terrain_map.py", "tools/terrain_check.py", "tools/terrain_jobs.json", "data/tours.json"]
+SYNC = ["tools/terrain_auto.py", "tools/terrain_auto.bat", "tools/terrain_fix.py", "tools/terrain_snap.py", "tools/terrain_map.py", "tools/terrain_route.py", "tools/terrain_check.py", "tools/terrain_jobs.json", "data/tours.json"]
 
 
 def raw_update():
