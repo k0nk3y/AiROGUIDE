@@ -99,3 +99,12 @@
 - [ ] stol-jumla/loop
 - [ ] pokhara-annapurna/loop
 - [ ] mccarthy/wrangell
+
+## Állapot (2026-11-28, v733) – terep-eszközök, innen folytatjuk
+
+- Machu Picchu/full és Bagan/mid: a felhasználó rajza szerint (v733 / v731), kész, vizuálisan jóváhagyásra vár. A Cuzco–Sacsayhuamán visszaút rossz (gerinceken át), újrarajzolandó vagy automatikus útvonallal cserélendő.
+- Döntés: túránként kézi átnézés nem fenntartható → a felhasználó rajzol, a rendszer a terepre igazítja (terrain_snap); a rajzolatlan túrákra automatikus javaslat (terrain_route).
+- Új eszközök (tools/, a terrain_auto.bat futtatja, eredmény: branch terrain-results, results/<job>/):
+  - terrain_map.py: repülhetőségi térkép (PNG): reptér szintjéhez viszonyított színezés, fal (meredek lejtő, ft/km küszöbök 450/800/1200), elérhető "medence". Machu: 800 ft/km-nél 24%, 1200-nál 50%.
+  - terrain_route.py: A* a medencén belül a megnevezett pontok között, látási-vonalas egyszerűsítés, látnivaló pontos helyen marad (falon belül: ~ nézőpont + pois). Csak megnevezett pontokkal tiszta (193 pont, SMOOTH-ot csökkentettük), rajzolt ~ pontokkal 536 pont hurkokkal → rajzoltra terrain_snap marad.
+- Következő lépések: route-machu-4-named eredménye (pontszám), terrain_route szélesebb körű futtatása rajzolatlan túrákra (jelöltek: a 35 hajtűs pár), eredmény átvétele csak jóváhagyással; nagy csúcsos túrák döntése; 1.2.1 kiadás előkészítés.
