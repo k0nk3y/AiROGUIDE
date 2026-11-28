@@ -181,6 +181,8 @@ def run(t, v, ap):
         if g.free(c):
             wp.append((q[0], c, q, True))
         else:
+            if not q[3]:
+                continue          # a falba eso rajzolt "~" pont kimarad (a keresett ut ugyis a szabad terepen megy)
             n = g.nearest_free(c)
             if n is None:
                 print("   !! %s kornyeken nincs szabad cella - kihagyva" % q[0])
@@ -188,6 +190,13 @@ def run(t, v, ap):
             wp.append((q[0], n, q, False))
             if q[3] and not (isinstance(q[0], str) and q[0] in ap):
                 moved.append(q)
+    # egymashoz nagyon kozeli (< 1 km) "~" utpontok kozul csak az elso marad (ne legyen forgacs / kis hurok)
+    keep = []
+    for w in wp:
+        if keep and not w[2][3] and math.hypot((w[1][0] - keep[-1][1][0]) * g.dlo * g.kx, (w[1][1] - keep[-1][1][1]) * g.dla * g.ky) < 1.0:
+            continue
+        keep.append(w)
+    wp = keep
     out = []
     for k, (a, b) in enumerate(zip(wp, wp[1:])):
         if a[1] == b[1]:

@@ -36,6 +36,23 @@
     "terrain_route.py",
     "machu-picchu/full"
    ]
+  },
+  {
+   "id": "route-machu-2",
+   "cmd": [
+    "terrain_route.py",
+    "machu-picchu/full"
+   ]
+  },
+  {
+   "id": "route-machu-3-named",
+   "cmd": [
+    "terrain_route.py",
+    "machu-picchu/full"
+   ],
+   "env": {
+    "ONLY_NAMED": "1"
+   }
   }
  ]
 }
