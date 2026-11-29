@@ -241,6 +241,10 @@ def run(t, v, ap):
             continue
         ded.append(p)
     nv = dict(v)
+    nv["id"] = v["id"] + "-auto"
+    if v.get("label"):
+        nv["label"] = v["label"] + " (auto)"
+    nv.pop("drawn", None)
     nv["pts"] = ded
     nv["review"] = "Automatikus terepkovetes (terrain_route): fal > %d ft/km, a latnivalok pontos helyen." % RWALL
     nt = {"id": t["id"], "variants": [nv]}
@@ -273,6 +277,8 @@ def main():
             if sel and ("%s/%s" % (t["id"], v["id"])) not in sel and t["id"] not in sel:
                 continue
             print("%s/%s" % (t["id"], v["id"]))
+            if v["id"].endswith(("-auto", "-javitott")) or v.get("drawn"):
+                continue
             r = run(t, v, ap)
             if r:
                 res["tours"].append(r)
