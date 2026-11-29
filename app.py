@@ -6167,6 +6167,39 @@ html.nset .sg{overflow:hidden}
 html.nset .sg .sr{grid-template-columns:minmax(90px,130px) minmax(0,1fr)}
 html.nset .sg .tsw{flex-wrap:wrap;height:auto;max-width:100%;border-radius:16px}
 html.nset .sg .tsw button{height:auto;line-height:1.25;padding:6px 12px;white-space:normal}
+html.nset #set{--cf:"Barlow Condensed","Roboto Condensed","Arial Narrow",system-ui,sans-serif;--pc:rgba(10,16,26,.82);--pl:rgba(255,255,255,.1)}
+html.nset #stabs{background:var(--pc);border:1px solid var(--pl);border-radius:18px;padding:8px;gap:4px}
+html.nset #stabs button{display:flex;align-items:center;gap:12px;font-family:var(--cf);font-stretch:condensed;font-size:17px;font-weight:600;letter-spacing:.8px;min-height:46px;color:#d4deec}
+html.nset #stabs button.on{background:#eef3fa;color:#0b1322}
+html.nset #stabs button svg{flex:none;width:20px;height:20px}
+html.nset #stabs button .nsp{margin-left:auto;font:500 11px/1 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:0;padding:3px 7px;border-radius:999px;background:rgba(255,255,255,.09);color:#aebdd1}
+html.nset #stabs button.on .nsp{background:rgba(11,19,34,.12);color:#2b3d55}
+html.nset .nsq{display:flex;align-items:center;gap:10px;padding:0 12px;min-height:44px;margin:0 0 6px;border-radius:12px;background:rgba(255,255,255,.05);border:1px solid var(--pl)}
+html.nset .nsq input{flex:1;min-width:0;background:transparent;border:0;outline:0;box-shadow:none;color:#e8eef7;font-size:15px;padding:0;margin:0;height:auto}
+html.nset .nsq svg{flex:none;opacity:.7}
+html.nset #nshead{display:none}
+html.nset #nshead.on{display:flex;align-items:center;flex-wrap:wrap;gap:10px 12px;margin:0 0 14px 268px}
+html.nset #nshead .nt{font-family:var(--cf);font-stretch:condensed;font-weight:700;font-size:34px;letter-spacing:1px;text-transform:uppercase;line-height:1.1}
+html.nset #nshead .nc{font-family:var(--cf);font-stretch:condensed;font-weight:700;font-size:13px;letter-spacing:1.3px;text-transform:uppercase;padding:4px 10px;border-radius:7px;background:rgba(92,200,255,.12);border:1px solid rgba(92,200,255,.45);color:#8fd8ff}
+html.nset #nshead .nc.g{background:rgba(67,209,122,.16);border-color:rgba(67,209,122,.5);color:#7fe3a6}
+html.nset #nshead .nc.m{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.25);color:#aebdd1}
+html.nset #nshead .nb{margin-left:auto;display:flex;gap:10px}
+html.nset #nshead .nb button{font-family:var(--cf);font-stretch:condensed;font-weight:700;font-size:15px;letter-spacing:1.3px;text-transform:uppercase;min-height:44px;padding:0 20px;border-radius:12px;border:1px solid rgba(255,255,255,.22);background:transparent;color:#e8eef7;cursor:pointer;margin:0}
+html.nset #nshead .nb button.p{background:#5cc8ff;border-color:#5cc8ff;color:#07101c}
+html.nset .sg{background:var(--pc);border:1px solid var(--pl);border-radius:18px;padding:16px 20px 8px}
+html.nset .sg>.sh{font-family:var(--cf);font-stretch:condensed;font-weight:700;font-size:15px;letter-spacing:2px;color:#9fb0c6;margin:0 0 8px}
+html.nset .sg .sr{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;min-height:50px;padding:4px 0;border-top:1px solid rgba(255,255,255,.07);border-bottom:0;grid-template-columns:none}
+html.nset .sg .sr>span:first-child{color:#e8eef7;font-size:16px;font-weight:500;flex:0 1 auto}
+html.nset .sg .sr>div{margin-left:auto;justify-content:flex-end}
+html.nset .sg .sr:has(#vreset){display:none}
+html.nset .sg input[type=range]{accent-color:#5cc8ff;width:150px}
+html.nset .sg button,html.nset .sg select{min-height:38px;border-radius:10px}
+html.nset .sg .tsw button{font-family:var(--cf);font-stretch:condensed;font-weight:600;font-size:14px;letter-spacing:.8px}
+html.nset .nshide{display:none!important}
+html.nset .sg #vtest{display:none}
+html.nset .sg .sr>div{max-width:100%}
+html.nset .sg #vname{max-width:230px}
+html.nset #stabs button{white-space:nowrap;font-size:16px;gap:10px}
 html.nset .sg .nchk,html.nset .sg .nrow{max-width:100%;min-width:0;box-sizing:border-box}
 @media (max-width:900px){html.nset #stabs{float:none;width:auto;flex-direction:row;flex-wrap:wrap;margin-bottom:12px}html.nset .sp:not([style*="none"]){margin-left:0;grid-template-columns:1fr}}
 
@@ -7248,6 +7281,34 @@ function nsetApply(){var d=document.documentElement;d.classList[NSET?'add':'remo
   else if(!NSET&&w.length){Array.prototype.forEach.call(w,function(g){while(g.firstChild)sp.insertBefore(g.firstChild,g);sp.removeChild(g)})}});
  if($('uinset'))$('uinset').value=NSET?'1':'0'}
 if($('uinset')){$('uinset').onchange=function(){NSET=this.value==='1';try{localStorage.setItem('uiNset',NSET?'1':'0')}catch(e){}nsetApply()}}
+var NS_IC={hang:'M4 9v6h4l5 4V5L8 9H4zM16 8.5a5 5 0 010 7',meg:'M3 5h18v11H3zM8 20h8M12 16v4',utv:'M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01',mi:'M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z',har:'M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0',lang:'M12 3a9 9 0 100 18 9 9 0 000-18zM3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18'};
+function nsTab(){var b=document.querySelector('#stabs button.on');return b?b.getAttribute('data-t'):'hang'}
+function nsHead(){var h=$('nshead');if(!h)return;if(!NSET){h.className='';return}
+ var b=document.querySelector('#stabs button.on'),t=nsTab(),q=$('nsqi')&&$('nsqi').value.trim();
+ var ttl=q?'Találatok':(b?b.getAttribute('data-l'):''),ch='',bt='';
+ function c(x,k){ch+='<span class="nc '+(k||'')+'">'+x+'</span>'}
+ if(!q&&t==='hang'){var e=$('edgeon'),p=$('vplace');c(e&&e.checked?'Online hangok · be':'Online hangok · ki',e&&e.checked?'g':'m');if(p)c('Helye: '+p.options[p.selectedIndex].text);bt='<button type="button" id="nsrs">Visszaállítás</button><button type="button" class="p" id="nstry">▶ Kipróbálás</button>'}
+ h.innerHTML='<span class="nt">'+ttl+'</span>'+ch+'<span class="nb">'+bt+'</span>';h.className='on';
+ if($('nsrs'))$('nsrs').onclick=function(){$('vreset').click();setTimeout(nsHead,50)};if($('nstry'))$('nstry').onclick=function(){$('vtest').click()}}
+function nsSearch(){var q=$('nsqi').value.trim().toLowerCase(),sets=document.querySelectorAll('#set .sp');
+ document.querySelectorAll('#set .sr,#set .sg').forEach(function(e){e.classList.remove('nshide')});
+ if(!q){var b=document.querySelector('#stabs button.on');if(b)b.click();nsHead();return}
+ sets.forEach(function(sp){sp.style.display='block'});
+ document.querySelectorAll('#set .sr').forEach(function(r){if(r.textContent.toLowerCase().indexOf(q)<0&&!(r.querySelector('select')&&r.querySelector('select').textContent.toLowerCase().indexOf(q)>=0))r.classList.add('nshide')});
+ document.querySelectorAll('#set .sg').forEach(function(g){if(!g.querySelector('.sr:not(.nshide)'))g.classList.add('nshide')});nsHead()}
+function nsRail(){var st=$('stabs'),on=NSET;
+ st.querySelectorAll('.nsq,.nsi,.nsp').forEach(function(e){e.remove()});
+ if(!on)return;
+ var l=document.createElement('label');l.className='nsq';l.innerHTML='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8ea0b8" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="nsqi" type="text" placeholder="Beállítás keresése" aria-label="Beállítás keresése">';st.insertBefore(l,st.firstChild);
+ $('nsqi').oninput=nsSearch;
+ st.querySelectorAll('button[data-t]').forEach(function(b){var t=b.getAttribute('data-t');if(!b.getAttribute('data-l'))b.setAttribute('data-l',b.textContent.trim());
+  var sv=document.createElementNS('http://www.w3.org/2000/svg','svg');sv.setAttribute('class','nsi');sv.setAttribute('viewBox','0 0 24 24');sv.setAttribute('fill','none');sv.setAttribute('stroke','currentColor');sv.setAttribute('stroke-width','1.8');sv.setAttribute('stroke-linecap','round');sv.setAttribute('stroke-linejoin','round');var pa=document.createElementNS('http://www.w3.org/2000/svg','path');pa.setAttribute('d',NS_IC[t]||'');sv.appendChild(pa);b.insertBefore(sv,b.firstChild);
+  var sp=$('sp-'+t),n=document.createElement('span');n.className='nsp';n.textContent=sp?sp.querySelectorAll('.sr').length:'';b.appendChild(n)})}
+(function(){var st=$('stabs');if(!st)return;var h=document.createElement('div');h.id='nshead';st.parentNode.insertBefore(h,st.nextSibling);
+ st.addEventListener('click',function(){var q=$('nsqi');if(q&&q.value){q.value='';nsSearch()}setTimeout(nsHead,30)});
+ ['edgeon','vplace'].forEach(function(i){if($(i))$(i).addEventListener('change',function(){setTimeout(nsHead,30)})})})();
+setTimeout(function(){nsHead()},1200);setTimeout(function(){nsHead()},3500);
+var _nsa=nsetApply;nsetApply=function(){_nsa();nsRail();nsHead()};
 nsetApply();
 var bigMap=(function(){try{return localStorage.getItem('bigMap')==='1'}catch(e){return false}})(),dClosed=null;
 function bigApply(){document.body.classList[bigMap?'add':'remove']('bigmap');$('rbig').innerHTML=bigMap?'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg>':'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>';$('rbig').title=bigMap?'Kilépés a teljes képernyőből':'Teljes képernyő';setTimeout(drawRadar,30)}
