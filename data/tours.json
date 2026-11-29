@@ -11451,6 +11451,62 @@
      ]
     },
     {
+     "id": "short-auto",
+     "kind": "loop",
+     "kt": 100,
+     "alt_ft": 6000,
+     "stol": false,
+     "label": {
+      "en": "Cappadocia short (auto)",
+      "hu": "Kappadókia rövid (auto)",
+      "de": "Kappadokien kurz (auto)",
+      "es": "Capadocia corto (auto)",
+      "fr": "Cappadoce, version courte (auto)",
+      "it": "Cappadocia breve (auto)",
+      "pl": "Krótka pętla po Kapadocji (auto)",
+      "ru": "Короткий маршрут над Каппадокией (auto)",
+      "sk": "Kapadócia krátko (auto)",
+      "zh": "卡帕多奇亚短线 (auto)"
+     },
+     "desc": {
+      "en": "Short loop over Göreme, Uçhisar and the Love Valley.",
+      "hu": "Rövid kör Göreme, Uçhisar és a Szerelem-völgy felett.",
+      "de": "Kurze Runde über Göreme, Uçhisar und das Tal der Liebe.",
+      "es": "Circuito corto sobre Göreme, Uçhisar y el Valle del Amor.",
+      "fr": "Courte boucle au-dessus de Göreme, Uçhisar et la vallée de l'Amour.",
+      "it": "Breve giro su Göreme, Uçhisar e la Valle dell'Amore.",
+      "pl": "Krótka pętla nad Göreme, Uçhisar i Doliną Miłości.",
+      "ru": "Короткий круг над Гёреме, Учхисаром и Долиной любви.",
+      "sk": "Krátky okruh nad Göreme, Uçhisarom a Údolím lásky.",
+      "zh": "飞越格雷梅、于奇希萨尔和爱情谷的短途环线。"
+     },
+     "pts": [
+      "LTAZ",
+      [
+       "Uçhisar Castle",
+       38.6285,
+       34.804
+      ],
+      [
+       "Göreme",
+       38.6431,
+       34.8287
+      ],
+      [
+       "Ürgüp",
+       38.631,
+       34.912
+      ],
+      [
+       "Love Valley",
+       38.656,
+       34.831
+      ],
+      "LTAZ"
+     ],
+     "review": "Automatikus terepkovetes (terrain_route) – az eredeti mellett, valassz: eredeti / auto."
+    },
+    {
      "id": "full",
      "kind": "loop",
      "kt": 105,
@@ -11934,6 +11990,222 @@
       ],
       "LGIR"
      ]
+    },
+    {
+     "id": "short-auto",
+     "kind": "loop",
+     "kt": 100,
+     "alt_ft": 8500,
+     "stol": false,
+     "label": {
+      "en": "Crete short (auto)",
+      "hu": "Kréta rövid (auto)",
+      "de": "Kreta kurz (auto)",
+      "es": "Creta corto (auto)",
+      "fr": "Crète, version courte (auto)",
+      "it": "Creta breve (auto)",
+      "pl": "Krótka pętla po Krecie (auto)",
+      "ru": "Короткий маршрут над Критом (auto)",
+      "sk": "Kréta krátko (auto)",
+      "zh": "克里特短线 (auto)"
+     },
+     "desc": {
+      "en": "Short loop from Heraklion: Knossos, Mount Ida and the south coast at Matala.",
+      "hu": "Rövid kör Iráklióból: Knósszosz, az Ida-hegy és a déli part Matalánál.",
+      "de": "Kurze Runde ab Heraklion: Knossos, Ida-Gebirge und die Südküste bei Matala.",
+      "es": "Circuito corto desde Heraclión: Cnosos, el monte Ida y la costa sur en Matala.",
+      "fr": "Courte boucle au départ d'Héraklion : Cnossos, le mont Ida et la côte sud à Matala.",
+      "it": "Breve giro da Heraklion: Cnosso, il Monte Ida e la costa meridionale a Matala.",
+      "pl": "Krótka pętla z Heraklionu: Knossos, góra Ida i południowe wybrzeże przy Matali.",
+      "ru": "Короткий круг из Ираклиона: Кносс, гора Ида и южное побережье у Матали.",
+      "sk": "Krátky okruh z Herakliona: Knossos, hora Ida a južné pobrežie pri Matale.",
+      "zh": "从伊拉克利翁出发的短途环线：克诺索斯、伊达山和马塔拉的南海岸。"
+     },
+     "pts": [
+      "LGIR",
+      [
+       "Knossos Palace",
+       35.298,
+       25.163
+      ],
+      [
+       "~",
+       35.2811,
+       25.131
+      ],
+      [
+       "~",
+       35.2557,
+       25.0955
+      ],
+      [
+       "~",
+       35.2194,
+       25.0734
+      ],
+      [
+       "~",
+       35.2122,
+       25.0601
+      ],
+      [
+       "~",
+       35.2049,
+       25.0512
+      ],
+      [
+       "~",
+       35.1977,
+       25.0468
+      ],
+      [
+       "~",
+       35.1941,
+       25.0424
+      ],
+      [
+       "~",
+       35.1868,
+       25.0291
+      ],
+      [
+       "~",
+       35.1687,
+       25.0202
+      ],
+      [
+       "~",
+       35.165,
+       25.0158
+      ],
+      [
+       "~",
+       35.1614,
+       25.0114
+      ],
+      [
+       "~",
+       35.1251,
+       24.9936
+      ],
+      [
+       "~",
+       35.1215,
+       24.9892
+      ],
+      [
+       "~",
+       35.0562,
+       24.8164
+      ],
+      [
+       "Phaistos",
+       35.051,
+       24.814
+      ],
+      [
+       "Matala",
+       34.994,
+       24.749
+      ],
+      [
+       "~",
+       35.1614,
+       24.7233
+      ],
+      [
+       "~",
+       35.1795,
+       24.7233
+      ],
+      [
+       "Mount Ida",
+       35.1898,
+       24.7272
+      ],
+      [
+       "~",
+       35.1396,
+       24.7189
+      ],
+      [
+       "~",
+       35.1288,
+       24.7189
+      ],
+      [
+       "~",
+       35.107,
+       24.7455
+      ],
+      [
+       "~",
+       35.0998,
+       24.8563
+      ],
+      [
+       "~",
+       35.1106,
+       24.8784
+      ],
+      [
+       "~",
+       35.1215,
+       24.9183
+      ],
+      [
+       "~",
+       35.1288,
+       24.9981
+      ],
+      [
+       "~",
+       35.1614,
+       25.0114
+      ],
+      [
+       "~",
+       35.165,
+       25.0158
+      ],
+      [
+       "~",
+       35.1687,
+       25.0202
+      ],
+      [
+       "~",
+       35.2448,
+       25.069
+      ],
+      [
+       "~",
+       35.2521,
+       25.069
+      ],
+      [
+       "~",
+       35.2557,
+       25.0734
+      ],
+      [
+       "~",
+       35.2593,
+       25.0867
+      ],
+      [
+       "~",
+       35.292,
+       25.1177
+      ],
+      [
+       "~",
+       35.3355,
+       25.1664
+      ],
+      "LGIR"
+     ],
+     "review": "Automatikus terepkovetes (terrain_route) – az eredeti mellett, valassz: eredeti / auto."
     },
     {
      "id": "west",
@@ -13478,6 +13750,107 @@
      ]
     },
     {
+     "id": "loop-auto",
+     "kind": "loop",
+     "kt": 100,
+     "alt_ft": 3000,
+     "stol": false,
+     "label": {
+      "en": "Oahu loop (auto)",
+      "hu": "Oahu-kör (auto)",
+      "de": "Oahu-Runde (auto)",
+      "es": "Circuito de Oahu (auto)",
+      "fr": "Boucle d'Oahu (auto)",
+      "it": "Giro di Oahu (auto)",
+      "pl": "Pętla po Oahu (auto)",
+      "ru": "Круг над Оаху (auto)",
+      "sk": "Okruh nad Oahu (auto)",
+      "zh": "瓦胡岛环线 (auto)"
+     },
+     "desc": {
+      "en": "Diamond Head, Hanauma Bay, Kualoa and Pearl Harbor.",
+      "hu": "Diamond Head, Hanauma-öböl, Kualoa és Pearl Harbor.",
+      "de": "Diamond Head, Hanauma Bay, Kualoa und Pearl Harbor.",
+      "es": "Diamond Head, la bahía de Hanauma, Kualoa y Pearl Harbor.",
+      "fr": "Diamond Head, la baie d'Hanauma, Kualoa et Pearl Harbor.",
+      "it": "Diamond Head, Hanauma Bay, Kualoa e Pearl Harbor.",
+      "pl": "Diamond Head, zatoka Hanauma, Kualoa i Pearl Harbor.",
+      "ru": "Даймонд-Хед, залив Ханаума, Куалоа и Перл-Харбор.",
+      "sk": "Diamond Head, Hanauma Bay, Kualoa a Pearl Harbor.",
+      "zh": "钻石头山、哈纳乌马湾、库阿罗阿和珍珠港。"
+     },
+     "pts": [
+      "PHNL",
+      [
+       "Diamond Head",
+       21.2619,
+       -157.8058
+      ],
+      [
+       "Hanauma Bay",
+       21.269,
+       -157.694
+      ],
+      [
+       "~",
+       21.2765,
+       -157.6807
+      ],
+      [
+       "~",
+       21.2801,
+       -157.6768
+      ],
+      [
+       "Makapuu Point Lighthouse",
+       21.3103,
+       -157.649
+      ],
+      [
+       "Kualoa Ranch",
+       21.5222,
+       -157.8369
+      ],
+      [
+       "~",
+       21.3848,
+       -157.8053
+      ],
+      [
+       "~",
+       21.3812,
+       -157.8092
+      ],
+      [
+       "~",
+       21.3776,
+       -157.8131
+      ],
+      [
+       "~",
+       21.3632,
+       -157.8443
+      ],
+      [
+       "~",
+       21.3632,
+       -157.8482
+      ],
+      [
+       "~",
+       21.3415,
+       -157.8715
+      ],
+      [
+       "Pearl Harbor",
+       21.3649,
+       -157.95
+      ],
+      "PHNL"
+     ],
+     "review": "Automatikus terepkovetes (terrain_route) – az eredeti mellett, valassz: eredeti / auto."
+    },
+    {
      "id": "kauai",
      "kind": "loop",
      "kt": 100,
@@ -13531,6 +13904,157 @@
       ],
       "PHLI"
      ]
+    },
+    {
+     "id": "kauai-auto",
+     "kind": "loop",
+     "kt": 100,
+     "alt_ft": 5000,
+     "stol": false,
+     "label": {
+      "en": "Kauai: Na Pali and Waimea (auto)",
+      "hu": "Kauai: Na Pali és Waimea (auto)",
+      "de": "Kauai: Na Pali und Waimea (auto)",
+      "es": "Kauai: Na Pali y Waimea (auto)",
+      "fr": "Kauai : Na Pali et Waimea (auto)",
+      "it": "Kauai: Na Pali e Waimea (auto)",
+      "pl": "Kauai: Na Pali i Waimea (auto)",
+      "ru": "Кауаи: Напали и Ваимеа (auto)",
+      "sk": "Kauai: Na Pali a Waimea (auto)",
+      "zh": "考艾岛：纳帕利与怀梅阿 (auto)"
+     },
+     "desc": {
+      "en": "From Lihue: Wailua Falls, Waimea Canyon, the Na Pali coast and Hanalei Bay.",
+      "hu": "Lihue felől: Wailua-vízesés, Waimea-kanyon, a Na Pali-part és a Hanalei-öböl.",
+      "de": "Ab Lihue: Wailua Falls, Waimea Canyon, die Na-Pali-Küste und Hanalei Bay.",
+      "es": "Desde Lihue: las cascadas de Wailua, el cañón de Waimea, la costa de Na Pali y la bahía de Hanalei.",
+      "fr": "Au départ de Lihue : les chutes de Wailua, le canyon de Waimea, la côte de Na Pali et la baie de Hanalei.",
+      "it": "Da Lihue: Wailua Falls, il Waimea Canyon, la costa di Na Pali e Hanalei Bay.",
+      "pl": "Z Lihue: Wodospad Wailua, kanion Waimea, wybrzeże Na Pali i zatoka Hanalei.",
+      "ru": "Из Лихуэ: водопад Вайлуа, каньон Ваимеа, побережье Напали и залив Ханалеи.",
+      "sk": "Z Lihue: vodopády Wailua, kaňon Waimea, pobrežie Na Pali a záliv Hanalei.",
+      "zh": "从利胡埃出发：怀卢阿瀑布、怀梅阿峡谷、纳帕利海岸和哈纳雷伊湾。"
+     },
+     "pts": [
+      "PHLI",
+      [
+       "~",
+       21.9205,
+       -159.5494
+      ],
+      [
+       "~",
+       21.9712,
+       -159.6944
+      ],
+      [
+       "~",
+       22.069,
+       -159.667
+      ],
+      [
+       "Waimea Canyon",
+       22.0714,
+       -159.6638
+      ],
+      [
+       "~",
+       22.098,
+       -159.714
+      ],
+      [
+       "~",
+       22.0944,
+       -159.7493
+      ],
+      [
+       "~",
+       22.1342,
+       -159.7375
+      ],
+      [
+       "~",
+       22.1415,
+       -159.7336
+      ],
+      [
+       "~",
+       22.1451,
+       -159.7297
+      ],
+      [
+       "~",
+       22.1487,
+       -159.7258
+      ],
+      [
+       "~",
+       22.1523,
+       -159.7218
+      ],
+      [
+       "~",
+       22.1668,
+       -159.7023
+      ],
+      [
+       "~",
+       22.1777,
+       -159.6552
+      ],
+      [
+       "~",
+       22.1777,
+       -159.6513
+      ],
+      [
+       "Kalalau Valley",
+       22.17,
+       -159.64
+      ],
+      [
+       "~",
+       22.1777,
+       -159.6513
+      ],
+      [
+       "~",
+       22.1994,
+       -159.6278
+      ],
+      [
+       "~",
+       22.2248,
+       -159.5808
+      ],
+      [
+       "~",
+       22.2175,
+       -159.522
+      ],
+      [
+       "Hanalei Bay",
+       22.2035,
+       -159.5013
+      ],
+      [
+       "~",
+       22.1994,
+       -159.4554
+      ],
+      [
+       "~",
+       22.156,
+       -159.3731
+      ],
+      [
+       "Wailua Falls",
+       22.0467,
+       -159.3786
+      ],
+      "PHLI"
+     ],
+     "review": "Automatikus terepkovetes (terrain_route) – az eredeti mellett, valassz: eredeti / auto."
     },
     {
      "id": "maui",
@@ -13603,6 +14127,172 @@
      ]
     },
     {
+     "id": "maui-auto",
+     "kind": "loop",
+     "kt": 105,
+     "alt_ft": 11000,
+     "stol": false,
+     "label": {
+      "en": "Maui: Haleakala and Hana (auto)",
+      "hu": "Maui: Haleakala és Hana (auto)",
+      "de": "Maui: Haleakala und Hana (auto)",
+      "es": "Maui: Haleakala y Hana (auto)",
+      "fr": "Maui : Haleakala et Hana (auto)",
+      "it": "Maui: Haleakala e Hana (auto)",
+      "pl": "Maui: Haleakala i Hana (auto)",
+      "ru": "Мауи: Халеакала и Хана (auto)",
+      "sk": "Maui: Haleakala a Hana (auto)",
+      "zh": "毛伊岛：哈莱阿卡拉与哈纳 (auto)"
+     },
+     "desc": {
+      "en": "From Kahului: Iao Valley, Lahaina, Molokini and the Haleakala crater, back over the Hana coast.",
+      "hu": "Kahuluiból: Iao-völgy, Lahaina, Molokini és a Haleakala-kráter, vissza a Hana-part felett.",
+      "de": "Ab Kahului: Iao Valley, Lahaina, Molokini und der Haleakala-Krater, zurück über die Hana-Küste.",
+      "es": "Desde Kahului: el valle de Iao, Lahaina, Molokini y el cráter Haleakala, de regreso por la costa de Hana.",
+      "fr": "Au départ de Kahului : la vallée d'Iao, Lahaina, Molokini et le cratère du Haleakala, puis retour par la côte de Hana.",
+      "it": "Da Kahului: la Iao Valley, Lahaina, Molokini e il cratere dell'Haleakala, e ritorno sulla costa di Hana.",
+      "pl": "Z Kahului: dolina Iao, Lahaina, Molokini i krater Haleakala, z powrotem nad wybrzeżem Hana.",
+      "ru": "Из Кахулуи: долина Иао, Лахайна, Молокини и кратер Халеакала, обратно над побережьем Хана.",
+      "sk": "Z Kahului: údolie Iao, Lahaina, Molokini a kráter Haleakala, späť nad pobrežím Hana.",
+      "zh": "从卡胡卢伊出发：伊瓦奥山谷、拉海纳、莫洛基尼岛和哈莱阿卡拉火山口，再飞越哈纳海岸返回。"
+     },
+     "pts": [
+      "PHOG",
+      [
+       "~",
+       20.8847,
+       -156.5312
+      ],
+      [
+       "~",
+       20.8811,
+       -156.5389
+      ],
+      [
+       "~",
+       20.8811,
+       -156.5428
+      ],
+      [
+       "Iao Valley",
+       20.883,
+       -156.546
+      ],
+      [
+       "~",
+       20.8811,
+       -156.5428
+      ],
+      [
+       "~",
+       20.8847,
+       -156.5234
+      ],
+      [
+       "~",
+       20.8702,
+       -156.508
+      ],
+      [
+       "~",
+       20.7904,
+       -156.5118
+      ],
+      [
+       "~",
+       20.7758,
+       -156.5234
+      ],
+      [
+       "~",
+       20.7722,
+       -156.5428
+      ],
+      [
+       "~",
+       20.8266,
+       -156.6318
+      ],
+      [
+       "Lahaina",
+       20.8783,
+       -156.6825
+      ],
+      [
+       "Molokini Crater",
+       20.63,
+       -156.496
+      ],
+      [
+       "~",
+       20.7359,
+       -156.3764
+      ],
+      [
+       "~",
+       20.7141,
+       -156.2525
+      ],
+      [
+       "Haleakala Crater",
+       20.7097,
+       -156.2533
+      ],
+      [
+       "~",
+       20.6996,
+       -156.2371
+      ],
+      [
+       "~",
+       20.6996,
+       -156.2293
+      ],
+      [
+       "~",
+       20.7214,
+       -156.2216
+      ],
+      [
+       "~",
+       20.8266,
+       -156.1248
+      ],
+      [
+       "~",
+       20.8303,
+       -156.121
+      ],
+      [
+       "~",
+       20.823,
+       -156.0745
+      ],
+      [
+       "~",
+       20.7649,
+       -155.9933
+      ],
+      [
+       "Hana",
+       20.758,
+       -155.989
+      ],
+      [
+       "~",
+       20.8484,
+       -156.1055
+      ],
+      [
+       "~",
+       20.9065,
+       -156.21
+      ],
+      "PHOG"
+     ],
+     "review": "Automatikus terepkovetes (terrain_route) – az eredeti mellett, valassz: eredeti / auto."
+    },
+    {
      "id": "bigisland",
      "kind": "loop",
      "kt": 110,
@@ -13663,6 +14353,67 @@
      ]
     },
     {
+     "id": "bigisland-auto",
+     "kind": "loop",
+     "kt": 110,
+     "alt_ft": 14500,
+     "stol": false,
+     "label": {
+      "en": "Big Island volcanoes (auto)",
+      "hu": "A Nagy-sziget vulkánjai (auto)",
+      "de": "Vulkane der Insel Hawaii (auto)",
+      "es": "Volcanes de la Isla Grande (auto)",
+      "fr": "Volcans de la Grande Île (auto)",
+      "it": "Vulcani della Grande Isola (auto)",
+      "pl": "Wulkany Wielkiej Wyspy (auto)",
+      "ru": "Вулканы Большого острова (auto)",
+      "sk": "Sopky Veľkého ostrova (auto)",
+      "zh": "大岛火山 (auto)"
+     },
+     "desc": {
+      "en": "From Hilo: Akaka Falls, Mauna Kea and the Kilauea crater.",
+      "hu": "Hilóból: Akaka-vízesés, Mauna Kea és a Kilauea-kráter.",
+      "de": "Ab Hilo: Akaka Falls, Mauna Kea und der Krater des Kilauea.",
+      "es": "Desde Hilo: las cascadas de Akaka, el Mauna Kea y el cráter del Kilauea.",
+      "fr": "Au départ de Hilo : les chutes d'Akaka, le Mauna Kea et le cratère du Kilauea.",
+      "it": "Da Hilo: Akaka Falls, il Mauna Kea e il cratere del Kilauea.",
+      "pl": "Z Hilo: Wodospad Akaka, Mauna Kea i krater Kilauea.",
+      "ru": "Из Хило: водопад Акака, Мауна-Кеа и кратер Килауэа.",
+      "sk": "Z Hilo: vodopády Akaka, Mauna Kea a kráter Kilauea.",
+      "zh": "从希洛出发：阿卡卡瀑布、冒纳凯阿山和基拉韦厄火山口。"
+     },
+     "pts": [
+      "PHTO",
+      [
+       "Kilauea Crater",
+       19.4069,
+       -155.2834
+      ],
+      [
+       "~",
+       19.7826,
+       -155.4525
+      ],
+      [
+       "Mauna Kea",
+       19.8206,
+       -155.4681
+      ],
+      [
+       "Akaka Falls",
+       19.855,
+       -155.153
+      ],
+      [
+       "Rainbow Falls",
+       19.722,
+       -155.11
+      ],
+      "PHTO"
+     ],
+     "review": "Automatikus terepkovetes (terrain_route) – az eredeti mellett, valassz: eredeti / auto."
+    },
+    {
      "id": "hop",
      "kind": "ab",
      "kt": 110,
@@ -13716,6 +14467,82 @@
       ],
       "PHOG"
      ]
+    },
+    {
+     "id": "hop-auto",
+     "kind": "ab",
+     "kt": 110,
+     "alt_ft": 5500,
+     "stol": false,
+     "label": {
+      "en": "Island hop: Oahu to Maui (auto)",
+      "hu": "Szigetugrás: Oahutól Mauiig (auto)",
+      "de": "Inselhüpfen: Oahu nach Maui (auto)",
+      "es": "Salto entre islas: de Oahu a Maui (auto)",
+      "fr": "Saut d'île en île : d'Oahu à Maui (auto)",
+      "it": "Isola dopo isola: da Oahu a Maui (auto)",
+      "pl": "Skok przez wyspy: z Oahu na Maui (auto)",
+      "ru": "Прыжок по островам: с Оаху на Мауи (auto)",
+      "sk": "Skok po ostrovoch: z Oahu na Maui (auto)",
+      "zh": "跳岛飞行：瓦胡岛至毛伊岛 (auto)"
+     },
+     "desc": {
+      "en": "A one-way hop over the channel islands: Diamond Head, Molokai's sea cliffs, Lanai and Molokini.",
+      "hu": "Egyirányú szigetugrás: Diamond Head, Molokai tengeri sziklái, Lanai és Molokini.",
+      "de": "Ein Streckenflug über die Inseln im Kanal: Diamond Head, die Meeresklippen von Molokai, Lanai und Molokini.",
+      "es": "Un salto en un solo sentido sobre las islas del canal: Diamond Head, los acantilados marinos de Molokai, Lanai y Molokini.",
+      "fr": "Un saut en aller simple au-dessus des îles du canal : Diamond Head, les falaises maritimes de Molokai, Lanai et Molokini.",
+      "it": "Un salto di sola andata sulle isole del canale: Diamond Head, le scogliere marine di Molokai, Lanai e Molokini.",
+      "pl": "Lot w jedną stronę nad wyspami w kanale: Diamond Head, nadmorskie klify Molokai, Lanai i Molokini.",
+      "ru": "Перелёт в одну сторону над островами пролива: Даймонд-Хед, морские скалы Молокаи, Ланаи и Молокини.",
+      "sk": "Jednosmerný skok cez ostrovy v prielive: Diamond Head, morské útesy Molokai, Lanai a Molokini.",
+      "zh": "飞越海峡诸岛的单程跳岛飞行：钻石头山、莫洛凯岛的海崖、拉奈岛和莫洛基尼岛。"
+     },
+     "pts": [
+      "PHNL",
+      [
+       "Diamond Head",
+       21.2619,
+       -157.8058
+      ],
+      [
+       "~",
+       21.2823,
+       -157.5242
+      ],
+      [
+       "Kalaupapa",
+       21.1888,
+       -156.983
+      ],
+      [
+       "~",
+       21.1886,
+       -157.0301
+      ],
+      [
+       "~",
+       21.0517,
+       -156.9954
+      ],
+      [
+       "Lanai City",
+       20.827,
+       -156.92
+      ],
+      [
+       "~",
+       20.7453,
+       -156.8912
+      ],
+      [
+       "Molokini Crater",
+       20.63,
+       -156.496
+      ],
+      "PHOG"
+     ],
+     "review": "Automatikus terepkovetes (terrain_route) – az eredeti mellett, valassz: eredeti / auto."
     },
     {
      "id": "all",
@@ -13836,6 +14663,317 @@
       ],
       "PHTO"
      ]
+    },
+    {
+     "id": "all-auto",
+     "kind": "ab",
+     "kt": 120,
+     "alt_ft": 9500,
+     "stol": false,
+     "label": {
+      "en": "All islands: Kauai to the Big Island (auto)",
+      "hu": "Összes sziget: Kauaitól a Nagy-szigetig (auto)",
+      "de": "Alle Inseln: Kauai bis Hawaii (auto)",
+      "es": "Todas las islas: de Kauai a la Isla Grande (auto)",
+      "fr": "Toutes les îles : de Kauai à la Grande Île (auto)",
+      "it": "Tutte le isole: da Kauai alla Grande Isola (auto)",
+      "pl": "Wszystkie wyspy: z Kauai na Wielką Wyspę (auto)",
+      "ru": "Все острова: с Кауаи на Большой остров (auto)",
+      "sk": "Všetky ostrovy: z Kauai na Veľký ostrov (auto)",
+      "zh": "全岛之旅：考艾岛至大岛 (auto)"
+     },
+     "desc": {
+      "en": "A one-way flight along the whole chain: Kauai's Na Pali coast, Pearl Harbor, Molokai's sea cliffs, Haleakala on Maui, then Mauna Kea and Kilauea on the Big Island.",
+      "hu": "Egyirányú repülés az egész szigetláncon: Kauai Na Pali-partja, Pearl Harbor, Molokai tengeri sziklái, Maui Haleakalája, majd a Nagy-sziget Mauna Keája és Kilaueája.",
+      "de": "Ein Streckenflug entlang der gesamten Inselkette: Kauais Na-Pali-Küste, Pearl Harbor, die Meeresklippen von Molokai, der Haleakala auf Maui, dann Mauna Kea und Kilauea auf der Insel Hawaii.",
+      "es": "Un vuelo en un solo sentido a lo largo de toda la cadena: la costa de Na Pali en Kauai, Pearl Harbor, los acantilados marinos de Molokai, el Haleakala en Maui y luego el Mauna Kea y el Kilauea en la Isla Grande.",
+      "fr": "Un vol en aller simple le long de tout l'archipel : la côte de Na Pali à Kauai, Pearl Harbor, les falaises maritimes de Molokai, le Haleakala à Maui, puis le Mauna Kea et le Kilauea sur la Grande Île.",
+      "it": "Un volo di sola andata lungo l'intera catena: la costa di Na Pali a Kauai, Pearl Harbor, le scogliere marine di Molokai, l'Haleakala a Maui, poi il Mauna Kea e il Kilauea sulla Grande Isola.",
+      "pl": "Lot w jedną stronę wzdłuż całego łańcucha: wybrzeże Na Pali na Kauai, Pearl Harbor, nadmorskie klify Molokai, Haleakala na Maui, a potem Mauna Kea i Kilauea na Wielkiej Wyspie.",
+      "ru": "Перелёт в одну сторону вдоль всей цепи: побережье Напали на Кауаи, Перл-Харбор, морские скалы Молокаи, Халеакала на Мауи, затем Мауна-Кеа и Килауэа на Большом острове.",
+      "sk": "Jednosmerný let pozdĺž celého reťazca: pobrežie Na Pali na Kauai, Pearl Harbor, morské útesy Molokai, Haleakala na Maui, potom Mauna Kea a Kilauea na Veľkom ostrove.",
+      "zh": "沿整条岛链的单程飞行：考艾岛的纳帕利海岸、珍珠港、莫洛凯岛的海崖、毛伊岛的哈莱阿卡拉火山，再到大岛的冒纳凯阿山和基拉韦厄火山。"
+     },
+     "pts": [
+      "PHLI",
+      [
+       "~",
+       22.0991,
+       -159.448
+      ],
+      [
+       "~",
+       22.1889,
+       -159.464
+      ],
+      [
+       "~",
+       22.1964,
+       -159.472
+      ],
+      [
+       "~",
+       22.2038,
+       -159.496
+      ],
+      [
+       "Hanalei Bay",
+       22.2035,
+       -159.5013
+      ],
+      [
+       "~",
+       22.2263,
+       -159.568
+      ],
+      [
+       "~",
+       22.2263,
+       -159.5841
+      ],
+      [
+       "~",
+       22.1889,
+       -159.6481
+      ],
+      [
+       "~",
+       22.1739,
+       -159.6481
+      ],
+      [
+       "Kalalau Valley",
+       22.17,
+       -159.64
+      ],
+      [
+       "~",
+       22.1515,
+       -159.6241
+      ],
+      [
+       "~",
+       22.1216,
+       -159.6481
+      ],
+      [
+       "~",
+       22.1066,
+       -159.6801
+      ],
+      [
+       "~",
+       22.0767,
+       -159.6721
+      ],
+      [
+       "Waimea Canyon",
+       22.0714,
+       -159.6638
+      ],
+      [
+       "~",
+       22.0468,
+       -159.6801
+      ],
+      [
+       "~",
+       22.0094,
+       -159.6801
+      ],
+      [
+       "~",
+       21.8598,
+       -159.48
+      ],
+      [
+       "~",
+       21.8448,
+       -159.472
+      ],
+      [
+       "~",
+       21.8373,
+       -159.472
+      ],
+      [
+       "~",
+       21.8299,
+       -159.472
+      ],
+      [
+       "~",
+       21.785,
+       -159.3999
+      ],
+      [
+       "~",
+       21.0745,
+       -158.0711
+      ],
+      [
+       "~",
+       21.0745,
+       -158.0631
+      ],
+      [
+       "~",
+       21.0819,
+       -158.0551
+      ],
+      [
+       "~",
+       21.1044,
+       -158.0311
+      ],
+      [
+       "Pearl Harbor",
+       21.3649,
+       -157.95
+      ],
+      [
+       "Diamond Head",
+       21.2619,
+       -157.8058
+      ],
+      [
+       "~",
+       21.2764,
+       -157.2706
+      ],
+      [
+       "Kalaupapa",
+       21.1888,
+       -156.983
+      ],
+      [
+       "~",
+       21.1866,
+       -156.7422
+      ],
+      [
+       "~",
+       20.8127,
+       -156.334
+      ],
+      [
+       "Haleakala Crater",
+       20.7277,
+       -156.2867
+      ],
+      [
+       "~",
+       20.8501,
+       -156.2859
+      ],
+      [
+       "~",
+       20.8576,
+       -156.1418
+      ],
+      [
+       "~",
+       20.7977,
+       -156.0378
+      ],
+      [
+       "~",
+       20.7603,
+       -155.9897
+      ],
+      [
+       "~",
+       20.6706,
+       -155.9817
+      ],
+      [
+       "~",
+       20.6631,
+       -155.9737
+      ],
+      [
+       "~",
+       20.6556,
+       -155.9737
+      ],
+      [
+       "~",
+       20.6481,
+       -155.9657
+      ],
+      [
+       "~",
+       20.6481,
+       -155.9577
+      ],
+      [
+       "~",
+       20.3714,
+       -155.5174
+      ],
+      [
+       "~",
+       20.3265,
+       -155.4534
+      ],
+      [
+       "~",
+       20.319,
+       -155.4454
+      ],
+      [
+       "~",
+       20.3116,
+       -155.4374
+      ],
+      [
+       "~",
+       20.3041,
+       -155.4294
+      ],
+      [
+       "~",
+       20.1171,
+       -155.2533
+      ],
+      [
+       "~",
+       20.1096,
+       -155.2613
+      ],
+      [
+       "~",
+       20.1021,
+       -155.2693
+      ],
+      [
+       "~",
+       19.99,
+       -155.4534
+      ],
+      [
+       "Mauna Kea",
+       19.9197,
+       -155.4681
+      ],
+      [
+       "~",
+       19.9451,
+       -155.3653
+      ],
+      [
+       "~",
+       19.8553,
+       -155.3093
+      ],
+      [
+       "Kilauea Crater",
+       19.4069,
+       -155.2834
+      ],
+      "PHTO"
+     ],
+     "review": "Automatikus terepkovetes (terrain_route) – az eredeti mellett, valassz: eredeti / auto."
     },
     {
      "id": "molokai",
@@ -19633,6 +20771,52 @@
      ]
     },
     {
+     "id": "short-auto",
+     "kind": "loop",
+     "kt": 100,
+     "alt_ft": 4000,
+     "stol": false,
+     "label": {
+      "en": "Delta short (auto)",
+      "hu": "Delta rövid (auto)",
+      "de": "Delta kurz (auto)",
+      "es": "Delta corto (auto)",
+      "fr": "Delta, version courte (auto)",
+      "it": "Delta breve (auto)",
+      "pl": "Krótka pętla nad deltą (auto)",
+      "ru": "Короткий маршрут над дельтой (auto)",
+      "sk": "Delta krátko (auto)",
+      "zh": "三角洲短线 (auto)"
+     },
+     "desc": {
+      "en": "From Maun over Chief's Island and the Moremi Game Reserve.",
+      "hu": "Maunból a Chief-sziget és a Moremi vadrezervátum felett.",
+      "de": "Ab Maun über Chief's Island und das Moremi-Wildreservat.",
+      "es": "Desde Maun sobre la isla Chief's y la Reserva de Caza de Moremi.",
+      "fr": "Au départ de Maun, par-dessus Chief's Island et la réserve de gibier de Moremi.",
+      "it": "Da Maun su Chief's Island e sulla Riserva di Moremi.",
+      "pl": "Z Maun nad Chief's Island i rezerwatem Moremi.",
+      "ru": "Из Мауна над островом Чифс и заповедником Морема.",
+      "sk": "Z Maunu nad ostrovom Chief's Island a rezerváciou Moremi.",
+      "zh": "从马翁出发，飞越酋长岛和莫雷米野生动物保护区。"
+     },
+     "pts": [
+      "FBMN",
+      [
+       "Moremi Game Reserve",
+       -19.2,
+       23.45
+      ],
+      [
+       "Chief's Island",
+       -19.4,
+       23.05
+      ],
+      "FBMN"
+     ],
+     "review": "Automatikus terepkovetes (terrain_route) – az eredeti mellett, valassz: eredeti / auto."
+    },
+    {
      "id": "long",
      "kind": "loop",
      "kt": 105,
@@ -19696,6 +20880,62 @@
       ],
       "FBMN"
      ]
+    },
+    {
+     "id": "long-auto",
+     "kind": "loop",
+     "kt": 105,
+     "alt_ft": 4000,
+     "stol": false,
+     "label": {
+      "en": "Delta and Lake Ngami (auto)",
+      "hu": "Delta és a Ngami-tó (auto)",
+      "de": "Delta und Ngamisee (auto)",
+      "es": "Delta y lago Ngami (auto)",
+      "fr": "Delta et lac Ngami (auto)",
+      "it": "Delta e Lago Ngami (auto)",
+      "pl": "Delta i jezioro Ngami (auto)",
+      "ru": "Дельта и озеро Нгами (auto)",
+      "sk": "Delta a jazero Ngami (auto)",
+      "zh": "三角洲与恩加米湖 (auto)"
+     },
+     "desc": {
+      "en": "About two hours: Lake Ngami, the delta's islands, Moremi and the Khwai River.",
+      "hu": "Kb. két óra: a Ngami-tó, a delta szigetei, Moremi és a Khwai-folyó.",
+      "de": "Etwa zwei Stunden: Ngamisee, die Inseln des Deltas, Moremi und der Khwai-Fluss.",
+      "es": "Aproximadamente dos horas: el lago Ngami, las islas del delta, Moremi y el río Khwai.",
+      "fr": "Environ deux heures : le lac Ngami, les îles du delta, Moremi et la rivière Khwai.",
+      "it": "Circa due ore: il Lago Ngami, le isole del delta, Moremi e il fiume Khwai.",
+      "pl": "Około dwóch godzin: jezioro Ngami, wyspy delty, Moremi i rzeka Khwai.",
+      "ru": "Около двух часов: озеро Нгами, острова дельты, Морема и река Хвай.",
+      "sk": "Asi dve hodiny: jazero Ngami, ostrovy delty, Moremi a rieka Khwai.",
+      "zh": "约两小时：恩加米湖、三角洲诸岛、莫雷米和奎伊河。"
+     },
+     "pts": [
+      "FBMN",
+      [
+       "Khwai River",
+       -19.15,
+       23.78
+      ],
+      [
+       "Moremi Game Reserve",
+       -19.2,
+       23.45
+      ],
+      [
+       "Chief's Island",
+       -19.4,
+       23.05
+      ],
+      [
+       "Lake Ngami",
+       -20.5,
+       22.75
+      ],
+      "FBMN"
+     ],
+     "review": "Automatikus terepkovetes (terrain_route) – az eredeti mellett, valassz: eredeti / auto."
     },
     {
      "id": "okavango-kiri",
@@ -19916,6 +21156,77 @@
       ],
       "FYSS"
      ]
+    },
+    {
+     "id": "short-auto",
+     "kind": "loop",
+     "kt": 95,
+     "alt_ft": 4000,
+     "stol": false,
+     "label": {
+      "en": "Dunes short (auto)",
+      "hu": "Dűnék rövid (auto)",
+      "de": "Dünen kurz (auto)",
+      "es": "Dunas corto (auto)",
+      "fr": "Dunes, version courte (auto)",
+      "it": "Dune breve (auto)",
+      "pl": "Krótka pętla nad wydmami (auto)",
+      "ru": "Короткий маршрут над дюнами (auto)",
+      "sk": "Dúny krátko (auto)",
+      "zh": "沙丘短线 (auto)"
+     },
+     "desc": {
+      "en": "From Sesriem: Dune 45, Sossusvlei and Deadvlei.",
+      "hu": "Sesriemből: a Dune 45, Sossusvlei és Deadvlei.",
+      "de": "Ab Sesriem: Düne 45, Sossusvlei und Deadvlei.",
+      "es": "Desde Sesriem: la Duna 45, Sossusvlei y Deadvlei.",
+      "fr": "Au départ de Sesriem : la dune 45, Sossusvlei et Deadvlei.",
+      "it": "Da Sesriem: Duna 45, Sossusvlei e Deadvlei.",
+      "pl": "Z Sesriem: Dune 45, Sossusvlei i Deadvlei.",
+      "ru": "Из Сесриема: дюна 45, Соссусфлей и Дедвлей.",
+      "sk": "Zo Sesriemu: Dune 45, Sossusvlei a Deadvlei.",
+      "zh": "从塞斯瑞姆出发：45号沙丘、索苏维来和死亡谷。"
+     },
+     "pts": [
+      "FYSS",
+      [
+       "~",
+       -24.6254,
+       15.6554
+      ],
+      [
+       "~",
+       -24.7123,
+       15.5284
+      ],
+      [
+       "Sossusvlei",
+       -24.7275,
+       15.3405
+      ],
+      [
+       "Deadvlei",
+       -24.7597,
+       15.2942
+      ],
+      [
+       "Dune 45",
+       -24.7255,
+       15.473
+      ],
+      [
+       "~",
+       -24.6435,
+       15.6355
+      ],
+      [
+       "~",
+       -24.6109,
+       15.6712
+      ],
+      "FYSS"
+     ],
+     "review": "Automatikus terepkovetes (terrain_route) – az eredeti mellett, valassz: eredeti / auto."
     },
     {
      "id": "long",
@@ -22318,6 +23629,11 @@
      "Denali",
      63.0692,
      -151.007
+    ],
+    [
+     "Kahiltna Glacier",
+     62.88,
+     -151.18
     ]
    ],
    "kw": "Kahiltna-gleccser Kahiltna Mount Foraker Foraker Alaszka Denali Denali McKinley Alaszka Ruth-gleccser Ruth gleccser Denali Denali McKinley Alaszka",
@@ -23107,6 +24423,102 @@
      ]
     },
     {
+     "id": "short-auto",
+     "kind": "loop",
+     "kt": 105,
+     "alt_ft": 12500,
+     "stol": false,
+     "label": {
+      "en": "Geysers and copper (auto)",
+      "hu": "Gejzírek és réz (auto)",
+      "de": "Geysire und Kupfer (auto)",
+      "es": "Géiseres y cobre (auto)",
+      "fr": "Geysers et cuivre (auto)",
+      "it": "Geyser e rame (auto)",
+      "pl": "Gejzery i miedź (auto)",
+      "ru": "Гейзеры и медь (auto)",
+      "sk": "Gejzíry a meď (auto)",
+      "zh": "间歇泉与铜矿 (auto)"
+     },
+     "desc": {
+      "en": "From Calama: the Chuquicamata mine, the El Tatio geysers and Licancabur.",
+      "hu": "Calamából: a Chuquicamata bánya, az El Tatio gejzírek és a Licancabur.",
+      "de": "Ab Calama: die Mine Chuquicamata, die Geysire von El Tatio und der Licancabur.",
+      "es": "Desde Calama: la mina de Chuquicamata, los géiseres de El Tatio y el Licancabur.",
+      "fr": "Au départ de Calama : la mine de Chuquicamata, les geysers d'El Tatio et le Licancabur.",
+      "it": "Da Calama: la miniera di Chuquicamata, i geyser di El Tatio e il Licancabur.",
+      "pl": "Z Calamy: kopalnia Chuquicamata, gejzery El Tatio i Licancabur.",
+      "ru": "Из Калама: рудник Чукикамата, гейзеры Эль-Татио и Личанкабур.",
+      "sk": "Z Calamy: baňa Chuquicamata, gejzíry El Tatio a Licancabur.",
+      "zh": "从卡拉马出发：丘基卡马塔矿场、埃尔塔蒂奥间歇泉和利坎卡武尔火山。"
+     },
+     "pts": [
+      "SCCF",
+      [
+       "~",
+       -22.3153,
+       -68.8918
+      ],
+      [
+       "~",
+       -22.3008,
+       -68.8996
+      ],
+      [
+       "~",
+       -22.3081,
+       -68.1304
+      ],
+      [
+       "El Tatio Geysers",
+       -22.3044,
+       -68.1135
+      ],
+      [
+       "~",
+       -22.3189,
+       -68.1343
+      ],
+      [
+       "~",
+       -22.3225,
+       -68.1382
+      ],
+      [
+       "~",
+       -22.4634,
+       -68.2749
+      ],
+      [
+       "~",
+       -22.6223,
+       -68.3022
+      ],
+      [
+       "~",
+       -22.7704,
+       -68.2397
+      ],
+      [
+       "~",
+       -22.774,
+       -68.2358
+      ],
+      [
+       "Licancabur",
+       -22.8537,
+       -67.9585
+      ],
+      [
+       "~",
+       -22.5176,
+       -68.8645
+      ],
+      "SCCF"
+     ],
+     "review": "Automatikus terepkovetes (terrain_route) – az eredeti mellett, valassz: eredeti / auto."
+    },
+    {
      "id": "long",
      "kind": "loop",
      "kt": 110,
@@ -23258,7 +24670,13 @@
      "review": "Automatikus terepkovetes (terrain_route) – az eredeti mellett, valassz: eredeti / auto."
     }
    ],
-   "pois": [],
+   "pois": [
+    [
+     "Chuquicamata",
+     -22.297,
+     -68.901
+    ]
+   ],
    "kw": "Chuquicamata Chuquicamata rézbánya El Tatio gejzírek El Tatio gejzír Licancabur Licancabur vulkán Miscanti-lagúna Miscanti Salar de Atacama Atacama sólapos sós tó Holdvölgy Valle de la Luna Atacama Moon Valley",
    "img": "Atacama Desert"
   },
@@ -23910,6 +25328,222 @@
      "review": "2. kör – eredeti útvonal – mellette a javított (-javitott), válassz"
     },
     {
+     "id": "short-auto",
+     "kind": "loop",
+     "kt": 95,
+     "alt_ft": 3500,
+     "stol": false,
+     "label": {
+      "en": "Madeira short (auto)",
+      "hu": "Madeira rövid (auto)",
+      "de": "Madeira kurz (auto)",
+      "es": "Madeira corto (auto)",
+      "fr": "Madère, version courte (auto)",
+      "it": "Madeira breve (auto)",
+      "pl": "Krótka pętla po Maderze (auto)",
+      "ru": "Короткий маршрут над Мадейрой (auto)",
+      "sk": "Madeira krátko (auto)",
+      "zh": "马德拉短线 (auto)"
+     },
+     "desc": {
+      "en": "Short loop: Funchal, Cabo Girão, Pico Ruivo and São Lourenço.",
+      "hu": "Rövid kör: Funchal, Cabo Girão, a Pico Ruivo és São Lourenço.",
+      "de": "Kurze Runde: Funchal, Cabo Girão, Pico Ruivo und São Lourenço.",
+      "es": "Circuito corto: Funchal, Cabo Girão, el Pico Ruivo y São Lourenço.",
+      "fr": "Courte boucle : Funchal, Cabo Girão, Pico Ruivo et São Lourenço.",
+      "it": "Breve giro: Funchal, Cabo Girão, Pico Ruivo e São Lourenço.",
+      "pl": "Krótka pętla: Funchal, Cabo Girão, Pico Ruivo i São Lourenço.",
+      "ru": "Короткий круг: Фуншал, Кабо-Жирао, Пику-Руйву и Сан-Лоренсу.",
+      "sk": "Krátky okruh: Funchal, Cabo Girão, Pico Ruivo a São Lourenço.",
+      "zh": "短途环线：丰沙尔、吉朗角、鲁伊沃峰和圣洛伦索。"
+     },
+     "pts": [
+      "LPMA",
+      [
+       "~",
+       32.7045,
+       -16.7625
+      ],
+      [
+       "~",
+       32.7334,
+       -16.741
+      ],
+      [
+       "~",
+       32.7443,
+       -16.7238
+      ],
+      [
+       "Ponta de São Lourenço",
+       32.744,
+       -16.693
+      ],
+      [
+       "~",
+       32.7443,
+       -16.7238
+      ],
+      [
+       "~",
+       32.719,
+       -16.7539
+      ],
+      [
+       "~",
+       32.7081,
+       -16.7582
+      ],
+      [
+       "~",
+       32.6539,
+       -16.8142
+      ],
+      [
+       "~",
+       32.6539,
+       -16.9219
+      ],
+      [
+       "~",
+       32.6611,
+       -16.9348
+      ],
+      [
+       "~",
+       32.6611,
+       -16.9434
+      ],
+      [
+       "~",
+       32.6756,
+       -16.9563
+      ],
+      [
+       "~",
+       32.6792,
+       -16.9563
+      ],
+      [
+       "~",
+       32.6864,
+       -16.9649
+      ],
+      [
+       "~",
+       32.7009,
+       -16.9649
+      ],
+      [
+       "~",
+       32.7081,
+       -16.9736
+      ],
+      [
+       "~",
+       32.7262,
+       -16.9692
+      ],
+      [
+       "~",
+       32.7406,
+       -16.9692
+      ],
+      [
+       "~",
+       32.7443,
+       -16.9649
+      ],
+      [
+       "~",
+       32.7443,
+       -16.9606
+      ],
+      [
+       "~",
+       32.7479,
+       -16.9563
+      ],
+      [
+       "~",
+       32.7443,
+       -16.9606
+      ],
+      [
+       "~",
+       32.7443,
+       -16.9649
+      ],
+      [
+       "~",
+       32.7406,
+       -16.9692
+      ],
+      [
+       "~",
+       32.7153,
+       -16.9692
+      ],
+      [
+       "~",
+       32.7117,
+       -16.9736
+      ],
+      [
+       "~",
+       32.7081,
+       -16.9736
+      ],
+      [
+       "~",
+       32.7009,
+       -16.9649
+      ],
+      [
+       "~",
+       32.6864,
+       -16.9649
+      ],
+      [
+       "~",
+       32.6792,
+       -16.9563
+      ],
+      [
+       "~",
+       32.6467,
+       -16.9649
+      ],
+      [
+       "~",
+       32.6467,
+       -16.9736
+      ],
+      [
+       "~",
+       32.6539,
+       -16.9951
+      ],
+      [
+       "Funchal",
+       32.65,
+       -16.908
+      ],
+      [
+       "~",
+       32.6575,
+       -16.8099
+      ],
+      [
+       "~",
+       32.6792,
+       -16.7841
+      ],
+      "LPMA"
+     ],
+     "review": "Automatikus terepkovetes (terrain_route) – az eredeti mellett, valassz: eredeti / auto."
+    },
+    {
      "id": "short-javitott",
      "kind": "loop",
      "kt": 95,
@@ -24319,6 +25953,187 @@
      ]
     },
     {
+     "id": "short-auto",
+     "kind": "loop",
+     "kt": 95,
+     "alt_ft": 10500,
+     "stol": false,
+     "label": {
+      "en": "Teide short (auto)",
+      "hu": "Teide rövid (auto)",
+      "de": "Teide kurz (auto)",
+      "es": "Teide corto (auto)",
+      "fr": "Teide, version courte (auto)",
+      "it": "Teide breve (auto)",
+      "pl": "Krótka pętla nad Teide (auto)",
+      "ru": "Короткий маршрут над Тейде (auto)",
+      "sk": "Teide krátko (auto)",
+      "zh": "泰德峰短线 (auto)"
+     },
+     "desc": {
+      "en": "Short loop: Los Gigantes, Masca, Teide and Playa de las Américas.",
+      "hu": "Rövid kör: Los Gigantes, Masca, a Teide és Playa de las Américas.",
+      "de": "Kurze Runde: Los Gigantes, Masca, Teide und Playa de las Américas.",
+      "es": "Circuito corto: Los Gigantes, Masca, el Teide y Playa de las Américas.",
+      "fr": "Courte boucle : Los Gigantes, Masca, le Teide et Playa de las Américas.",
+      "it": "Breve giro: Los Gigantes, Masca, Teide e Playa de las Américas.",
+      "pl": "Krótka pętla: Los Gigantes, Masca, Teide i Playa de las Américas.",
+      "ru": "Короткий круг: Лос-Хигантес, Маска, Тейде и Плая-де-лас-Америкас.",
+      "sk": "Krátky okruh: Los Gigantes, Masca, Teide a Playa de las Américas.",
+      "zh": "短途环线：巨人悬崖、马斯卡、泰德峰和美洲海滩。"
+     },
+     "pts": [
+      "GCTS",
+      [
+       "Playa de las Américas",
+       28.062,
+       -16.729
+      ],
+      [
+       "~",
+       28.2193,
+       -16.8355
+      ],
+      [
+       "~",
+       28.2447,
+       -16.8437
+      ],
+      [
+       "Los Gigantes Cliffs",
+       28.244,
+       -16.84
+      ],
+      [
+       "~",
+       28.2483,
+       -16.8273
+      ],
+      [
+       "~",
+       28.2919,
+       -16.8109
+      ],
+      [
+       "~",
+       28.2991,
+       -16.815
+      ],
+      [
+       "~",
+       28.2991,
+       -16.8191
+      ],
+      [
+       "~",
+       28.3027,
+       -16.8232
+      ],
+      [
+       "~",
+       28.31,
+       -16.8232
+      ],
+      [
+       "~",
+       28.3136,
+       -16.8273
+      ],
+      [
+       "~",
+       28.3173,
+       -16.8396
+      ],
+      [
+       "~",
+       28.3173,
+       -16.8437
+      ],
+      [
+       "~",
+       28.3136,
+       -16.8478
+      ],
+      [
+       "~",
+       28.31,
+       -16.8478
+      ],
+      [
+       "~",
+       28.3064,
+       -16.8437
+      ],
+      [
+       "~",
+       28.31,
+       -16.8478
+      ],
+      [
+       "~",
+       28.3136,
+       -16.8478
+      ],
+      [
+       "~",
+       28.3209,
+       -16.8396
+      ],
+      [
+       "~",
+       28.3136,
+       -16.7945
+      ],
+      [
+       "Teide",
+       28.2817,
+       -16.682
+      ],
+      [
+       "~",
+       28.2628,
+       -16.7001
+      ],
+      [
+       "~",
+       28.2084,
+       -16.6837
+      ],
+      [
+       "~",
+       28.1975,
+       -16.6755
+      ],
+      [
+       "~",
+       28.1975,
+       -16.6714
+      ],
+      [
+       "~",
+       28.1431,
+       -16.6509
+      ],
+      [
+       "~",
+       28.125,
+       -16.6139
+      ],
+      [
+       "~",
+       28.1141,
+       -16.5975
+      ],
+      [
+       "~",
+       28.085,
+       -16.5934
+      ],
+      "GCTS"
+     ],
+     "review": "Automatikus terepkovetes (terrain_route) – az eredeti mellett, valassz: eredeti / auto."
+    },
+    {
      "id": "grand",
      "kind": "loop",
      "kt": 105,
@@ -24551,6 +26366,11 @@
      "Valle Gran Rey",
      28.1,
      -17.3333
+    ],
+    [
+     "Masca Gorge",
+     28.307,
+     -16.84
     ]
    ],
    "kw": "Playa de las Américas Las Américas Los Gigantes sziklák Los Gigantes Óriások Masca-szurdok Masca Teide Teide vulkán Tenerife Garajonay La Gomera nemzeti park babérerdő Anaga-hegység Anaga Santa Cruz de Tenerife Santa Cruz Tenerife",
@@ -25610,6 +27430,11 @@
      "Dochula Pass",
      27.4963,
      89.745
+    ],
+    [
+     "Tashichho Dzong",
+     27.4929,
+     89.66
     ]
    ],
    "kw": "Tashichho-dzong Thimphu Tigrisfészek-kolostor Paro Taktsang Tigrisfészek Bhután Jomolhari Chomolhari Punakha-dzong Punakha Dochula-hágó Dochula",
@@ -27533,6 +29358,52 @@
       ],
       "HTSN"
      ]
+    },
+    {
+     "id": "short-auto",
+     "kind": "loop",
+     "kt": 100,
+     "alt_ft": 6500,
+     "stol": false,
+     "label": {
+      "en": "Serengeti kopjes (auto)",
+      "hu": "Serengeti sziklaszigetei (auto)",
+      "de": "Serengeti-Kopjes (auto)",
+      "es": "Kopjes del Serengeti (auto)",
+      "fr": "Kopjes du Serengeti (auto)",
+      "it": "Kopje del Serengeti (auto)",
+      "pl": "Kopje Serengeti (auto)",
+      "ru": "Скалистые острова Серенгети (auto)",
+      "sk": "Kopje v Serengeti (auto)",
+      "zh": "塞伦盖蒂岩丘 (auto)"
+     },
+     "desc": {
+      "en": "From Seronera over the Moru and Gol kopjes.",
+      "hu": "Seroneráról a Moru- és Gol-sziklaszigetek felett.",
+      "de": "Von Seronera über die Kopjes von Moru und Gol.",
+      "es": "Desde Seronera sobre los kopjes de Moru y Gol.",
+      "fr": "De Seronera au-dessus des kopjes de Moru et de Gol.",
+      "it": "Da Seronera sui kopje di Moru e Gol.",
+      "pl": "Z Seronery nad kopjami Moru i Gol.",
+      "ru": "От Серонеры над скальными островами Мору и Гол.",
+      "sk": "Zo Seronery ponad kopje Moru a Gol.",
+      "zh": "从塞罗内拉出发，飞越莫鲁岩丘和戈尔岩丘。"
+     },
+     "pts": [
+      "HTSN",
+      [
+       "Gol Kopjes",
+       -2.65,
+       35.2
+      ],
+      [
+       "Moru Kopjes",
+       -2.7,
+       34.75
+      ],
+      "HTSN"
+     ],
+     "review": "Automatikus terepkovetes (terrain_route) – az eredeti mellett, valassz: eredeti / auto."
     },
     {
      "id": "long",
@@ -29929,6 +31800,137 @@
       ],
       "BIRK"
      ]
+    },
+    {
+     "id": "loop-auto",
+     "kind": "loop",
+     "kt": 120,
+     "alt_ft": 6000,
+     "stol": false,
+     "label": {
+      "en": "Fire and Water (auto)",
+      "hu": "Tűz és víz (auto)",
+      "de": "Feuer und Wasser (auto)",
+      "es": "Fuego y agua (auto)",
+      "fr": "Feu et eau (auto)",
+      "it": "Fuoco e Acqua (auto)",
+      "pl": "Ogień i woda (auto)",
+      "ru": "Огонь и вода (auto)",
+      "sk": "Oheň a voda (auto)",
+      "zh": "火与水 (auto)"
+     },
+     "desc": {
+      "en": "Hekla, Eyjafjallajökull, the waterfalls, Vík and the Westman Islands.",
+      "hu": "Hekla, Eyjafjallajökull, a vízesések, Vík és a Vestmann-szigetek.",
+      "de": "Hekla, Eyjafjallajökull, die Wasserfälle, Vík und die Westmännerinseln.",
+      "es": "Hekla, Eyjafjallajökull, las cascadas, Vík y las islas Westman.",
+      "fr": "Hekla, Eyjafjallajökull, les cascades, Vík et les îles Vestmann.",
+      "it": "L'Hekla, l'Eyjafjallajökull, le cascate, Vík e le isole Vestmann.",
+      "pl": "Hekla, Eyjafjallajökull, wodospady, Vík i Wyspy Westmana.",
+      "ru": "Хекла, Эйяфьятлайёкюдль, водопады, Вик и острова Вестманнаэйяр.",
+      "sk": "Hekla, Eyjafjallajökull, vodopády, Vík a Vestmannaeyjar.",
+      "zh": "赫克拉火山、艾雅法拉火山、瀑布、维克和西人岛。"
+     },
+     "pts": [
+      "BIRK",
+      [
+       "Vestmannaeyjar",
+       63.4427,
+       -20.273
+      ],
+      [
+       "Seljalandsfoss",
+       63.6156,
+       -19.9886
+      ],
+      [
+       "~",
+       63.6364,
+       -19.5941
+      ],
+      [
+       "Eyjafjallajökull",
+       63.6441,
+       -19.5796
+      ],
+      [
+       "~",
+       63.6147,
+       -19.4471
+      ],
+      [
+       "~",
+       63.5351,
+       -19.5043
+      ],
+      [
+       "Skógafoss",
+       63.5321,
+       -19.5115
+      ],
+      [
+       "~",
+       63.5134,
+       -19.4716
+      ],
+      [
+       "~",
+       63.4591,
+       -19.0797
+      ],
+      [
+       "~",
+       63.4447,
+       -19.0389
+      ],
+      [
+       "~",
+       63.4302,
+       -19.0144
+      ],
+      [
+       "Vík í Mýrdal",
+       63.419,
+       -19.006
+      ],
+      [
+       "~",
+       63.4374,
+       -19.0307
+      ],
+      [
+       "~",
+       63.4917,
+       -19.1369
+      ],
+      [
+       "~",
+       63.7847,
+       -19.2594
+      ],
+      [
+       "~",
+       63.8788,
+       -19.3737
+      ],
+      [
+       "Hekla",
+       63.9764,
+       -19.6455
+      ],
+      [
+       "~",
+       63.9656,
+       -19.6839
+      ],
+      [
+       "~",
+       64.1211,
+       -21.6761
+      ],
+      "BIRK"
+     ],
+     "review": "Automatikus terepkovetes (terrain_route) – az eredeti mellett, valassz: eredeti / auto."
     },
     {
      "id": "heimaey",
