@@ -242,8 +242,11 @@ def run(t, v, ap):
         ded.append(p)
     nv = dict(v)
     nv["id"] = v["id"] + "-auto"
-    if v.get("label"):
-        nv["label"] = v["label"] + " (auto)"
+    lb = v.get("label")
+    if isinstance(lb, dict):
+        nv["label"] = {k: (x + " (auto)" if isinstance(x, str) else x) for k, x in lb.items()}
+    elif isinstance(lb, str):
+        nv["label"] = lb + " (auto)"
     nv.pop("drawn", None)
     nv["pts"] = ded
     nv["review"] = "Automatikus terepkovetes (terrain_route): fal > %d ft/km, a latnivalok pontos helyen." % RWALL
