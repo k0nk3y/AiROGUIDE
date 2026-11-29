@@ -1,0 +1,5 @@
+denali/foraker-auto  repter szintje: 109 m, repulesi magassag: 13500 ft, cella 0.50 km, fal: > 1100 ft/km
+racs 163x193, kep 489x621 px; terulet kb. 82 x 96 km
+elerheto medence: 23159 cella (74%)
+Jelmagyarazat (alul, balrol jobbra): repter ALATT (kek) | 0-200 m (zold) | 200-400 | 400-600 | 600-800 | 800-1000 | >1000 m (voros) | fal (fekete) | nem elerheto (halvany)
+Pontok: magenta vonal = utvonal, feher pont = latnivalo, cian pont = tura 'pois' latnivalo, sarga kor = repter

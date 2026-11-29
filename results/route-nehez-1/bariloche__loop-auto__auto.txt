@@ -1,0 +1,5 @@
+bariloche/loop-auto  repter szintje: 842 m, repulesi magassag: 8000 ft, cella 0.50 km, fal: > 1100 ft/km
+racs 97x93, kep 291x321 px; terulet kb. 48 x 46 km
+elerheto medence: 7680 cella (85%)
+Jelmagyarazat (alul, balrol jobbra): repter ALATT (kek) | 0-200 m (zold) | 200-400 | 400-600 | 600-800 | 800-1000 | >1000 m (voros) | fal (fekete) | nem elerheto (halvany)
+Pontok: magenta vonal = utvonal, feher pont = latnivalo, cian pont = tura 'pois' latnivalo, sarga kor = repter

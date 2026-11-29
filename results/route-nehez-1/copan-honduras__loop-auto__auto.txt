@@ -1,0 +1,5 @@
+copan-honduras/loop-auto  repter szintje: 33 m, repulesi magassag: 6000 ft, cella 0.50 km, fal: > 1100 ft/km
+racs 294x231, kep 882x735 px; terulet kb. 147 x 116 km
+elerheto medence: 62944 cella (93%)
+Jelmagyarazat (alul, balrol jobbra): repter ALATT (kek) | 0-200 m (zold) | 200-400 | 400-600 | 600-800 | 800-1000 | >1000 m (voros) | fal (fekete) | nem elerheto (halvany)
+Pontok: magenta vonal = utvonal, feher pont = latnivalo, cian pont = tura 'pois' latnivalo, sarga kor = repter

@@ -1,0 +1,30 @@
+bagan/mid
+   Sulamani Temple -> ~: 3 igazito pont
+   ~ -> ~: 1 igazito pont
+   ~ -> ~: 1 igazito pont
+   ~ -> VYBG: 2 igazito pont
+   felesleges igazito pont elhagyva: 16 -> 13 pont
+machu-picchu/full
+   ~ -> ~: 1 igazito pont
+   ~ -> Pisac: 4 igazito pont
+   Pisac -> ~: 4 igazito pont
+   ~ -> ~: 1 igazito pont
+   ~ -> ~: 2 igazito pont
+   ~ -> ~: 2 igazito pont
+   ~ -> ~: 2 igazito pont
+   ~ -> ~: 2 igazito pont
+   ~ -> ~: 3 igazito pont
+   ~ -> ~: 2 igazito pont
+   ~ -> ~: 1 igazito pont
+   ~ -> ~: 2 igazito pont
+   ~ -> ~: 1 igazito pont
+   ~ -> ~: 1 igazito pont
+   ~ -> ~: 1 igazito pont
+   ~ -> ~: 2 igazito pont
+   ~ -> ~: 2 igazito pont
+   ~ -> ~: 3 igazito pont
+   ~ -> ~: 1 igazito pont
+   ~ -> ~: 2 igazito pont
+   ~ -> ~: 2 igazito pont
+   ~ -> ~: 1 igazito pont
+   felesleges igazito pont elhagyva: 80 -> 54 pont

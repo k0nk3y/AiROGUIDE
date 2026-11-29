@@ -1,0 +1,5 @@
+yerevan-ararat/loop-auto  repter szintje: 855 m, repulesi magassag: 11500 ft, cella 0.50 km, fal: > 1100 ft/km
+racs 137x183, kep 411x591 px; terulet kb. 68 x 92 km
+elerheto medence: 24303 cella (97%)
+Jelmagyarazat (alul, balrol jobbra): repter ALATT (kek) | 0-200 m (zold) | 200-400 | 400-600 | 600-800 | 800-1000 | >1000 m (voros) | fal (fekete) | nem elerheto (halvany)
+Pontok: magenta vonal = utvonal, feher pont = latnivalo, cian pont = tura 'pois' latnivalo, sarga kor = repter

@@ -1,0 +1,5 @@
+persepolis/loop-auto  repter szintje: 1488 m, repulesi magassag: 9500 ft, cella 0.50 km, fal: > 1100 ft/km
+racs 157x178, kep 471x576 px; terulet kb. 78 x 89 km
+elerheto medence: 26134 cella (94%)
+Jelmagyarazat (alul, balrol jobbra): repter ALATT (kek) | 0-200 m (zold) | 200-400 | 400-600 | 600-800 | 800-1000 | >1000 m (voros) | fal (fekete) | nem elerheto (halvany)
+Pontok: magenta vonal = utvonal, feher pont = latnivalo, cian pont = tura 'pois' latnivalo, sarga kor = repter

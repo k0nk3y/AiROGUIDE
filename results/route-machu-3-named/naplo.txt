@@ -1,0 +1,11 @@
+machu-picchu/full
+   racs 163x127, cella 0.40 km (20701 pont) ...
+   (Pisac -> Ollantaytambo: csak 1.4x-es faltureshatarral van ut)
+   (Ollantaytambo -> Sacsayhuamán: csak 1.4x-es faltureshatarral van ut)
+   90 -> 193 pont (0 latnivalo a falon belul, pois-ba)
+   racs 124x94, cella 0.50 km (11656 pont) ...
+   kesz: data/terrain_map/machu-picchu__full__auto.png (medence 63%)
+
+KESZ. 1 valtozat. Fajlok: data/tours_javaslat.json, data/terrain_map/*__auto.png
+
+[kilepesi kod 0, 1 mp]

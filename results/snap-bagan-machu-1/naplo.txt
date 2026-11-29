@@ -1,0 +1,14 @@
+bagan/mid
+machu-picchu/full
+   ~ -> ~: 1 igazito pont
+   ~ -> ~: 2 igazito pont
+   ~ -> ~: 2 igazito pont
+   ~ -> ~: 1 igazito pont
+   ~ -> ~: 2 igazito pont
+   ~ -> ~: 1 igazito pont
+   ~ -> ~: 1 igazito pont
+   felesleges igazito pont elhagyva: 90 -> 81 pont
+
+KESZ. 2 valtozat igazitva. Fajlok: data/tours_javaslat.json, terrain_javaslat.txt - kuldd el atnezesre.
+
+[kilepesi kod 0, 1 mp]

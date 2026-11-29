@@ -1,0 +1,5 @@
+okavango/long-auto  repter szintje: 944 m, repulesi magassag: 4000 ft, cella 0.50 km, fal: > 1100 ft/km
+racs 248x332, kep 744x1038 px; terulet kb. 124 x 166 km
+elerheto medence: 82336 cella (100%)
+Jelmagyarazat (alul, balrol jobbra): repter ALATT (kek) | 0-200 m (zold) | 200-400 | 400-600 | 600-800 | 800-1000 | >1000 m (voros) | fal (fekete) | nem elerheto (halvany)
+Pontok: magenta vonal = utvonal, feher pont = latnivalo, cian pont = tura 'pois' latnivalo, sarga kor = repter

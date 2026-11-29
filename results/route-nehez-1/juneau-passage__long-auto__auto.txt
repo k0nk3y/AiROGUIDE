@@ -1,0 +1,5 @@
+juneau-passage/long-auto  repter szintje: 8 m, repulesi magassag: 5000 ft, cella 0.50 km, fal: > 1100 ft/km
+racs 252x358, kep 756x1116 px; terulet kb. 126 x 179 km
+elerheto medence: 48976 cella (54%)
+Jelmagyarazat (alul, balrol jobbra): repter ALATT (kek) | 0-200 m (zold) | 200-400 | 400-600 | 600-800 | 800-1000 | >1000 m (voros) | fal (fekete) | nem elerheto (halvany)
+Pontok: magenta vonal = utvonal, feher pont = latnivalo, cian pont = tura 'pois' latnivalo, sarga kor = repter

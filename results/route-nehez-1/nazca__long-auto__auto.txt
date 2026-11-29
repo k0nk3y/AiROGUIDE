@@ -1,0 +1,5 @@
+nazca/long-auto  repter szintje: 411 m, repulesi magassag: 2000 ft, cella 0.50 km, fal: > 1100 ft/km
+racs 51x127, kep 153x423 px; terulet kb. 26 x 64 km
+elerheto medence: 3002 cella (46%)
+Jelmagyarazat (alul, balrol jobbra): repter ALATT (kek) | 0-200 m (zold) | 200-400 | 400-600 | 600-800 | 800-1000 | >1000 m (voros) | fal (fekete) | nem elerheto (halvany)
+Pontok: magenta vonal = utvonal, feher pont = latnivalo, cian pont = tura 'pois' latnivalo, sarga kor = repter

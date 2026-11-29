@@ -1,0 +1,5 @@
+japan-alps/loop-auto  repter szintje: 648 m, repulesi magassag: 9000 ft, cella 0.50 km, fal: > 1100 ft/km
+racs 104x64, kep 312x234 px; terulet kb. 52 x 32 km
+elerheto medence: 4532 cella (68%)
+Jelmagyarazat (alul, balrol jobbra): repter ALATT (kek) | 0-200 m (zold) | 200-400 | 400-600 | 600-800 | 800-1000 | >1000 m (voros) | fal (fekete) | nem elerheto (halvany)
+Pontok: magenta vonal = utvonal, feher pont = latnivalo, cian pont = tura 'pois' latnivalo, sarga kor = repter

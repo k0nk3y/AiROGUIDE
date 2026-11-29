@@ -1,0 +1,10 @@
+bagan/mid
+machu-picchu/full
+   ~ -> ~: 1 igazito pont
+   ~ -> ~: 2 igazito pont
+   ~ -> ~: 2 igazito pont
+   ~ -> ~: 1 igazito pont
+   ~ -> ~: 2 igazito pont
+   ~ -> ~: 1 igazito pont
+   ~ -> ~: 1 igazito pont
+   felesleges igazito pont elhagyva: 90 -> 81 pont

@@ -1,0 +1,5 @@
+oahu/all-auto  repter szintje: 31 m, repulesi magassag: 9500 ft, cella 1.22 km, fal: > 1100 ft/km
+racs 408x270, kep 1224x852 px; terulet kb. 498 x 330 km
+elerheto medence: 108031 cella (98%)
+Jelmagyarazat (alul, balrol jobbra): repter ALATT (kek) | 0-200 m (zold) | 200-400 | 400-600 | 600-800 | 800-1000 | >1000 m (voros) | fal (fekete) | nem elerheto (halvany)
+Pontok: magenta vonal = utvonal, feher pont = latnivalo, cian pont = tura 'pois' latnivalo, sarga kor = repter

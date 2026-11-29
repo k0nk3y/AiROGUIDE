@@ -1,0 +1,5 @@
+serengeti-mara/long-auto  repter szintje: 1541 m, repulesi magassag: 6000 ft, cella 0.50 km, fal: > 1100 ft/km
+racs 199x212, kep 597x678 px; terulet kb. 100 x 106 km
+elerheto medence: 41817 cella (99%)
+Jelmagyarazat (alul, balrol jobbra): repter ALATT (kek) | 0-200 m (zold) | 200-400 | 400-600 | 600-800 | 800-1000 | >1000 m (voros) | fal (fekete) | nem elerheto (halvany)
+Pontok: magenta vonal = utvonal, feher pont = latnivalo, cian pont = tura 'pois' latnivalo, sarga kor = repter

@@ -1,0 +1,5 @@
+salta-humahuaca/loop-auto  repter szintje: 1236 m, repulesi magassag: 14000 ft, cella 0.50 km, fal: > 1100 ft/km
+racs 185x406, kep 555x1260 px; terulet kb. 92 x 203 km
+elerheto medence: 54891 cella (73%)
+Jelmagyarazat (alul, balrol jobbra): repter ALATT (kek) | 0-200 m (zold) | 200-400 | 400-600 | 600-800 | 800-1000 | >1000 m (voros) | fal (fekete) | nem elerheto (halvany)
+Pontok: magenta vonal = utvonal, feher pont = latnivalo, cian pont = tura 'pois' latnivalo, sarga kor = repter

@@ -1,0 +1,5 @@
+crete/short-auto  repter szintje: 25 m, repulesi magassag: 8500 ft, cella 0.50 km, fal: > 1100 ft/km
+racs 116x109, kep 348x369 px; terulet kb. 58 x 54 km
+elerheto medence: 11708 cella (93%)
+Jelmagyarazat (alul, balrol jobbra): repter ALATT (kek) | 0-200 m (zold) | 200-400 | 400-600 | 600-800 | 800-1000 | >1000 m (voros) | fal (fekete) | nem elerheto (halvany)
+Pontok: magenta vonal = utvonal, feher pont = latnivalo, cian pont = tura 'pois' latnivalo, sarga kor = repter

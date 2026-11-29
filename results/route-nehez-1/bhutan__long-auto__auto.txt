@@ -1,0 +1,5 @@
+bhutan/long-auto  repter szintje: 2233 m, repulesi magassag: 15000 ft, cella 0.50 km, fal: > 1100 ft/km
+racs 154x111, kep 462x375 px; terulet kb. 77 x 56 km
+elerheto medence: 4991 cella (29%)
+Jelmagyarazat (alul, balrol jobbra): repter ALATT (kek) | 0-200 m (zold) | 200-400 | 400-600 | 600-800 | 800-1000 | >1000 m (voros) | fal (fekete) | nem elerheto (halvany)
+Pontok: magenta vonal = utvonal, feher pont = latnivalo, cian pont = tura 'pois' latnivalo, sarga kor = repter

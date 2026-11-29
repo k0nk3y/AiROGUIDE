@@ -1,0 +1,5 @@
+jomsom-mustang/loop-auto  repter szintje: 2739 m, repulesi magassag: 16000 ft, cella 0.50 km, fal: > 1100 ft/km
+racs 142x175, kep 426x567 px; terulet kb. 71 x 88 km
+elerheto medence: 320 cella (1%)
+Jelmagyarazat (alul, balrol jobbra): repter ALATT (kek) | 0-200 m (zold) | 200-400 | 400-600 | 600-800 | 800-1000 | >1000 m (voros) | fal (fekete) | nem elerheto (halvany)
+Pontok: magenta vonal = utvonal, feher pont = latnivalo, cian pont = tura 'pois' latnivalo, sarga kor = repter

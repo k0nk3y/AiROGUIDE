@@ -1,0 +1,23 @@
+machu-picchu/full
+   racs 244x160, cella 0.40 km (39040 pont) ...
+   (~ -> Ollantaytambo: csak 1.4x-es faltureshatarral van ut)
+   (Ollantaytambo -> ~: csak 1.4x-es faltureshatarral van ut)
+   (~ -> ~: csak 1.4x-es faltureshatarral van ut)
+   (~ -> ~: csak 1.4x-es faltureshatarral van ut)
+   (~ -> ~: csak 1.4x-es faltureshatarral van ut)
+   (~ -> ~: csak 1.4x-es faltureshatarral van ut)
+   (~ -> ~: csak 1.4x-es faltureshatarral van ut)
+   (~ -> ~: csak 1.4x-es faltureshatarral van ut)
+   (~ -> ~: csak 1.4x-es faltureshatarral van ut)
+   (~ -> ~: csak 1.4x-es faltureshatarral van ut)
+   (~ -> ~: csak 1.4x-es faltureshatarral van ut)
+   (~ -> ~: csak 1.4x-es faltureshatarral van ut)
+   (~ -> ~: csak 1.4x-es faltureshatarral van ut)
+   (~ -> ~: csak 1.4x-es faltureshatarral van ut)
+   90 -> 536 pont (1 latnivalo a falon belul, pois-ba)
+   racs 203x138, cella 0.50 km (28014 pont) ...
+   kesz: data/terrain_map/machu-picchu__full__auto.png (medence 43%)
+
+KESZ. 1 valtozat. Fajlok: data/tours_javaslat.json, data/terrain_map/*__auto.png
+
+[kilepesi kod 0, 2 mp]

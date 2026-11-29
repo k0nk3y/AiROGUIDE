@@ -1,0 +1,5 @@
+tenerife/la-gomera-auto  repter szintje: 214 m, repulesi magassag: 6000 ft, cella 0.50 km, fal: > 1100 ft/km
+racs 169x94, kep 507x324 px; terulet kb. 84 x 47 km
+elerheto medence: 5510 cella (35%)
+Jelmagyarazat (alul, balrol jobbra): repter ALATT (kek) | 0-200 m (zold) | 200-400 | 400-600 | 600-800 | 800-1000 | >1000 m (voros) | fal (fekete) | nem elerheto (halvany)
+Pontok: magenta vonal = utvonal, feher pont = latnivalo, cian pont = tura 'pois' latnivalo, sarga kor = repter

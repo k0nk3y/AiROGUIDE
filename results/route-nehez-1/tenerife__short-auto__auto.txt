@@ -1,0 +1,5 @@
+tenerife/short-auto  repter szintje: 55 m, repulesi magassag: 10500 ft, cella 0.50 km, fal: > 1100 ft/km
+racs 86x94, kep 258x324 px; terulet kb. 43 x 47 km
+elerheto medence: 5764 cella (71%)
+Jelmagyarazat (alul, balrol jobbra): repter ALATT (kek) | 0-200 m (zold) | 200-400 | 400-600 | 600-800 | 800-1000 | >1000 m (voros) | fal (fekete) | nem elerheto (halvany)
+Pontok: magenta vonal = utvonal, feher pont = latnivalo, cian pont = tura 'pois' latnivalo, sarga kor = repter

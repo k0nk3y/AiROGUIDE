@@ -1,0 +1,5 @@
+machu-picchu/full
+
+KESZ. 0 valtozat. Fajlok: data/tours_javaslat.json, data/terrain_map/*__auto.png
+
+[kilepesi kod 0, 0 mp]

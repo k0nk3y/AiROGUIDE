@@ -1,0 +1,5 @@
+tibet-lhasa/loop-auto  repter szintje: 3570 m, repulesi magassag: 18500 ft, cella 0.50 km, fal: > 1100 ft/km
+racs 239x195, kep 717x627 px; terulet kb. 120 x 98 km
+elerheto medence: 32112 cella (69%)
+Jelmagyarazat (alul, balrol jobbra): repter ALATT (kek) | 0-200 m (zold) | 200-400 | 400-600 | 600-800 | 800-1000 | >1000 m (voros) | fal (fekete) | nem elerheto (halvany)
+Pontok: magenta vonal = utvonal, feher pont = latnivalo, cian pont = tura 'pois' latnivalo, sarga kor = repter

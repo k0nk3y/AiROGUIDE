@@ -1,0 +1,7 @@
+machu-picchu/full
+   racs 188x120, cella 0.50 km (22560 pont) ...
+   kesz: data/terrain_map/machu-picchu__full.png (medence 2%)
+
+KESZ. 1 terkep.
+
+[kilepesi kod 0, 1 mp]

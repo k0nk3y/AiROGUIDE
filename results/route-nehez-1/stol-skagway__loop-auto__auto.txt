@@ -1,0 +1,5 @@
+stol-skagway/loop-auto  repter szintje: 12 m, repulesi magassag: 5500 ft, cella 0.50 km, fal: > 1100 ft/km
+racs 72x136, kep 216x450 px; terulet kb. 36 x 68 km
+elerheto medence: 2895 cella (30%)
+Jelmagyarazat (alul, balrol jobbra): repter ALATT (kek) | 0-200 m (zold) | 200-400 | 400-600 | 600-800 | 800-1000 | >1000 m (voros) | fal (fekete) | nem elerheto (halvany)
+Pontok: magenta vonal = utvonal, feher pont = latnivalo, cian pont = tura 'pois' latnivalo, sarga kor = repter

@@ -1,0 +1,5 @@
+arequipa-colca/loop-auto  repter szintje: 2555 m, repulesi magassag: 19500 ft, cella 0.50 km, fal: > 1100 ft/km
+racs 127x210, kep 381x672 px; terulet kb. 64 x 105 km
+elerheto medence: 24168 cella (91%)
+Jelmagyarazat (alul, balrol jobbra): repter ALATT (kek) | 0-200 m (zold) | 200-400 | 400-600 | 600-800 | 800-1000 | >1000 m (voros) | fal (fekete) | nem elerheto (halvany)
+Pontok: magenta vonal = utvonal, feher pont = latnivalo, cian pont = tura 'pois' latnivalo, sarga kor = repter

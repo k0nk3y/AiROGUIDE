@@ -1,0 +1,5 @@
+darjeeling-sikkim/long-auto  repter szintje: 126 m, repulesi magassag: 14000 ft, cella 0.50 km, fal: > 1100 ft/km
+racs 90x181, kep 270x585 px; terulet kb. 45 x 90 km
+elerheto medence: 9945 cella (61%)
+Jelmagyarazat (alul, balrol jobbra): repter ALATT (kek) | 0-200 m (zold) | 200-400 | 400-600 | 600-800 | 800-1000 | >1000 m (voros) | fal (fekete) | nem elerheto (halvany)
+Pontok: magenta vonal = utvonal, feher pont = latnivalo, cian pont = tura 'pois' latnivalo, sarga kor = repter

@@ -1,0 +1,5 @@
+oahu/molokai-auto  repter szintje: 20 m, repulesi magassag: 5000 ft, cella 0.50 km, fal: > 1100 ft/km
+racs 147x68, kep 441x246 px; terulet kb. 74 x 34 km
+elerheto medence: 9207 cella (92%)
+Jelmagyarazat (alul, balrol jobbra): repter ALATT (kek) | 0-200 m (zold) | 200-400 | 400-600 | 600-800 | 800-1000 | >1000 m (voros) | fal (fekete) | nem elerheto (halvany)
+Pontok: magenta vonal = utvonal, feher pont = latnivalo, cian pont = tura 'pois' latnivalo, sarga kor = repter

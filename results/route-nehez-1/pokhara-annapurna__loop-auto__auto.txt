@@ -1,0 +1,5 @@
+pokhara-annapurna/loop-auto  repter szintje: 821 m, repulesi magassag: 17000 ft, cella 0.50 km, fal: > 1100 ft/km
+racs 95x77, kep 285x273 px; terulet kb. 48 x 38 km
+elerheto medence: 3418 cella (47%)
+Jelmagyarazat (alul, balrol jobbra): repter ALATT (kek) | 0-200 m (zold) | 200-400 | 400-600 | 600-800 | 800-1000 | >1000 m (voros) | fal (fekete) | nem elerheto (halvany)
+Pontok: magenta vonal = utvonal, feher pont = latnivalo, cian pont = tura 'pois' latnivalo, sarga kor = repter
