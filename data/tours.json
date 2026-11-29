@@ -11514,6 +11514,97 @@
       ],
       "LTAZ"
      ]
+    },
+    {
+     "id": "full-auto",
+     "kind": "loop",
+     "kt": 105,
+     "alt_ft": 8000,
+     "stol": false,
+     "label": {
+      "en": "Cappadocia loop (auto)",
+      "hu": "Kappadókia-kör (auto)",
+      "de": "Kappadokien-Runde (auto)",
+      "es": "Circuito de Capadocia (auto)",
+      "fr": "Boucle de Cappadoce (auto)",
+      "it": "Giro della Cappadocia (auto)",
+      "pl": "Pętla po Kapadocji (auto)",
+      "ru": "Круг над Каппадокией (auto)",
+      "sk": "Okruh Kapadócia (auto)",
+      "zh": "卡帕多奇亚环线 (auto)"
+     },
+     "desc": {
+      "en": "About an hour: Avanos, Göreme, Derinkuyu and Mount Erciyes.",
+      "hu": "Kb. egy óra: Avanos, Göreme, Derinkuyu és az Erciyes-hegy.",
+      "de": "Etwa eine Stunde: Avanos, Göreme, Derinkuyu und der Erciyes.",
+      "es": "Aproximadamente una hora: Avanos, Göreme, Derinkuyu y el monte Erciyes.",
+      "fr": "Environ une heure : Avanos, Göreme, Derinkuyu et le mont Erciyes.",
+      "it": "Circa un'ora: Avanos, Göreme, Derinkuyu e il Monte Erciyes.",
+      "pl": "Około godziny: Avanos, Göreme, Derinkuyu i góra Erciyes.",
+      "ru": "Около часа: Аванос, Гёреме, Деринкую и гора Эрджиес.",
+      "sk": "Asi hodina: Avanos, Göreme, Derinkuyu a hora Erciyes.",
+      "zh": "约一小时：阿瓦诺斯、格雷梅、代林库尤和埃尔吉耶斯山。"
+     },
+     "pts": [
+      "LTAZ",
+      [
+       "Derinkuyu Underground City",
+       38.373,
+       34.734
+      ],
+      [
+       "~",
+       38.5037,
+       35.0651
+      ],
+      [
+       "~",
+       38.5363,
+       35.1158
+      ],
+      [
+       "~",
+       38.5399,
+       35.1389
+      ],
+      [
+       "~",
+       38.6448,
+       35.3418
+      ],
+      [
+       "~",
+       38.6485,
+       35.3879
+      ],
+      [
+       "Mount Erciyes",
+       38.6291,
+       35.448
+      ],
+      [
+       "~",
+       38.6485,
+       35.3879
+      ],
+      [
+       "Ürgüp",
+       38.631,
+       34.912
+      ],
+      [
+       "Göreme",
+       38.6431,
+       34.8287
+      ],
+      [
+       "Avanos",
+       38.715,
+       34.845
+      ],
+      "LTAZ"
+     ],
+     "review": "Automatikus terepkovetes (terrain_route) – az eredeti mellett, valassz: eredeti / auto."
     }
    ],
    "pois": [],
@@ -12023,6 +12114,282 @@
       ],
       "LGIR"
      ]
+    },
+    {
+     "id": "grand-auto",
+     "kind": "loop",
+     "kt": 115,
+     "alt_ft": 4000,
+     "stol": false,
+     "label": {
+      "en": "Crete grand loop (auto)",
+      "hu": "Kréta nagy kör (auto)",
+      "de": "Große Kreta-Runde (auto)",
+      "es": "Gran circuito de Creta (auto)",
+      "fr": "Grande boucle de Crète (auto)",
+      "it": "Grande giro di Creta (auto)",
+      "pl": "Wielka pętla po Krecie (auto)",
+      "ru": "Большой круг над Критом (auto)",
+      "sk": "Veľký okruh po Kréte (auto)",
+      "zh": "克里特大环线 (auto)"
+     },
+     "desc": {
+      "en": "The east and south of the island: Spinalonga, Vai palm beach, Zakros, Chrissi island, Matala and Mount Ida.",
+      "hu": "A sziget keleti és déli fele: Spinalonga, a Vai pálmaliget, Zakrosz, Chrissi-sziget, Matala és az Ida-hegy.",
+      "de": "Der Osten und Süden der Insel: Spinalonga, Palmenstrand von Vai, Zakros, Insel Chrissi, Matala und Ida-Gebirge.",
+      "es": "El este y el sur de la isla: Spinalonga, la playa de palmeras de Vai, Zakros, la isla de Chrissi, Matala y el monte Ida.",
+      "fr": "L'est et le sud de l'île : Spinalonga, la plage de palmiers de Vaï, Zakros, l'île de Chrissi, Matala et le mont Ida.",
+      "it": "L'est e il sud dell'isola: Spinalonga, la spiaggia di palme di Vai, Zakros, l'isola di Chrissi, Matala e il Monte Ida.",
+      "pl": "Wschód i południe wyspy: Spinalonga, palmowa plaża Vai, Zakros, wyspa Chrissi, Matala i góra Ida.",
+      "ru": "Восток и юг острова: Спиналонга, пальмовый пляж Вай, Закрос, остров Хрисси, Матала и гора Ида.",
+      "sk": "Východ a juh ostrova: Spinalonga, palmová pláž Vai, Zakros, ostrov Chrissi, Matala a hora Ida.",
+      "zh": "岛屿东部和南部：斯皮纳隆加、拜棕榈海滩、扎克罗斯、克里西岛、马塔拉和伊达山。"
+     },
+     "pts": [
+      "LGIR",
+      [
+       "~",
+       35.3429,
+       25.6791
+      ],
+      [
+       "~",
+       35.3321,
+       25.7276
+      ],
+      [
+       "Spinalonga",
+       35.2989,
+       25.739
+      ],
+      [
+       "Vai Palm Beach",
+       35.252,
+       26.261
+      ],
+      [
+       "~",
+       35.1765,
+       26.3138
+      ],
+      [
+       "~",
+       35.1113,
+       26.283
+      ],
+      [
+       "~",
+       35.1077,
+       26.2786
+      ],
+      [
+       "~",
+       35.1041,
+       26.2742
+      ],
+      [
+       "~",
+       35.1005,
+       26.2698
+      ],
+      [
+       "Zakros",
+       35.098,
+       26.261
+      ],
+      [
+       "~",
+       35.086,
+       26.2609
+      ],
+      [
+       "~",
+       35.086,
+       26.2565
+      ],
+      [
+       "~",
+       35.0643,
+       26.2301
+      ],
+      [
+       "~",
+       35.0607,
+       26.2301
+      ],
+      [
+       "~",
+       35.0571,
+       26.2257
+      ],
+      [
+       "~",
+       35.0498,
+       26.2169
+      ],
+      [
+       "~",
+       35.0498,
+       26.208
+      ],
+      [
+       "~",
+       35.0535,
+       26.1992
+      ],
+      [
+       "~",
+       35.0571,
+       26.1948
+      ],
+      [
+       "~",
+       35.0535,
+       26.1772
+      ],
+      [
+       "~",
+       35.0498,
+       26.1419
+      ],
+      [
+       "~",
+       35.0354,
+       26.1375
+      ],
+      [
+       "~",
+       35.0245,
+       26.1199
+      ],
+      [
+       "~",
+       35.01,
+       26.1023
+      ],
+      [
+       "~",
+       34.9992,
+       26.0714
+      ],
+      [
+       "~",
+       34.934,
+       25.9921
+      ],
+      [
+       "Chrissi Island",
+       34.883,
+       25.705
+      ],
+      [
+       "~",
+       34.9702,
+       25.7408
+      ],
+      [
+       "~",
+       35.0028,
+       25.7232
+      ],
+      [
+       "~",
+       35.0245,
+       25.516
+      ],
+      [
+       "~",
+       35.0245,
+       25.4852
+      ],
+      [
+       "~",
+       35.0317,
+       25.4675
+      ],
+      [
+       "~",
+       35.039,
+       24.8637
+      ],
+      [
+       "Matala",
+       34.994,
+       24.749
+      ],
+      [
+       "~",
+       35.1294,
+       24.965
+      ],
+      [
+       "~",
+       35.1294,
+       24.9915
+      ],
+      [
+       "~",
+       35.1548,
+       25.0444
+      ],
+      [
+       "~",
+       35.1584,
+       25.0488
+      ],
+      [
+       "~",
+       35.1765,
+       25.0488
+      ],
+      [
+       "~",
+       35.1801,
+       25.0532
+      ],
+      [
+       "~",
+       35.1837,
+       25.0576
+      ],
+      [
+       "~",
+       35.2091,
+       25.0841
+      ],
+      [
+       "~",
+       35.2271,
+       25.0885
+      ],
+      [
+       "~",
+       35.2416,
+       25.1061
+      ],
+      [
+       "~",
+       35.2633,
+       25.1105
+      ],
+      [
+       "~",
+       35.2706,
+       25.1237
+      ],
+      [
+       "~",
+       35.2995,
+       25.1414
+      ],
+      [
+       "Knossos Palace",
+       35.298,
+       25.163
+      ],
+      "LGIR"
+     ],
+     "review": "Automatikus terepkovetes (terrain_route) – az eredeti mellett, valassz: eredeti / auto."
     }
    ],
    "pois": [
@@ -13534,6 +13901,97 @@
       ],
       "PHLU"
      ]
+    },
+    {
+     "id": "molokai-auto",
+     "kind": "loop",
+     "kt": 100,
+     "alt_ft": 5000,
+     "stol": true,
+     "label": {
+      "en": "Molokai loop (auto)",
+      "hu": "Molokai-kör (auto)",
+      "de": "Molokai-Runde (auto)",
+      "es": "Circuito de Molokai (auto)",
+      "fr": "Boucle de Molokai (auto)",
+      "it": "Giro di Molokai (auto)",
+      "pl": "Pętla Molokai (auto)",
+      "ru": "Маршрут вокруг Молокаи (auto)",
+      "sk": "Okruh Molokai (auto)",
+      "zh": "莫洛凯岛环线 (auto)"
+     },
+     "desc": {
+      "en": "Kaunakakai, Papohaku, Kamakou and Halawa Valley.",
+      "hu": "Kaunakakai, Papohaku, Kamakou és a Halawa-völgy.",
+      "de": "Kaunakakai, Papohaku, Kamakou und Halawa-Tal.",
+      "es": "Kaunakakai, Papohaku, Kamakou y valle de Halawa.",
+      "fr": "Kaunakakai, Papohaku, Kamakou et vallée de Halawa.",
+      "it": "Kaunakakai, Papohaku, Kamakou e Valle di Halawa.",
+      "pl": "Kaunakakai, Papohaku, Kamakou i dolina Halawa.",
+      "ru": "Каунакакаи, Папохаку, Камаку и долина Халава.",
+      "sk": "Kaunakakai, Papohaku, Kamakou a údolie Halawa.",
+      "zh": "考纳卡凯、帕波哈库、卡马库和哈拉瓦谷。"
+     },
+     "pts": [
+      "PHLU",
+      [
+       "~",
+       21.1893,
+       -156.9383
+      ],
+      [
+       "~",
+       21.1893,
+       -156.7488
+      ],
+      [
+       "~",
+       21.1713,
+       -156.7295
+      ],
+      [
+       "Halawa Valley",
+       21.15,
+       -156.7333
+      ],
+      [
+       "~",
+       21.092,
+       -156.7643
+      ],
+      [
+       "~",
+       21.0704,
+       -156.7991
+      ],
+      [
+       "~",
+       21.0524,
+       -156.8726
+      ],
+      [
+       "~",
+       21.074,
+       -156.9963
+      ],
+      [
+       "Kaunakakai Wharf",
+       21.0884,
+       -157.0278
+      ],
+      [
+       "Papohaku Beach",
+       21.1594,
+       -157.2825
+      ],
+      [
+       "~",
+       21.2074,
+       -156.977
+      ],
+      "PHLU"
+     ],
+     "review": "Automatikus terepkovetes (terrain_route) – az eredeti mellett, valassz: eredeti / auto."
     }
    ],
    "pois": [],
@@ -14989,6 +15447,137 @@
       ],
       "HTKJ"
      ]
+    },
+    {
+     "id": "loop-auto",
+     "kind": "loop",
+     "kt": 110,
+     "alt_ft": 10500,
+     "stol": false,
+     "label": {
+      "en": "Kilimanjaro loop (auto)",
+      "hu": "Kilimandzsáró-kör (auto)",
+      "de": "Kilimandscharo-Runde (auto)",
+      "es": "Circuito del Kilimanjaro (auto)",
+      "fr": "Boucle du Kilimandjaro (auto)",
+      "it": "Giro del Kilimangiaro (auto)",
+      "pl": "Pętla Kilimandżaro (auto)",
+      "ru": "Круг над Килиманджаро (auto)",
+      "sk": "Okruh Kilimandžáro (auto)",
+      "zh": "乞力马扎罗环线 (auto)"
+     },
+     "desc": {
+      "en": "Mount Meru, Amboseli and the summit of Kilimanjaro.",
+      "hu": "A Meru-hegy, Amboseli és a Kilimandzsáró csúcsa.",
+      "de": "Mount Meru, Amboseli und der Gipfel des Kilimandscharo.",
+      "es": "El monte Meru, Amboseli y la cumbre del Kilimanjaro.",
+      "fr": "Le mont Meru, Amboseli et le sommet du Kilimandjaro.",
+      "it": "Monte Meru, Amboseli e la vetta del Kilimangiaro.",
+      "pl": "Góra Meru, Amboseli i szczyt Kilimandżaro.",
+      "ru": "Гора Меру, Амбосели и вершина Килиманджаро.",
+      "sk": "Hora Meru, Amboseli a vrchol Kilimandžára.",
+      "zh": "梅鲁山、安博塞利和乞力马扎罗山顶。"
+     },
+     "pts": [
+      "HTKJ",
+      [
+       "~",
+       -3.2821,
+       36.8638
+      ],
+      [
+       "~",
+       -3.2496,
+       36.8385
+      ],
+      [
+       "Mount Meru",
+       -3.2544,
+       36.7914
+      ],
+      [
+       "~",
+       -3.246,
+       36.8241
+      ],
+      [
+       "Amboseli National Park",
+       -2.6527,
+       37.2606
+      ],
+      [
+       "~",
+       -2.9893,
+       37.106
+      ],
+      [
+       "~",
+       -3.0616,
+       37.106
+      ],
+      [
+       "~",
+       -3.0941,
+       37.1386
+      ],
+      [
+       "~",
+       -3.0941,
+       37.1422
+      ],
+      [
+       "~",
+       -3.0977,
+       37.1458
+      ],
+      [
+       "~",
+       -3.1122,
+       37.1566
+      ],
+      [
+       "~",
+       -3.123,
+       37.1711
+      ],
+      [
+       "~",
+       -3.1339,
+       37.1783
+      ],
+      [
+       "~",
+       -3.1375,
+       37.1819
+      ],
+      [
+       "~",
+       -3.1411,
+       37.1819
+      ],
+      [
+       "~",
+       -3.17,
+       37.2072
+      ],
+      [
+       "~",
+       -3.2026,
+       37.2723
+      ],
+      [
+       "~",
+       -3.1737,
+       37.3482
+      ],
+      [
+       "Mount Kilimanjaro",
+       -3.1665,
+       37.3556
+      ],
+      "HTKJ"
+     ],
+     "review": "Automatikus terepkovetes (terrain_route) – az eredeti mellett, valassz: eredeti / auto."
     }
    ],
    "pois": [],
@@ -19162,6 +19751,52 @@
       ],
       "FBKI"
      ]
+    },
+    {
+     "id": "okavango-kiri-auto",
+     "kind": "loop",
+     "kt": 100,
+     "alt_ft": 4000,
+     "stol": true,
+     "label": {
+      "en": "Delta loop (auto)",
+      "hu": "Delta-kör (auto)",
+      "de": "Delta-Runde (auto)",
+      "es": "Circuito del delta (auto)",
+      "fr": "Boucle du delta (auto)",
+      "it": "Giro del Delta (auto)",
+      "pl": "Pętla Delty (auto)",
+      "ru": "Маршрут над дельтой (auto)",
+      "sk": "Okruh delty (auto)",
+      "zh": "三角洲环线 (auto)"
+     },
+     "desc": {
+      "en": "Chief's Island, Xakanaxa and Savuti.",
+      "hu": "Chief's Island, Xakanaxa és Savuti.",
+      "de": "Chief's Island, Xakanaxa und Savuti.",
+      "es": "Isla del Jefe, Xakanaxa y Savuti.",
+      "fr": "Île du Chef, Xakanaxa et Savuti.",
+      "it": "Chief's Island, Xakanaxa e Savuti.",
+      "pl": "Wyspa Chiefa, Xakanaxa i Savuti.",
+      "ru": "Остров Чифс, Ксаканакса и Савути.",
+      "sk": "Chief's Island, Xakanaxa a Savuti.",
+      "zh": "酋长岛、沙卡纳萨和萨武提。"
+     },
+     "pts": [
+      "FBKI",
+      [
+       "Chief's Island",
+       -19.45,
+       23.1
+      ],
+      [
+       "Savuti",
+       -18.5667,
+       24.0667
+      ],
+      "FBKI"
+     ],
+     "review": "Automatikus terepkovetes (terrain_route) – az eredeti mellett, valassz: eredeti / auto."
     }
    ],
    "pois": [],
@@ -19356,6 +19991,122 @@
       ],
       "FYSS"
      ]
+    },
+    {
+     "id": "long-auto",
+     "kind": "loop",
+     "kt": 100,
+     "alt_ft": 7000,
+     "stol": false,
+     "label": {
+      "en": "Namib-Naukluft loop (auto)",
+      "hu": "Namib-Naukluft-kör (auto)",
+      "de": "Namib-Naukluft-Runde (auto)",
+      "es": "Circuito Namib-Naukluft (auto)",
+      "fr": "Boucle du Namib-Naukluft (auto)",
+      "it": "Giro del Namib-Naukluft (auto)",
+      "pl": "Pętla Namib-Naukluft (auto)",
+      "ru": "Круг над Намиб-Наукклуфт (auto)",
+      "sk": "Okruh Namib-Naukluft (auto)",
+      "zh": "纳米布-诺克卢福特环线 (auto)"
+     },
+     "desc": {
+      "en": "About an hour: the dunes, the Tsauchab valley and the Naukluft Mountains.",
+      "hu": "Kb. egy óra: a dűnék, a Tsauchab völgye és a Naukluft-hegység.",
+      "de": "Etwa eine Stunde: die Dünen, das Tsauchab-Tal und das Naukluftgebirge.",
+      "es": "Aproximadamente una hora: las dunas, el valle del Tsauchab y las montañas Naukluft.",
+      "fr": "Environ une heure : les dunes, la vallée du Tsauchab et les monts Naukluft.",
+      "it": "Circa un'ora: le dune, la valle del Tsauchab e i Monti Naukluft.",
+      "pl": "Około godziny: wydmy, dolina Tsauchab i góry Naukluft.",
+      "ru": "Около часа: дюны, долина Цаухаб и горы Наукклуфт.",
+      "sk": "Asi hodina: dúny, údolie Tsauchab a pohorie Naukluft.",
+      "zh": "约一小时：沙丘、措查布河谷和诺克卢福特山脉。"
+     },
+     "pts": [
+      "FYSS",
+      [
+       "~",
+       -24.6687,
+       15.5979
+      ],
+      [
+       "Dune 45",
+       -24.7255,
+       15.473
+      ],
+      [
+       "Sossusvlei",
+       -24.7275,
+       15.3405
+      ],
+      [
+       "Big Daddy Dune",
+       -24.741,
+       15.285
+      ],
+      [
+       "~",
+       -24.7228,
+       15.289
+      ],
+      [
+       "~",
+       -24.7084,
+       15.3048
+      ],
+      [
+       "~",
+       -24.6976,
+       15.3761
+      ],
+      [
+       "~",
+       -24.6795,
+       15.4157
+      ],
+      [
+       "~",
+       -24.6687,
+       15.4276
+      ],
+      [
+       "~",
+       -24.6615,
+       15.4672
+      ],
+      [
+       "~",
+       -24.5821,
+       15.5543
+      ],
+      [
+       "~",
+       -24.2862,
+       15.9464
+      ],
+      [
+       "~",
+       -24.2754,
+       15.9543
+      ],
+      [
+       "Naukluft Mountains",
+       -24.25,
+       15.982
+      ],
+      [
+       "~",
+       -24.4089,
+       15.8196
+      ],
+      [
+       "~",
+       -24.4161,
+       15.8196
+      ],
+      "FYSS"
+     ],
+     "review": "Automatikus terepkovetes (terrain_route) – az eredeti mellett, valassz: eredeti / auto."
     }
    ],
    "pois": [],
@@ -21185,6 +21936,257 @@
      "review": "2. kör – eredeti útvonal – mellette a javított (-javitott), válassz"
     },
     {
+     "id": "kantishna-auto",
+     "kind": "loop",
+     "kt": 100,
+     "alt_ft": 12000,
+     "stol": true,
+     "label": {
+      "en": "Denali loop (auto)",
+      "hu": "Denali-kör (auto)",
+      "de": "Denali-Runde (auto)",
+      "es": "Circuito del Denali (auto)",
+      "fr": "Boucle du Denali (auto)",
+      "it": "Giro del Denali (auto)",
+      "pl": "Pętla Denali (auto)",
+      "ru": "Маршрут вокруг Денали (auto)",
+      "sk": "Okruh Denali (auto)",
+      "zh": "德纳里环线 (auto)"
+     },
+     "desc": {
+      "en": "Wonder Lake, Muldrow Glacier and Denali.",
+      "hu": "Wonder-tó, Muldrow-gleccser és a Denali.",
+      "de": "Wonder Lake, Muldrow-Gletscher und Denali.",
+      "es": "Lago Wonder, glaciar Muldrow y Denali.",
+      "fr": "Lac Wonder, glacier Muldrow et Denali.",
+      "it": "Lago Wonder, Ghiacciaio Muldrow e Denali.",
+      "pl": "Wonder Lake, lodowiec Muldrow i Denali.",
+      "ru": "Озеро Уандер, ледник Малдроу и Денали.",
+      "sk": "Jazero Wonder, ľadovec Muldrow a Denali.",
+      "zh": "奇迹湖、马尔德罗冰川和德纳里。"
+     },
+     "pts": [
+      "5Z5",
+      [
+       "~",
+       63.5342,
+       -150.9784
+      ],
+      [
+       "~",
+       63.5305,
+       -150.9784
+      ],
+      [
+       "~",
+       63.5269,
+       -150.9703
+      ],
+      [
+       "~",
+       63.2738,
+       -150.9784
+      ],
+      [
+       "~",
+       63.2557,
+       -150.9864
+      ],
+      [
+       "~",
+       63.2015,
+       -150.9622
+      ],
+      [
+       "~",
+       63.1907,
+       -150.9784
+      ],
+      [
+       "~",
+       63.1509,
+       -151.0511
+      ],
+      [
+       "~",
+       63.1473,
+       -151.1077
+      ],
+      [
+       "~",
+       63.1437,
+       -151.1158
+      ],
+      [
+       "~",
+       63.14,
+       -151.1239
+      ],
+      [
+       "~",
+       63.122,
+       -151.1481
+      ],
+      [
+       "~",
+       63.1147,
+       -151.1643
+      ],
+      [
+       "~",
+       63.1111,
+       -151.1724
+      ],
+      [
+       "~",
+       63.1039,
+       -151.1804
+      ],
+      [
+       "~",
+       63.0967,
+       -151.1804
+      ],
+      [
+       "~",
+       63.0894,
+       -151.1481
+      ],
+      [
+       "Denali",
+       63.0855,
+       -151.1415
+      ],
+      [
+       "~",
+       63.0894,
+       -151.1481
+      ],
+      [
+       "~",
+       63.0967,
+       -151.1804
+      ],
+      [
+       "~",
+       63.1075,
+       -151.1804
+      ],
+      [
+       "~",
+       63.1111,
+       -151.1724
+      ],
+      [
+       "~",
+       63.1147,
+       -151.1643
+      ],
+      [
+       "~",
+       63.1292,
+       -151.1319
+      ],
+      [
+       "~",
+       63.14,
+       -151.1239
+      ],
+      [
+       "~",
+       63.1437,
+       -151.1158
+      ],
+      [
+       "~",
+       63.1509,
+       -151.0834
+      ],
+      [
+       "~",
+       63.1509,
+       -151.0592
+      ],
+      [
+       "~",
+       63.1726,
+       -151.0107
+      ],
+      [
+       "~",
+       63.187,
+       -150.9864
+      ],
+      [
+       "~",
+       63.1907,
+       -150.9784
+      ],
+      [
+       "~",
+       63.2015,
+       -150.9622
+      ],
+      [
+       "~",
+       63.2666,
+       -150.9945
+      ],
+      [
+       "~",
+       63.2774,
+       -150.9622
+      ],
+      [
+       "~",
+       63.2774,
+       -150.9541
+      ],
+      [
+       "~",
+       63.3281,
+       -150.8248
+      ],
+      [
+       "~",
+       63.357,
+       -150.6066
+      ],
+      [
+       "~",
+       63.3317,
+       -150.5176
+      ],
+      [
+       "~",
+       63.3244,
+       -150.5176
+      ],
+      [
+       "~",
+       63.3208,
+       -150.5015
+      ],
+      [
+       "~",
+       63.3172,
+       -150.4934
+      ],
+      [
+       "Muldrow Glacier",
+       63.28,
+       -150.5
+      ],
+      [
+       "~",
+       63.3172,
+       -150.4934
+      ],
+      "5Z5"
+     ],
+     "review": "Automatikus terepkovetes (terrain_route) – az eredeti mellett, valassz: eredeti / auto."
+    },
+    {
      "id": "kantishna-javitott",
      "kind": "loop",
      "kt": 100,
@@ -22183,6 +23185,77 @@
       ],
       "SCCF"
      ]
+    },
+    {
+     "id": "long-auto",
+     "kind": "loop",
+     "kt": 110,
+     "alt_ft": 13500,
+     "stol": false,
+     "label": {
+      "en": "Salt flats and lagoons (auto)",
+      "hu": "Sólapok és lagúnák (auto)",
+      "de": "Salzseen und Lagunen (auto)",
+      "es": "Salares y lagunas (auto)",
+      "fr": "Salars et lagunes (auto)",
+      "it": "Saline e lagune (auto)",
+      "pl": "Solniska i laguny (auto)",
+      "ru": "Солончаки и лагуны (auto)",
+      "sk": "Soľné pláne a lagúny (auto)",
+      "zh": "盐湖与泻湖 (auto)"
+     },
+     "desc": {
+      "en": "About two hours: the Valley of the Moon, the Salar de Atacama and Laguna Miscanti.",
+      "hu": "Kb. két óra: a Holdvölgy, a Salar de Atacama és a Miscanti-lagúna.",
+      "de": "Etwa zwei Stunden: das Valle de la Luna, der Salar de Atacama und die Laguna Miscanti.",
+      "es": "Aproximadamente dos horas: el Valle de la Luna, el Salar de Atacama y la laguna Miscanti.",
+      "fr": "Environ deux heures : la vallée de la Lune, le Salar d'Atacama et la Laguna Miscanti.",
+      "it": "Circa due ore: la Valle de la Luna, il Salar de Atacama e la Laguna Miscanti.",
+      "pl": "Około dwóch godzin: Dolina Księżycowa, Salar de Atacama i Laguna Miscanti.",
+      "ru": "Около двух часов: Лунная долина, Салар-де-Атакама и лагуна Мисканти.",
+      "sk": "Asi dve hodiny: Údolie Mesiaca, Salar de Atacama a Laguna Miscanti.",
+      "zh": "约两小时：月亮谷、阿塔卡马盐湖和米斯坎蒂泻湖。"
+     },
+     "pts": [
+      "SCCF",
+      [
+       "~",
+       -22.8523,
+       -67.9669
+      ],
+      [
+       "Licancabur",
+       -22.849,
+       -67.9397
+      ],
+      [
+       "~",
+       -23.5205,
+       -67.9355
+      ],
+      [
+       "Laguna Miscanti",
+       -23.7085,
+       -67.8297
+      ],
+      [
+       "~",
+       -23.5891,
+       -67.963
+      ],
+      [
+       "Salar de Atacama",
+       -23.5,
+       -68.3
+      ],
+      [
+       "Valle de la Luna",
+       -22.923,
+       -68.275
+      ],
+      "SCCF"
+     ],
+     "review": "Automatikus terepkovetes (terrain_route) – az eredeti mellett, valassz: eredeti / auto."
     }
    ],
    "pois": [],
@@ -23110,6 +24183,11 @@
      "Pico Ruivo",
      32.759,
      -16.942
+    ],
+    [
+     "Cabo Girão",
+     32.654,
+     -17.0
     ]
    ],
    "kw": "Ponta de São Lourenço São Lourenço-fok Pico Ruivo Pico Ruivo Madeira legmagasabb csúcs Cabo Girão Girão-fok szikla üvegpadló Funchal Funchal főváros Porto Santo Porto Santo sziget Porto Moniz Porto Moniz lávamedence",
@@ -23463,6 +24541,16 @@
      "Mount Teide",
      28.2723,
      -16.6425
+    ],
+    [
+     "Los Órganos",
+     28.185,
+     -17.327
+    ],
+    [
+     "Valle Gran Rey",
+     28.1,
+     -17.3333
     ]
    ],
    "kw": "Playa de las Américas Las Américas Los Gigantes sziklák Los Gigantes Óriások Masca-szurdok Masca Teide Teide vulkán Tenerife Garajonay La Gomera nemzeti park babérerdő Anaga-hegység Anaga Santa Cruz de Tenerife Santa Cruz Tenerife",
@@ -24512,7 +25600,18 @@
      ]
     }
    ],
-   "pois": [],
+   "pois": [
+    [
+     "Tiger's Nest",
+     27.4916,
+     89.3636
+    ],
+    [
+     "Dochula Pass",
+     27.4963,
+     89.745
+    ]
+   ],
    "kw": "Tashichho-dzong Thimphu Tigrisfészek-kolostor Paro Taktsang Tigrisfészek Bhután Jomolhari Chomolhari Punakha-dzong Punakha Dochula-hágó Dochula",
    "img": "Paro Taktsang"
   },
@@ -26484,6 +27583,62 @@
       ],
       "HTSN"
      ]
+    },
+    {
+     "id": "long-auto",
+     "kind": "loop",
+     "kt": 105,
+     "alt_ft": 6000,
+     "stol": false,
+     "label": {
+      "en": "Mara River and Grumeti (auto)",
+      "hu": "Mara-folyó és Grumeti (auto)",
+      "de": "Mara-Fluss und Grumeti (auto)",
+      "es": "Río Mara y Grumeti (auto)",
+      "fr": "Rivière Mara et Grumeti (auto)",
+      "it": "Fiume Mara e Grumeti (auto)",
+      "pl": "Rzeka Mara i Grumeti (auto)",
+      "ru": "Река Мара и Грумети (auto)",
+      "sk": "Rieka Mara a Grumeti (auto)",
+      "zh": "马拉河与格鲁梅蒂河 (auto)"
+     },
+     "desc": {
+      "en": "About an hour and a half: the Lobo Valley, the Mara River crossings and the Grumeti River.",
+      "hu": "Kb. másfél óra: a Lobo-völgy, a Mara-folyó átkelői és a Grumeti-folyó.",
+      "de": "Etwa anderthalb Stunden: das Lobo-Tal, die Mara-Flussüberquerungen und der Grumeti-Fluss.",
+      "es": "Cerca de una hora y media: el valle de Lobo, los cruces del río Mara y el río Grumeti.",
+      "fr": "Environ une heure et demie : la vallée de Lobo, les traversées de la rivière Mara et la rivière Grumeti.",
+      "it": "Circa un'ora e mezza: la Lobo Valley, gli attraversamenti del fiume Mara e il fiume Grumeti.",
+      "pl": "Około półtorej godziny: dolina Lobo, przeprawy przez rzekę Mara i rzeka Grumeti.",
+      "ru": "Около полутора часов: долина Лобо, переправы через реку Мара и река Грумети.",
+      "sk": "Asi hodinu a pol: údolie Lobo, prechody cez rieku Mara a rieka Grumeti.",
+      "zh": "约一个半小时：洛博山谷、马拉河渡口和格鲁梅蒂河。"
+     },
+     "pts": [
+      "HTSN",
+      [
+       "Lobo Valley",
+       -1.85,
+       35.0
+      ],
+      [
+       "Mara River crossing",
+       -1.65,
+       34.95
+      ],
+      [
+       "~",
+       -2.1334,
+       34.2938
+      ],
+      [
+       "Grumeti River",
+       -2.15,
+       34.25
+      ],
+      "HTSN"
+     ],
+     "review": "Automatikus terepkovetes (terrain_route) – az eredeti mellett, valassz: eredeti / auto."
     }
    ],
    "pois": [],
@@ -28242,7 +29397,28 @@
      "review": "1. kör – kézzel tervezett (csúcsok 6–7 km-re, ÉK-i oldalról), terepellenőrzés nélkül"
     }
    ],
-   "pois": [],
+   "pois": [
+    [
+     "Mount Sanford",
+     62.2133,
+     -144.1283
+    ],
+    [
+     "Mount Wrangell",
+     62.0058,
+     -144.0194
+    ],
+    [
+     "Mount Blackburn",
+     61.731,
+     -143.403
+    ],
+    [
+     "Mount Bona",
+     61.3856,
+     -141.7458
+    ]
+   ],
    "kw": "Chitina Chitina Copper River Mount Wrangell Wrangell vulkán Mount Blackburn Blackburn vulkán Wrangell Kennecott bánya Kennecott kísértetváros McCarthy Mount Wrangell Wrangell vulkán Mount Blackburn Blackburn vulkán Wrangell",
    "img": "Kennecott, Alaska|McCarthy, Alaska",
    "new": true
@@ -28828,6 +30004,117 @@
       ],
       "BIVM"
      ]
+    },
+    {
+     "id": "heimaey-auto",
+     "kind": "loop",
+     "kt": 100,
+     "alt_ft": 5500,
+     "stol": true,
+     "label": {
+      "en": "Westman loop (auto)",
+      "hu": "Vestmann-kör (auto)",
+      "de": "Westmännerinseln-Runde (auto)",
+      "es": "Circuito de las Vestmann (auto)",
+      "fr": "Boucle des Vestmann (auto)",
+      "it": "Giro delle Vestmann (auto)",
+      "pl": "Pętla Wysp Westmanna (auto)",
+      "ru": "Маршрут над островами Вестманнаэйяр (auto)",
+      "sk": "Okruh Vestmannaeyjar (auto)",
+      "zh": "韦斯特曼环线 (auto)"
+     },
+     "desc": {
+      "en": "Eldfell, Surtsey, Eyjafjallajökull and Skógafoss.",
+      "hu": "Eldfell, Surtsey, Eyjafjallajökull és Skógafoss.",
+      "de": "Eldfell, Surtsey, Eyjafjallajökull und Skógafoss.",
+      "es": "Eldfell, Surtsey, Eyjafjallajökull y Skógafoss.",
+      "fr": "Eldfell, Surtsey, Eyjafjallajökull et Skógafoss.",
+      "it": "Eldfell, Surtsey, Eyjafjallajökull e Skógafoss.",
+      "pl": "Eldfell, Surtsey, Eyjafjallajökull i Skógafoss.",
+      "ru": "Эльдфедль, Сюртсей, Эйяфьятлайёкюдль и Скоугафосс.",
+      "sk": "Eldfell, Surtsey, Eyjafjallajökull a Skógafoss.",
+      "zh": "埃尔德费尔火山、叙尔特塞岛、艾雅法拉火山和斯科加瀑布。"
+     },
+     "pts": [
+      "BIVM",
+      [
+       "Eldfell",
+       63.4264,
+       -20.2578
+      ],
+      [
+       "~",
+       63.6319,
+       -19.9649
+      ],
+      [
+       "~",
+       63.6716,
+       -19.8678
+      ],
+      [
+       "~",
+       63.6788,
+       -19.7222
+      ],
+      [
+       "~",
+       63.6752,
+       -19.5927
+      ],
+      [
+       "Eyjafjallajökull",
+       63.6681,
+       -19.579
+      ],
+      [
+       "~",
+       63.6716,
+       -19.5766
+      ],
+      [
+       "~",
+       63.6752,
+       -19.5685
+      ],
+      [
+       "~",
+       63.6752,
+       -19.528
+      ],
+      [
+       "~",
+       63.6788,
+       -19.5118
+      ],
+      [
+       "~",
+       63.6571,
+       -19.4795
+      ],
+      [
+       "~",
+       63.585,
+       -19.4471
+      ],
+      [
+       "Skógafoss",
+       63.532,
+       -19.5114
+      ],
+      [
+       "~",
+       63.52,
+       -19.5199
+      ],
+      [
+       "Surtsey",
+       63.3033,
+       -20.6044
+      ],
+      "BIVM"
+     ],
+     "review": "Automatikus terepkovetes (terrain_route) – az eredeti mellett, valassz: eredeti / auto."
     }
    ],
    "pois": [],
@@ -29988,9 +31275,306 @@
       ],
       "LSGG"
      ]
+    },
+    {
+     "id": "loop-auto",
+     "kind": "loop",
+     "kt": 110,
+     "alt_ft": 12500,
+     "stol": false,
+     "label": {
+      "en": "Lake Geneva loop (auto)",
+      "hu": "Genfi-tó kör (auto)",
+      "de": "Genfersee-Runde (auto)",
+      "es": "Circuito del lago Lemán (auto)",
+      "fr": "Boucle du lac Léman (auto)",
+      "it": "Giro del lago di Ginevra (auto)",
+      "pl": "Pętla wokół Jeziora Genewskiego (auto)",
+      "ru": "Круг по Женевскому озеру (auto)",
+      "sk": "Okruh Ženevským jazerom (auto)",
+      "zh": "日内瓦湖环线 (auto)"
+     },
+     "desc": {
+      "en": "Geneva, Lausanne, Lavaux, Chillon and the Mont Blanc massif.",
+      "hu": "Genf, Lausanne, Lavaux, Chillon és a Mont Blanc-hegység.",
+      "de": "Genf, Lausanne, Lavaux, Chillon und das Mont-Blanc-Massiv.",
+      "es": "Ginebra, Lausana, Lavaux, Chillon y el macizo del Mont Blanc.",
+      "fr": "Genève, Lausanne, Lavaux, Chillon et le massif du Mont-Blanc.",
+      "it": "Ginevra, Losanna, Lavaux, Chillon e il massiccio del Monte Bianco.",
+      "pl": "Genewa, Lozanna, Lavaux, Chillon i masyw Mont Blanc.",
+      "ru": "Женева, Лозанна, Лаво, Шильон и массив Монблан.",
+      "sk": "Ženeva, Lausanne, Lavaux, Chillon a masív Mont Blancu.",
+      "zh": "日内瓦、洛桑、拉沃、西庸和勃朗峰山群。"
+     },
+     "pts": [
+      "LSGG",
+      [
+       "Jet d'Eau",
+       46.2074,
+       6.1558
+      ],
+      [
+       "~",
+       46.1759,
+       6.2394
+      ],
+      [
+       "~",
+       46.0746,
+       6.3958
+      ],
+      [
+       "~",
+       46.071,
+       6.5052
+      ],
+      [
+       "~",
+       46.0601,
+       6.573
+      ],
+      [
+       "~",
+       46.0493,
+       6.5886
+      ],
+      [
+       "~",
+       46.0493,
+       6.5939
+      ],
+      [
+       "~",
+       46.0457,
+       6.5991
+      ],
+      [
+       "~",
+       46.0312,
+       6.6147
+      ],
+      [
+       "~",
+       46.0131,
+       6.6199
+      ],
+      [
+       "~",
+       45.9878,
+       6.6303
+      ],
+      [
+       "~",
+       45.9517,
+       6.6356
+      ],
+      [
+       "~",
+       45.93,
+       6.6512
+      ],
+      [
+       "~",
+       45.9155,
+       6.6825
+      ],
+      [
+       "~",
+       45.9264,
+       6.7294
+      ],
+      [
+       "~",
+       45.93,
+       6.7346
+      ],
+      [
+       "~",
+       45.9336,
+       6.7398
+      ],
+      [
+       "~",
+       45.9264,
+       6.7659
+      ],
+      [
+       "~",
+       45.8974,
+       6.7815
+      ],
+      [
+       "~",
+       45.8902,
+       6.7971
+      ],
+      [
+       "~",
+       45.8974,
+       6.8076
+      ],
+      [
+       "~",
+       45.8974,
+       6.8388
+      ],
+      [
+       "~",
+       45.8938,
+       6.7867
+      ],
+      [
+       "~",
+       45.9191,
+       6.7659
+      ],
+      [
+       "~",
+       45.9264,
+       6.7659
+      ],
+      [
+       "~",
+       45.9336,
+       6.7398
+      ],
+      [
+       "~",
+       45.9155,
+       6.6877
+      ],
+      [
+       "~",
+       45.9227,
+       6.6616
+      ],
+      [
+       "~",
+       45.9372,
+       6.646
+      ],
+      [
+       "~",
+       45.9661,
+       6.6303
+      ],
+      [
+       "~",
+       45.9951,
+       6.6303
+      ],
+      [
+       "~",
+       46.0023,
+       6.6251
+      ],
+      [
+       "~",
+       46.0276,
+       6.6147
+      ],
+      [
+       "~",
+       46.0385,
+       6.6095
+      ],
+      [
+       "~",
+       46.0421,
+       6.6043
+      ],
+      [
+       "~",
+       46.0457,
+       6.5991
+      ],
+      [
+       "~",
+       46.0493,
+       6.5939
+      ],
+      [
+       "~",
+       46.0493,
+       6.5886
+      ],
+      [
+       "~",
+       46.0746,
+       6.5522
+      ],
+      [
+       "~",
+       46.0746,
+       6.4531
+      ],
+      [
+       "~",
+       46.0855,
+       6.3801
+      ],
+      [
+       "~",
+       46.1035,
+       6.3541
+      ],
+      [
+       "~",
+       46.2048,
+       6.2915
+      ],
+      [
+       "~",
+       46.2554,
+       6.3332
+      ],
+      [
+       "~",
+       46.3928,
+       6.5313
+      ],
+      [
+       "~",
+       46.4037,
+       6.5991
+      ],
+      [
+       "~",
+       46.4109,
+       6.7242
+      ],
+      [
+       "Chillon Castle",
+       46.4146,
+       6.9276
+      ],
+      [
+       "Lavaux",
+       46.49,
+       6.73
+      ],
+      [
+       "~",
+       46.4868,
+       6.7137
+      ],
+      [
+       "Lausanne",
+       46.5197,
+       6.6323
+      ],
+      "LSGG"
+     ],
+     "review": "Automatikus terepkovetes (terrain_route) – az eredeti mellett, valassz: eredeti / auto."
     }
    ],
-   "pois": [],
+   "pois": [
+    [
+     "Mont Blanc",
+     45.8935,
+     6.8418
+    ]
+   ],
    "kw": "Jet d'Eau Genf szökőkút Mont Blanc Mont Blanc Chillon-vár Chillon Montreux Lavaux Lavaux szőlőteraszok Lausanne Lausanne",
    "img": "Château de Chillon|Lavaux"
   },
@@ -30924,6 +32508,287 @@
      "review": "2. kör – eredeti útvonal – mellette a javított (-javitott), válassz"
     },
     {
+     "id": "loop-auto",
+     "kind": "loop",
+     "kt": 110,
+     "alt_ft": 6000,
+     "stol": false,
+     "label": {
+      "en": "Sea to Sky (auto)",
+      "hu": "Tengertől az égig (auto)",
+      "de": "Sea to Sky (auto)",
+      "es": "Del mar al cielo (auto)",
+      "fr": "De la mer au ciel (auto)",
+      "it": "Sea to Sky (auto)",
+      "pl": "Od morza do nieba (auto)",
+      "ru": "От моря до неба (auto)",
+      "sk": "Od mora k oblohe (auto)",
+      "zh": "海天公路 (auto)"
+     },
+     "desc": {
+      "en": "Stanley Park, Grouse Mountain, Howe Sound and Whistler.",
+      "hu": "Stanley Park, Grouse Mountain, Howe Sound és Whistler.",
+      "de": "Stanley Park, Grouse Mountain, Howe Sound und Whistler.",
+      "es": "Stanley Park, Grouse Mountain, Howe Sound y Whistler.",
+      "fr": "Stanley Park, Grouse Mountain, Howe Sound et Whistler.",
+      "it": "Stanley Park, Grouse Mountain, Howe Sound e Whistler.",
+      "pl": "Stanley Park, Grouse Mountain, Howe Sound i Whistler.",
+      "ru": "Стэнли-парк, гора Граус, Хау-Саунд и Уистлер.",
+      "sk": "Stanley Park, Grouse Mountain, Howe Sound a Whistler.",
+      "zh": "斯坦利公园、松鸡山、豪湾和惠斯勒。"
+     },
+     "pts": [
+      "CYVR",
+      [
+       "Stanley Park",
+       49.3043,
+       -123.1443
+      ],
+      [
+       "~",
+       49.3605,
+       -123.0703
+      ],
+      [
+       "~",
+       49.3749,
+       -123.0759
+      ],
+      [
+       "Grouse Mountain",
+       49.379,
+       -123.083
+      ],
+      [
+       "~",
+       49.3749,
+       -123.0759
+      ],
+      [
+       "~",
+       49.3605,
+       -123.0703
+      ],
+      [
+       "~",
+       49.3388,
+       -123.1319
+      ],
+      [
+       "~",
+       49.3352,
+       -123.2383
+      ],
+      [
+       "~",
+       49.3388,
+       -123.2607
+      ],
+      [
+       "~",
+       49.346,
+       -123.2719
+      ],
+      [
+       "~",
+       49.393,
+       -123.2831
+      ],
+      [
+       "~",
+       49.6027,
+       -123.2551
+      ],
+      [
+       "~",
+       49.6063,
+       -123.2495
+      ],
+      [
+       "~",
+       49.6533,
+       -123.2215
+      ],
+      [
+       "~",
+       49.6678,
+       -123.1991
+      ],
+      [
+       "~",
+       49.675,
+       -123.1823
+      ],
+      [
+       "~",
+       49.7509,
+       -123.1487
+      ],
+      [
+       "~",
+       49.8377,
+       -123.1543
+      ],
+      [
+       "~",
+       49.8593,
+       -123.1711
+      ],
+      [
+       "~",
+       49.9063,
+       -123.1599
+      ],
+      [
+       "~",
+       49.91,
+       -123.1655
+      ],
+      [
+       "~",
+       49.9353,
+       -123.1655
+      ],
+      [
+       "~",
+       49.9389,
+       -123.1711
+      ],
+      [
+       "~",
+       50.0618,
+       -123.0983
+      ],
+      [
+       "~",
+       50.0654,
+       -123.0927
+      ],
+      [
+       "~",
+       50.0799,
+       -123.0647
+      ],
+      [
+       "~",
+       50.0799,
+       -123.0535
+      ],
+      [
+       "~",
+       50.0907,
+       -123.0255
+      ],
+      [
+       "~",
+       50.0943,
+       -122.9975
+      ],
+      [
+       "~",
+       50.1124,
+       -122.9695
+      ],
+      [
+       "Whistler",
+       50.1163,
+       -122.9574
+      ],
+      [
+       "~",
+       50.0907,
+       -123.0087
+      ],
+      [
+       "~",
+       50.0907,
+       -123.0255
+      ],
+      [
+       "~",
+       50.0726,
+       -123.0815
+      ],
+      [
+       "~",
+       50.0654,
+       -123.0927
+      ],
+      [
+       "~",
+       50.0618,
+       -123.0983
+      ],
+      [
+       "~",
+       49.9389,
+       -123.1711
+      ],
+      [
+       "~",
+       49.9316,
+       -123.1655
+      ],
+      [
+       "~",
+       49.9172,
+       -123.1711
+      ],
+      [
+       "~",
+       49.9136,
+       -123.1655
+      ],
+      [
+       "~",
+       49.91,
+       -123.1655
+      ],
+      [
+       "~",
+       49.9027,
+       -123.1599
+      ],
+      [
+       "~",
+       49.8557,
+       -123.1711
+      ],
+      [
+       "~",
+       49.8377,
+       -123.1543
+      ],
+      [
+       "~",
+       49.7111,
+       -123.1543
+      ],
+      [
+       "Howe Sound",
+       49.65,
+       -123.2
+      ],
+      [
+       "~",
+       49.6424,
+       -123.2159
+      ],
+      [
+       "~",
+       49.4978,
+       -123.2775
+      ],
+      [
+       "~",
+       49.3279,
+       -123.2775
+      ],
+      "CYVR"
+     ],
+     "review": "Automatikus terepkovetes (terrain_route) – az eredeti mellett, valassz: eredeti / auto."
+    },
+    {
      "id": "loop-javitott",
      "kind": "loop",
      "kt": 110,
@@ -31169,7 +33034,13 @@
      ]
     }
    ],
-   "pois": [],
+   "pois": [
+    [
+     "Aconcagua",
+     -32.6532,
+     -70.0109
+    ]
+   ],
    "kw": "Santiago Santiago de Chile Aconcagua Aconcagua Amerika legmagasabb Valparaíso Valparaiso színes dombok",
    "img": "Santiago|Aconcagua"
   },
@@ -31296,6 +33167,72 @@
       "SAZS"
      ],
      "review": "2. kör – eredeti útvonal – mellette a javított (-javitott), válassz"
+    },
+    {
+     "id": "loop-auto",
+     "kind": "loop",
+     "kt": 100,
+     "alt_ft": 8000,
+     "stol": false,
+     "label": {
+      "en": "Nahuel Huapi (auto)",
+      "hu": "Nahuel Huapi (auto)",
+      "de": "Nahuel Huapi (auto)",
+      "es": "Nahuel Huapi (auto)",
+      "fr": "Nahuel Huapi (auto)",
+      "it": "Nahuel Huapi (auto)",
+      "pl": "Nahuel Huapi (auto)",
+      "ru": "Науэль-Уапи (auto)",
+      "sk": "Nahuel Huapi (auto)",
+      "zh": "纳韦尔瓦皮湖 (auto)"
+     },
+     "desc": {
+      "en": "Cerro Catedral, Cerro Tronador and Lake Nahuel Huapi.",
+      "hu": "A Cerro Catedral, a Cerro Tronador és a Nahuel Huapi-tó.",
+      "de": "Cerro Catedral, Cerro Tronador und der Nahuel-Huapi-See.",
+      "es": "Cerro Catedral, cerro Tronador y lago Nahuel Huapi.",
+      "fr": "Cerro Catedral, Cerro Tronador et lac Nahuel Huapi.",
+      "it": "Cerro Catedral, Cerro Tronador e il lago Nahuel Huapi.",
+      "pl": "Cerro Catedral, Cerro Tronador i jezioro Nahuel Huapi.",
+      "ru": "Серро-Катедраль, Серро-Тронадор и озеро Науэль-Уапи.",
+      "sk": "Cerro Catedral, Cerro Tronador a jazero Nahuel Huapi.",
+      "zh": "卡特德拉尔山、特罗纳多尔山和纳韦尔瓦皮湖。"
+     },
+     "pts": [
+      "SAZS",
+      [
+       "~",
+       -40.9534,
+       -71.516
+      ],
+      [
+       "Isla Victoria",
+       -40.91,
+       -71.54
+      ],
+      [
+       "~",
+       -41.0075,
+       -71.4874
+      ],
+      [
+       "~",
+       -41.1555,
+       -71.4396
+      ],
+      [
+       "Cerro Catedral",
+       -41.17,
+       -71.44
+      ],
+      [
+       "~",
+       -41.1807,
+       -71.43
+      ],
+      "SAZS"
+     ],
+     "review": "Automatikus terepkovetes (terrain_route) – az eredeti mellett, valassz: eredeti / auto."
     },
     {
      "id": "loop-javitott",
@@ -32906,6 +34843,172 @@
      "review": "2. kör – eredeti útvonal – mellette a javított (-javitott), válassz"
     },
     {
+     "id": "long-auto",
+     "kind": "loop",
+     "kt": 110,
+     "alt_ft": 8000,
+     "stol": false,
+     "label": {
+      "en": "Volcanic plateau (auto)",
+      "hu": "Vulkáni fennsík (auto)",
+      "de": "Vulkanplateau (auto)",
+      "es": "Meseta volcánica (auto)",
+      "fr": "Plateau volcanique (auto)",
+      "it": "Altopiano vulcanico (auto)",
+      "pl": "Płaskowyż wulkaniczny (auto)",
+      "ru": "Вулканическое плато (auto)",
+      "sk": "Sopečná plošina (auto)",
+      "zh": "火山高原 (auto)"
+     },
+     "desc": {
+      "en": "Mount Tarawera, Wai-O-Tapu, Lake Taupō, Ruapehu and Ngauruhoe.",
+      "hu": "A Mount Tarawera, Wai-O-Tapu, a Taupō-tó, a Ruapehu és a Ngauruhoe.",
+      "de": "Mount Tarawera, Wai-O-Tapu, Lake Taupō, Ruapehu und Ngauruhoe.",
+      "es": "Monte Tarawera, Wai-O-Tapu, lago Taupō, Ruapehu y Ngauruhoe.",
+      "fr": "Mont Tarawera, Wai-O-Tapu, lac Taupō, Ruapehu et Ngauruhoe.",
+      "it": "Monte Tarawera, Wai-O-Tapu, lago Taupō, Ruapehu e Ngauruhoe.",
+      "pl": "Mount Tarawera, Wai-O-Tapu, jezioro Taupō, Ruapehu i Ngauruhoe.",
+      "ru": "Гора Таравера, Вай-О-Тапу, озеро Таупо, Руапеху и Нгаурухоэ.",
+      "sk": "Mount Tarawera, Wai-O-Tapu, jazero Taupō, Ruapehu a Ngauruhoe.",
+      "zh": "塔拉纳威山、怀奥塔普、陶波湖、鲁阿佩胡山和瑙鲁霍伊山。"
+     },
+     "pts": [
+      "NZRO",
+      [
+       "~",
+       -38.1885,
+       176.2855
+      ],
+      [
+       "~",
+       -38.257,
+       176.3179
+      ],
+      [
+       "~",
+       -38.3254,
+       176.3687
+      ],
+      [
+       "Wai-O-Tapu",
+       -38.359,
+       176.366
+      ],
+      [
+       "Lake Taupo",
+       -38.6857,
+       176.0702
+      ],
+      [
+       "~",
+       -39.1326,
+       175.7445
+      ],
+      [
+       "~",
+       -39.1651,
+       175.6983
+      ],
+      [
+       "~",
+       -39.1507,
+       175.652
+      ],
+      [
+       "~",
+       -39.1507,
+       175.6428
+      ],
+      [
+       "~",
+       -39.1507,
+       175.6382
+      ],
+      [
+       "~",
+       -39.1543,
+       175.6335
+      ],
+      [
+       "~",
+       -39.1579,
+       175.6335
+      ],
+      [
+       "~",
+       -39.1543,
+       175.6335
+      ],
+      [
+       "~",
+       -39.1507,
+       175.6382
+      ],
+      [
+       "~",
+       -39.1579,
+       175.6659
+      ],
+      [
+       "~",
+       -39.1795,
+       175.6751
+      ],
+      [
+       "~",
+       -39.2552,
+       175.6289
+      ],
+      [
+       "~",
+       -39.2768,
+       175.5965
+      ],
+      [
+       "~",
+       -39.2804,
+       175.578
+      ],
+      [
+       "~",
+       -39.2624,
+       175.6243
+      ],
+      [
+       "~",
+       -38.2281,
+       176.526
+      ],
+      [
+       "Mount Tarawera",
+       -38.229,
+       176.503
+      ],
+      [
+       "~",
+       -38.2245,
+       176.4982
+      ],
+      [
+       "~",
+       -38.2101,
+       176.5028
+      ],
+      [
+       "~",
+       -38.1416,
+       176.3919
+      ],
+      [
+       "~",
+       -38.1128,
+       176.3595
+      ],
+      "NZRO"
+     ],
+     "review": "Automatikus terepkovetes (terrain_route) – az eredeti mellett, valassz: eredeti / auto."
+    },
+    {
      "id": "long-javitott",
      "kind": "loop",
      "kt": 110,
@@ -32977,6 +35080,11 @@
      "Mount Ruapehu",
      -39.284,
      175.564
+    ],
+    [
+     "Mount Ngauruhoe",
+     -39.156,
+     175.632
     ]
    ],
    "kw": "Wai-O-Tapu Wai-O-Tapu geotermikus Taupō-tó Taupo tó Mount Ngauruhoe Ngauruhoe Végzet hegye Mount Ruapehu Ruapehu vulkán Mount Tarawera Tarawera vulkán",
@@ -34969,6 +37077,157 @@
       ],
       "MMSD"
      ]
+    },
+    {
+     "id": "loop-auto",
+     "kind": "loop",
+     "kt": 100,
+     "alt_ft": 6500,
+     "stol": false,
+     "label": {
+      "en": "Land's End (auto)",
+      "hu": "Land's End (auto)",
+      "de": "Land's End (auto)",
+      "es": "Land's End (auto)",
+      "fr": "Land's End (auto)",
+      "it": "Land's End (auto)",
+      "pl": "Land's End (auto)",
+      "ru": "Лендс-Энд (auto)",
+      "sk": "Land's End (auto)",
+      "zh": "地角 (auto)"
+     },
+     "desc": {
+      "en": "Cabo San Lucas, Todos Santos, the Sierra de la Laguna and Cabo Pulmo.",
+      "hu": "Cabo San Lucas, Todos Santos, a Sierra de la Laguna és Cabo Pulmo.",
+      "de": "Cabo San Lucas, Todos Santos, die Sierra de la Laguna und Cabo Pulmo.",
+      "es": "Cabo San Lucas, Todos Santos, la Sierra de la Laguna y Cabo Pulmo.",
+      "fr": "Cabo San Lucas, Todos Santos, Sierra de la Laguna et Cabo Pulmo.",
+      "it": "Cabo San Lucas, Todos Santos, la Sierra de la Laguna e Cabo Pulmo.",
+      "pl": "Cabo San Lucas, Todos Santos, Sierra de la Laguna i Cabo Pulmo.",
+      "ru": "Кабо-Сан-Лукас, Тодос-Сантос, Сьерра-де-ла-Лагуна и Кабо-Пульмо.",
+      "sk": "Cabo San Lucas, Todos Santos, Sierra de la Laguna a Cabo Pulmo.",
+      "zh": "圣卢卡斯角、托多斯桑托斯、拉古纳山脉和卡沃普尔莫。"
+     },
+     "pts": [
+      "MMSD",
+      [
+       "Cabo Pulmo",
+       23.438,
+       -109.429
+      ],
+      [
+       "~",
+       23.4218,
+       -109.527
+      ],
+      [
+       "~",
+       23.4181,
+       -109.5427
+      ],
+      [
+       "~",
+       23.4471,
+       -109.778
+      ],
+      [
+       "~",
+       23.476,
+       -109.8133
+      ],
+      [
+       "~",
+       23.4724,
+       -109.8172
+      ],
+      [
+       "~",
+       23.4688,
+       -109.8329
+      ],
+      [
+       "~",
+       23.4688,
+       -109.8682
+      ],
+      [
+       "~",
+       23.4724,
+       -109.8721
+      ],
+      [
+       "~",
+       23.4797,
+       -109.9113
+      ],
+      [
+       "~",
+       23.4905,
+       -109.9544
+      ],
+      [
+       "~",
+       23.4797,
+       -109.9819
+      ],
+      [
+       "~",
+       23.4797,
+       -109.9858
+      ],
+      [
+       "~",
+       23.4833,
+       -109.9897
+      ],
+      [
+       "~",
+       23.4869,
+       -109.9936
+      ],
+      [
+       "~",
+       23.4905,
+       -110.0054
+      ],
+      [
+       "Sierra de la Laguna",
+       23.4945,
+       -110.0078
+      ],
+      [
+       "~",
+       23.5086,
+       -110.0132
+      ],
+      [
+       "~",
+       23.5086,
+       -110.0446
+      ],
+      [
+       "Todos Santos",
+       23.45,
+       -110.225
+      ],
+      [
+       "~",
+       23.0273,
+       -110.0564
+      ],
+      [
+       "El Arco",
+       22.875,
+       -109.894
+      ],
+      [
+       "~",
+       23.0961,
+       -109.7388
+      ],
+      "MMSD"
+     ],
+     "review": "Automatikus terepkovetes (terrain_route) – az eredeti mellett, valassz: eredeti / auto."
     }
    ],
    "pois": [],
@@ -35466,7 +37725,18 @@
      "hi_alt": true
     }
    ],
-   "pois": [],
+   "pois": [
+    [
+     "Dhaulagiri",
+     28.698,
+     83.4356
+    ],
+    [
+     "Kagbeni",
+     28.835,
+     83.779
+    ]
+   ],
    "kw": "Lo Manthang Lo Manthang Mustang Dhaulagiri Dhaulagiri nyolcezres Nilgiri Nilgiri csúcs Muktinath Muktinath templom Kagbeni Kagbeni",
    "img": "Jomsom|Muktinath"
   },
@@ -40848,6 +43118,302 @@
      "review": "2. kör – eredeti útvonal – mellette a javított (-javitott), válassz"
     },
     {
+     "id": "loop-auto",
+     "kind": "loop",
+     "kt": 120,
+     "alt_ft": 5000,
+     "stol": false,
+     "label": {
+      "en": "Arctic loop (auto)",
+      "hu": "Sarkvidéki kör (auto)",
+      "de": "Arktis-Runde (auto)",
+      "es": "Circuito ártico (auto)",
+      "fr": "Boucle arctique (auto)",
+      "it": "Giro artico (auto)",
+      "pl": "Pętla arktyczna (auto)",
+      "ru": "Арктический круг (auto)",
+      "sk": "Arktický okruh (auto)",
+      "zh": "北极环线 (auto)"
+     },
+     "desc": {
+      "en": "Jukkasjärvi, Torneträsk, Abisko and Kebnekaise.",
+      "hu": "Jukkasjärvi, a Torneträsk, Abisko és a Kebnekaise.",
+      "de": "Jukkasjärvi, Torneträsk, Abisko und Kebnekaise.",
+      "es": "Jukkasjärvi, Torneträsk, Abisko y Kebnekaise.",
+      "fr": "Jukkasjärvi, Torneträsk, Abisko et Kebnekaise.",
+      "it": "Jukkasjärvi, Torneträsk, Abisko e Kebnekaise.",
+      "pl": "Jukkasjärvi, Torneträsk, Abisko i Kebnekaise.",
+      "ru": "Юккасъярви, Турнетреск, Абиску и Кебнекайсе.",
+      "sk": "Jukkasjärvi, Torneträsk, Abisko a Kebnekaise.",
+      "zh": "尤卡斯耶尔维、托尔讷湖、阿比斯库和凯布讷山。"
+     },
+     "pts": [
+      "ESNQ",
+      [
+       "~",
+       67.768,
+       18.8169
+      ],
+      [
+       "~",
+       67.7572,
+       18.7589
+      ],
+      [
+       "~",
+       67.7932,
+       18.5463
+      ],
+      [
+       "~",
+       67.7932,
+       18.5076
+      ],
+      [
+       "~",
+       67.8004,
+       18.4883
+      ],
+      [
+       "~",
+       67.8473,
+       18.3529
+      ],
+      [
+       "~",
+       67.8473,
+       18.3336
+      ],
+      [
+       "~",
+       67.8582,
+       18.3046
+      ],
+      [
+       "~",
+       67.8942,
+       18.3239
+      ],
+      [
+       "~",
+       67.9014,
+       18.3433
+      ],
+      [
+       "~",
+       67.9087,
+       18.3916
+      ],
+      [
+       "~",
+       67.9087,
+       18.4883
+      ],
+      [
+       "~",
+       67.9087,
+       18.3819
+      ],
+      [
+       "~",
+       67.905,
+       18.3723
+      ],
+      [
+       "~",
+       67.8978,
+       18.3239
+      ],
+      [
+       "~",
+       67.9195,
+       18.2949
+      ],
+      [
+       "~",
+       67.9519,
+       18.2949
+      ],
+      [
+       "~",
+       67.9555,
+       18.3046
+      ],
+      [
+       "~",
+       67.988,
+       18.3529
+      ],
+      [
+       "~",
+       68.0024,
+       18.3626
+      ],
+      [
+       "~",
+       68.006,
+       18.3626
+      ],
+      [
+       "~",
+       68.0096,
+       18.3723
+      ],
+      [
+       "~",
+       68.0133,
+       18.3819
+      ],
+      [
+       "~",
+       68.0169,
+       18.3916
+      ],
+      [
+       "~",
+       68.0133,
+       18.4206
+      ],
+      [
+       "~",
+       68.0133,
+       18.4496
+      ],
+      [
+       "~",
+       68.0205,
+       18.4689
+      ],
+      [
+       "~",
+       68.0277,
+       18.5366
+      ],
+      [
+       "~",
+       68.0277,
+       18.5463
+      ],
+      [
+       "~",
+       68.0313,
+       18.5559
+      ],
+      [
+       "~",
+       68.0421,
+       18.5559
+      ],
+      [
+       "~",
+       68.0457,
+       18.5463
+      ],
+      [
+       "~",
+       68.0493,
+       18.5366
+      ],
+      [
+       "~",
+       68.0601,
+       18.5269
+      ],
+      [
+       "~",
+       68.089,
+       18.5366
+      ],
+      [
+       "~",
+       68.0926,
+       18.5269
+      ],
+      [
+       "~",
+       68.1179,
+       18.5173
+      ],
+      [
+       "~",
+       68.1539,
+       18.4399
+      ],
+      [
+       "~",
+       68.1864,
+       18.4883
+      ],
+      [
+       "~",
+       68.2116,
+       18.5559
+      ],
+      [
+       "~",
+       68.2549,
+       18.5463
+      ],
+      [
+       "~",
+       68.2946,
+       18.6236
+      ],
+      [
+       "~",
+       68.3487,
+       18.7686
+      ],
+      [
+       "Abisko",
+       68.356,
+       18.783
+      ],
+      [
+       "~",
+       68.3271,
+       19.4937
+      ],
+      [
+       "~",
+       68.309,
+       19.542
+      ],
+      [
+       "~",
+       68.3054,
+       19.5517
+      ],
+      [
+       "~",
+       68.3018,
+       19.571
+      ],
+      [
+       "Torneträsk",
+       68.3,
+       19.7
+      ],
+      [
+       "~",
+       68.2693,
+       19.6967
+      ],
+      [
+       "~",
+       67.905,
+       20.5087
+      ],
+      [
+       "Icehotel Jukkasjärvi",
+       67.85,
+       20.596
+      ],
+      "ESNQ"
+     ],
+     "review": "Automatikus terepkovetes (terrain_route) – az eredeti mellett, valassz: eredeti / auto."
+    },
+    {
      "id": "loop-javitott",
      "kind": "loop",
      "kt": 120,
@@ -41702,6 +44268,117 @@
       ],
       "UDYZ"
      ]
+    },
+    {
+     "id": "loop-auto",
+     "kind": "loop",
+     "kt": 110,
+     "alt_ft": 11500,
+     "stol": false,
+     "label": {
+      "en": "Ararat loop (auto)",
+      "hu": "Ararát-kör (auto)",
+      "de": "Ararat-Runde (auto)",
+      "es": "Circuito del Ararat (auto)",
+      "fr": "Boucle de l'Ararat (auto)",
+      "it": "Giro dell'Ararat (auto)",
+      "pl": "Pętla Araratu (auto)",
+      "ru": "Араратский круг (auto)",
+      "sk": "Okruh Araratom (auto)",
+      "zh": "亚拉腊环线 (auto)"
+     },
+     "desc": {
+      "en": "Khor Virap, Garni, Geghard, Lake Sevan's Sevanavank and the Yerevan Cascade.",
+      "hu": "Khor Virap, Garni, Geghard, a Sevan-tó Sevanavank kolostora és a jereváni Kaszkád.",
+      "de": "Chor Virap, Garni, Geghard, Sevanavank am Sewansee und die Kaskade von Jerewan.",
+      "es": "Khor Virap, Garni, Geghard, el Sevanavank del lago Sevan y la Cascada de Ereván.",
+      "fr": "Khor Virap, Garni, Geghard, Sevanavank sur le lac Sevan et la Cascade d'Erevan.",
+      "it": "Khor Virap, Garni, Geghard, Sevanavank sul lago Sevan e la Cascade di Erevan.",
+      "pl": "Chor Wirap, Garni, Geghard, Sevanavank nad jeziorem Sewan i Kaskada w Erywaniu.",
+      "ru": "Хор-Вирап, Гарни, Гегард, Севанаванк на озере Севан и Ереванский каскад.",
+      "sk": "Khor Virap, Garni, Geghard, Sevanavank pri jazere Sevan a Jerevanská kaskáda.",
+      "zh": "霍尔维拉普、加尼、格哈尔德、塞凡湖的塞凡修道院和埃里温瀑布阶梯。"
+     },
+     "pts": [
+      "UDYZ",
+      [
+       "Khor Virap",
+       39.879,
+       44.578
+      ],
+      [
+       "~",
+       40.0672,
+       44.6058
+      ],
+      [
+       "~",
+       40.107,
+       44.6719
+      ],
+      [
+       "~",
+       40.1178,
+       44.7144
+      ],
+      [
+       "~",
+       40.1142,
+       44.7238
+      ],
+      [
+       "Temple of Garni",
+       40.112,
+       44.73
+      ],
+      [
+       "~",
+       40.1142,
+       44.7238
+      ],
+      [
+       "~",
+       40.1286,
+       44.7522
+      ],
+      [
+       "~",
+       40.1359,
+       44.7711
+      ],
+      [
+       "Geghard Monastery",
+       40.1353,
+       44.7962
+      ],
+      [
+       "~",
+       40.2551,
+       44.7947
+      ],
+      [
+       "~",
+       40.3853,
+       44.875
+      ],
+      [
+       "Sevanavank",
+       40.559,
+       45.012
+      ],
+      [
+       "~",
+       40.331,
+       44.6861
+      ],
+      [
+       "Yerevan Cascade",
+       40.192,
+       44.516
+      ],
+      "UDYZ"
+     ],
+     "review": "Automatikus terepkovetes (terrain_route) – az eredeti mellett, valassz: eredeti / auto."
     }
    ],
    "pois": [],
@@ -41836,6 +44513,157 @@
       ],
       "UTSS"
      ]
+    },
+    {
+     "id": "loop-auto",
+     "kind": "loop",
+     "kt": 100,
+     "alt_ft": 8500,
+     "stol": false,
+     "label": {
+      "en": "Silk Road loop (auto)",
+      "hu": "Selyemút-kör (auto)",
+      "de": "Seidenstraßen-Runde (auto)",
+      "es": "Circuito de la Ruta de la Seda (auto)",
+      "fr": "Boucle de la route de la Soie (auto)",
+      "it": "Giro della Via della Seta (auto)",
+      "pl": "Pętla Jedwabnego Szlaku (auto)",
+      "ru": "Круг по Шёлковому пути (auto)",
+      "sk": "Okruh Hodvábnou cestou (auto)",
+      "zh": "丝绸之路环线 (auto)"
+     },
+     "desc": {
+      "en": "The Registan, Gur-e-Amir, Shah-i-Zinda, the Ulugh Beg Observatory and Shakhrisabz.",
+      "hu": "A Regisztán, a Gur-i Emir, a Shah-i-Zinda, az Ulugh Beg-obszervatórium és Shahrisabz.",
+      "de": "Der Registan, Gur-Emir, Schah-i-Sinda, das Observatorium Ulugh Beg und Schahrisabz.",
+      "es": "El Registán, Gur-e-Amir, Shah-i-Zinda, el Observatorio de Ulugh Beg y Shakhrisabz.",
+      "fr": "Le Registan, Gur-e-Amir, Shah-i-Zinda, l'observatoire d'Ulugh Beg et Chakhrisabz.",
+      "it": "Il Registan, Gur-e-Amir, Shah-i-Zinda, l'Osservatorio di Ulugh Beg e Shakhrisabz.",
+      "pl": "Registan, Gur-e-Amir, Szah-i-Zinda, Obserwatorium Ulugbeka i Szahrisabz.",
+      "ru": "Регистан, Гур-Эмир, Шахи-Зинда, обсерватория Улугбека и Шахрисабз.",
+      "sk": "Registan, Gur-e Amir, Šáh-i Zinda, Observatórium Uluga Bega a Šachrisabz.",
+      "zh": "雷吉斯坦、帖木儿陵、沙欣达陵墓群、兀鲁伯天文台和沙赫里萨布兹。"
+     },
+     "pts": [
+      "UTSS",
+      [
+       "Ulugh Beg Observatory",
+       39.674,
+       66.998
+      ],
+      [
+       "Shah-i-Zinda",
+       39.664,
+       66.989
+      ],
+      [
+       "Registan",
+       39.6545,
+       66.9753
+      ],
+      [
+       "Gur-e-Amir",
+       39.648,
+       66.969
+      ],
+      [
+       "~",
+       39.412,
+       67.0061
+      ],
+      [
+       "~",
+       39.3432,
+       66.9825
+      ],
+      [
+       "~",
+       39.3251,
+       66.9872
+      ],
+      [
+       "~",
+       39.3215,
+       66.9872
+      ],
+      [
+       "~",
+       39.3179,
+       66.9825
+      ],
+      [
+       "~",
+       39.3143,
+       66.9731
+      ],
+      [
+       "~",
+       39.3143,
+       66.9495
+      ],
+      [
+       "~",
+       39.3107,
+       66.9448
+      ],
+      [
+       "~",
+       39.3071,
+       66.9401
+      ],
+      [
+       "~",
+       39.2347,
+       66.9024
+      ],
+      [
+       "~",
+       39.2238,
+       66.9071
+      ],
+      [
+       "Ak-Saray Palace",
+       39.057,
+       66.835
+      ],
+      [
+       "~",
+       39.26,
+       66.9212
+      ],
+      [
+       "~",
+       39.2926,
+       66.9259
+      ],
+      [
+       "~",
+       39.3071,
+       66.9401
+      ],
+      [
+       "~",
+       39.3107,
+       66.9448
+      ],
+      [
+       "~",
+       39.3143,
+       66.9542
+      ],
+      [
+       "~",
+       39.3143,
+       66.9778
+      ],
+      [
+       "~",
+       39.3179,
+       66.9825
+      ],
+      "UTSS"
+     ],
+     "review": "Automatikus terepkovetes (terrain_route) – az eredeti mellett, valassz: eredeti / auto."
     }
    ],
    "pois": [],
@@ -44336,7 +47164,18 @@
      ]
     }
    ],
-   "pois": [],
+   "pois": [
+    [
+     "Mount Sinai",
+     28.4759,
+     33.8507
+    ],
+    [
+     "St Catherine's Monastery",
+     28.6055,
+     34.0737
+    ]
+   ],
    "kw": "Sínai-hegy Sínai hegy Mózes Szent Katalin-kolostor Szent Katalin kolostor Sínai Kék lyuk, Dahab Dahab Blue Hole Tiran-sziget Tiran sziget Sarm Ras Mohammed Ras Mohammed Nemzeti Park korall Naama-öböl Naama Bay Sarm el-Sejk",
    "img": "Mount Sinai|Ras Mohammed National Park"
   },
@@ -47700,6 +50539,11 @@
      "Mount St. Helens",
      46.1912,
      -122.1944
+    ],
+    [
+     "Multnomah Falls",
+     45.576,
+     -122.115
     ]
    ],
    "kw": "Portland látképe Portland belváros Oregon Multnomah-vízesés Multnomah Falls Columbia szurdok Mount Hood Mount Hood vulkán Oregon Mount St. Helens Mount St Helens vulkán",
@@ -48371,7 +51215,18 @@
      "hi_alt": true
     }
    ],
-   "pois": [],
+   "pois": [
+    [
+     "El Misti",
+     -16.2805,
+     -71.4334
+    ],
+    [
+     "Colca Canyon",
+     -15.605,
+     -71.893
+    ]
+   ],
    "kw": "Arequipa főtere Arequipa Plaza de Armas El Misti Misti vulkán Arequipa Chachani Chachani vulkán Arequipa Colca-kanyon Colca kanyon Cruz del Condor",
    "img": "Colca Canyon|Arequipa"
   },
@@ -48742,6 +51597,292 @@
       "GMTT"
      ],
      "review": "2. kör – eredeti útvonal – mellette a javított (-javitott), válassz"
+    },
+    {
+     "id": "loop-auto",
+     "kind": "loop",
+     "kt": 100,
+     "alt_ft": 4000,
+     "stol": false,
+     "label": {
+      "en": "Strait of Gibraltar loop (auto)",
+      "hu": "Gibraltári-szoros kör (auto)",
+      "de": "Straße-von-Gibraltar-Runde (auto)",
+      "es": "Circuito del estrecho de Gibraltar (auto)",
+      "fr": "Boucle du détroit de Gibraltar (auto)",
+      "it": "Giro dello Stretto di Gibilterra (auto)",
+      "pl": "Pętla Cieśniny Gibraltarskiej (auto)",
+      "ru": "Круг по Гибралтарскому проливу (auto)",
+      "sk": "Okruh Gibraltárskym prielivom (auto)",
+      "zh": "直布罗陀海峡环线 (auto)"
+     },
+     "desc": {
+      "en": "Cap Spartel, the Caves of Hercules, Jebel Musa and Chefchaouen.",
+      "hu": "Cap Spartel, a Herkules-barlangok, a Jebel Musa és Chefchaouen.",
+      "de": "Cap Spartel, die Herkulesgrotten, Dschebel Musa und Chefchaouen.",
+      "es": "Cabo Espartel, las Grutas de Hércules, Yebel Musa y Chefchaouen.",
+      "fr": "Cap Spartel, grottes d'Hercule, Jebel Musa et Chefchaouen.",
+      "it": "Capo Spartel, le Grotte di Ercole, Jebel Musa e Chefchaouen.",
+      "pl": "Cap Spartel, Jaskinie Herkulesa, Dżabal Musa i Szafszawan.",
+      "ru": "Мыс Спартель, Геркулесовы пещеры, Джебель-Муса и Шефшауэн.",
+      "sk": "Cap Spartel, Herkulove jaskyne, Jebel Musa a Chefchaouen.",
+      "zh": "斯帕特尔角、海格力斯洞穴、穆萨山和舍夫沙万。"
+     },
+     "pts": [
+      "GMTT",
+      [
+       "~",
+       35.4968,
+       -5.5786
+      ],
+      [
+       "~",
+       35.4679,
+       -5.5698
+      ],
+      [
+       "~",
+       35.4571,
+       -5.552
+      ],
+      [
+       "~",
+       35.4391,
+       -5.5298
+      ],
+      [
+       "~",
+       35.4283,
+       -5.521
+      ],
+      [
+       "~",
+       35.4031,
+       -5.521
+      ],
+      [
+       "~",
+       35.3923,
+       -5.5077
+      ],
+      [
+       "~",
+       35.3742,
+       -5.4811
+      ],
+      [
+       "~",
+       35.3634,
+       -5.4766
+      ],
+      [
+       "~",
+       35.3598,
+       -5.4722
+      ],
+      [
+       "~",
+       35.3562,
+       -5.4678
+      ],
+      [
+       "~",
+       35.3526,
+       -5.4633
+      ],
+      [
+       "~",
+       35.349,
+       -5.4589
+      ],
+      [
+       "~",
+       35.3274,
+       -5.4456
+      ],
+      [
+       "~",
+       35.3202,
+       -5.4367
+      ],
+      [
+       "~",
+       35.3166,
+       -5.4278
+      ],
+      [
+       "~",
+       35.2949,
+       -5.4101
+      ],
+      [
+       "~",
+       35.2517,
+       -5.4057
+      ],
+      [
+       "~",
+       35.2085,
+       -5.3525
+      ],
+      [
+       "~",
+       35.1616,
+       -5.2815
+      ],
+      [
+       "~",
+       35.1652,
+       -5.2638
+      ],
+      [
+       "Chefchaouen",
+       35.1688,
+       -5.2636
+      ],
+      [
+       "~",
+       35.1616,
+       -5.2771
+      ],
+      [
+       "~",
+       35.1652,
+       -5.2859
+      ],
+      [
+       "~",
+       35.2589,
+       -5.348
+      ],
+      [
+       "~",
+       35.2697,
+       -5.3525
+      ],
+      [
+       "~",
+       35.3526,
+       -5.3569
+      ],
+      [
+       "~",
+       35.3706,
+       -5.3658
+      ],
+      [
+       "~",
+       35.3995,
+       -5.3658
+      ],
+      [
+       "~",
+       35.4139,
+       -5.3835
+      ],
+      [
+       "~",
+       35.6445,
+       -5.4988
+      ],
+      [
+       "~",
+       35.7887,
+       -5.4944
+      ],
+      [
+       "~",
+       35.8175,
+       -5.4722
+      ],
+      [
+       "~",
+       35.8283,
+       -5.4545
+      ],
+      [
+       "~",
+       35.8391,
+       -5.45
+      ],
+      [
+       "~",
+       35.8463,
+       -5.4456
+      ],
+      [
+       "~",
+       35.85,
+       -5.45
+      ],
+      [
+       "~",
+       35.8536,
+       -5.45
+      ],
+      [
+       "~",
+       35.8572,
+       -5.4456
+      ],
+      [
+       "~",
+       35.8608,
+       -5.4412
+      ],
+      [
+       "~",
+       35.8716,
+       -5.4367
+      ],
+      [
+       "Jebel Musa",
+       35.886,
+       -5.438
+      ],
+      [
+       "~",
+       35.8824,
+       -5.4456
+      ],
+      [
+       "~",
+       35.868,
+       -5.4633
+      ],
+      [
+       "~",
+       35.8175,
+       -5.7383
+      ],
+      [
+       "Tangier Medina",
+       35.787,
+       -5.813
+      ],
+      [
+       "Cap Spartel",
+       35.79,
+       -5.921
+      ],
+      [
+       "~",
+       35.7887,
+       -5.929
+      ],
+      [
+       "~",
+       35.7671,
+       -5.9334
+      ],
+      [
+       "Caves of Hercules",
+       35.76,
+       -5.938
+      ],
+      "GMTT"
+     ],
+     "review": "Automatikus terepkovetes (terrain_route) – az eredeti mellett, valassz: eredeti / auto."
     },
     {
      "id": "loop-javitott",
@@ -49907,6 +53048,117 @@
       ],
       "NZFX"
      ]
+    },
+    {
+     "id": "dry-auto",
+     "kind": "loop",
+     "kt": 120,
+     "alt_ft": 6000,
+     "stol": false,
+     "label": {
+      "en": "Dry Valleys (auto)",
+      "hu": "Száraz-völgyek (auto)",
+      "de": "Trockentäler (auto)",
+      "es": "Valles Secos (auto)",
+      "fr": "Vallées sèches (auto)",
+      "it": "Valli Secche (auto)",
+      "pl": "Suche Doliny (auto)",
+      "ru": "Сухие долины (auto)",
+      "sk": "Suché doliny (auto)",
+      "zh": "干谷 (auto)"
+     },
+     "desc": {
+      "en": "Scott Base, Mount Erebus, the Taylor Valley and the Canada Glacier.",
+      "hu": "Scott Base, az Erebus-hegy, a Taylor-völgy és a Canada-gleccser.",
+      "de": "Scott Base, Mount Erebus, das Taylor-Tal und der Canada-Gletscher.",
+      "es": "Base Scott, monte Erebus, valle Taylor y glaciar Canada.",
+      "fr": "Base Scott, mont Erebus, vallée Taylor et glacier Canada.",
+      "it": "Base Scott, Monte Erebus, la Taylor Valley e il ghiacciaio Canada.",
+      "pl": "Scott Base, Mount Erebus, dolina Taylora i lodowiec Canada.",
+      "ru": "База Скотт, гора Эребус, долина Тейлор и ледник Канада.",
+      "sk": "Scott Base, Mount Erebus, dolina Taylor a ľadovec Canada.",
+      "zh": "斯科特基地、埃里伯斯火山、泰勒谷和加拿大冰川。"
+     },
+     "pts": [
+      "NZFX",
+      [
+       "~",
+       -77.8804,
+       166.5491
+      ],
+      [
+       "~",
+       -77.8767,
+       166.5321
+      ],
+      [
+       "~",
+       -77.8731,
+       166.515
+      ],
+      [
+       "~",
+       -77.7828,
+       165.7477
+      ],
+      [
+       "~",
+       -77.5662,
+       163.6162
+      ],
+      [
+       "~",
+       -77.5698,
+       163.4286
+      ],
+      [
+       "~",
+       -77.6203,
+       163.0535
+      ],
+      [
+       "Canada Glacier",
+       -77.615,
+       162.95
+      ],
+      [
+       "Taylor Valley",
+       -77.6,
+       163.0
+      ],
+      [
+       "~",
+       -77.5878,
+       163.4115
+      ],
+      [
+       "~",
+       -77.5589,
+       163.548
+      ],
+      [
+       "~",
+       -77.5662,
+       163.6162
+      ],
+      [
+       "Mount Erebus",
+       -77.5768,
+       167.0448
+      ],
+      [
+       "Scott Base",
+       -77.849,
+       166.769
+      ],
+      [
+       "~",
+       -77.8912,
+       166.822
+      ],
+      "NZFX"
+     ],
+     "review": "Automatikus terepkovetes (terrain_route) – az eredeti mellett, valassz: eredeti / auto."
     }
    ],
    "pois": [
@@ -52590,6 +55842,167 @@
       ],
       "OISS"
      ]
+    },
+    {
+     "id": "loop-auto",
+     "kind": "loop",
+     "kt": 100,
+     "alt_ft": 9500,
+     "stol": false,
+     "label": {
+      "en": "Persian empire loop (auto)",
+      "hu": "Perzsa birodalom kör (auto)",
+      "de": "Runde durch das Perserreich (auto)",
+      "es": "Ruta del imperio persa (auto)",
+      "fr": "Boucle de l'empire perse (auto)",
+      "it": "Anello dell'impero persiano (auto)",
+      "pl": "Pętla imperium perskiego (auto)",
+      "ru": "Маршрут по Персидской империи (auto)",
+      "sk": "Okruh perzskej ríše (auto)",
+      "zh": "波斯帝国环线 (auto)"
+     },
+     "desc": {
+      "en": "Persepolis, Naqsh-e Rustam, Pasargadae and Shiraz.",
+      "hu": "Perszepolisz, Naqsh-e Rustam, Pasargadai és Shiraz.",
+      "de": "Persepolis, Naqsch-e Rostam, Pasargadae und Schiras.",
+      "es": "Persépolis, Naqsh-e Rustam, Pasargada y Shiraz.",
+      "fr": "Persépolis, Naqsh-e Rostam, Pasargades et Chiraz.",
+      "it": "Persepoli, Naqsh-e Rustam, Pasargade e Shiraz.",
+      "pl": "Persepolis, Naksz-e Rustam, Pasargady i Sziraz.",
+      "ru": "Персеполь, Накше-Рустам, Пасаргады и Шираз.",
+      "sk": "Persepolis, Naqsh-e Rustam, Pasargady a Šíráz.",
+      "zh": "波斯波利斯、纳克什·鲁斯塔姆、帕萨尔加德与设拉子。"
+     },
+     "pts": [
+      "OISS",
+      [
+       "~",
+       29.6988,
+       52.5618
+      ],
+      [
+       "~",
+       29.7024,
+       52.5618
+      ],
+      [
+       "~",
+       29.7314,
+       52.5868
+      ],
+      [
+       "~",
+       29.764,
+       52.6869
+      ],
+      [
+       "~",
+       29.9775,
+       52.8996
+      ],
+      [
+       "~",
+       29.9702,
+       53.0665
+      ],
+      [
+       "~",
+       29.9992,
+       53.0915
+      ],
+      [
+       "~",
+       30.0354,
+       53.104
+      ],
+      [
+       "~",
+       30.1186,
+       53.1666
+      ],
+      [
+       "~",
+       30.1331,
+       53.1749
+      ],
+      [
+       "Pasargadae",
+       30.195,
+       53.167
+      ],
+      [
+       "~",
+       30.1331,
+       53.1749
+      ],
+      [
+       "~",
+       30.0318,
+       53.104
+      ],
+      [
+       "~",
+       30.0173,
+       53.0957
+      ],
+      [
+       "~",
+       29.9847,
+       53.0832
+      ],
+      [
+       "~",
+       29.9666,
+       53.0582
+      ],
+      [
+       "Naqsh-e Rustam",
+       29.989,
+       52.875
+      ],
+      [
+       "~",
+       29.9377,
+       52.8871
+      ],
+      [
+       "Persepolis",
+       29.935,
+       52.892
+      ],
+      [
+       "~",
+       29.7567,
+       52.6744
+      ],
+      [
+       "~",
+       29.7205,
+       52.5785
+      ],
+      [
+       "~",
+       29.6952,
+       52.5576
+      ],
+      [
+       "~",
+       29.6445,
+       52.5701
+      ],
+      [
+       "~",
+       29.6301,
+       52.5534
+      ],
+      [
+       "Eram Garden",
+       29.633,
+       52.528
+      ],
+      "OISS"
+     ],
+     "review": "Automatikus terepkovetes (terrain_route) – az eredeti mellett, valassz: eredeti / auto."
     }
    ],
    "pois": [],
@@ -53845,7 +57258,18 @@
      "review": "2. kör – javított változat (146°-os fordulóval) – az eredetivel együtt, válassz"
     }
    ],
-   "pois": [],
+   "pois": [
+    [
+     "Drepung Monastery",
+     29.697,
+     91.053
+    ],
+    [
+     "Yamdrok Lake",
+     28.983,
+     90.45
+    ]
+   ],
    "kw": "Drepung kolostor Drepung kolostor Lhásza Potala-palota Potala palota Lhásza Samye kolostor Samye kolostor Tibet Yamdrok-tó Yamdrok tó Tibet",
    "img": "Potala Palace|Yamdrok Lake",
    "new": true
@@ -56152,6 +59576,177 @@
       "PAJN"
      ],
      "review": "2. kör – eredeti útvonal – mellette a javított (-javitott), válassz"
+    },
+    {
+     "id": "long-auto",
+     "kind": "loop",
+     "kt": 110,
+     "alt_ft": 5000,
+     "stol": false,
+     "label": {
+      "en": "Inside Passage loop (auto)",
+      "hu": "Belső-átjáró kör (auto)",
+      "de": "Inside-Passage-Runde (auto)",
+      "es": "Ruta del Paso Interior (auto)",
+      "fr": "Boucle du Passage intérieur (auto)",
+      "it": "Anello dell'Inside Passage (auto)",
+      "pl": "Pętla Inside Passage (auto)",
+      "ru": "Маршрут по Внутреннему проходу (auto)",
+      "sk": "Okruh Inside Passage (auto)",
+      "zh": "内湾航道环线 (auto)"
+     },
+     "desc": {
+      "en": "Mendenhall, Tracy Arm, Eldred Rock and Haines.",
+      "hu": "Mendenhall, Tracy Arm, Eldred Rock és Haines.",
+      "de": "Mendenhall, Tracy Arm, Eldred Rock und Haines.",
+      "es": "Mendenhall, Tracy Arm, Eldred Rock y Haines.",
+      "fr": "Mendenhall, Tracy Arm, Eldred Rock et Haines.",
+      "it": "Mendenhall, Tracy Arm, Eldred Rock e Haines.",
+      "pl": "Mendenhall, Tracy Arm, Eldred Rock i Haines.",
+      "ru": "Менденхолл, Трейси-Арм, Элдред-Рок и Хейнс.",
+      "sk": "Mendenhall, Tracy Arm, Eldred Rock a Haines.",
+      "zh": "门登霍尔、特蕾西峡湾、埃尔德雷德岩与黑恩斯。"
+     },
+     "pts": [
+      "PAJN",
+      [
+       "~",
+       58.3134,
+       -134.4555
+      ],
+      [
+       "~",
+       58.1728,
+       -134.1791
+      ],
+      [
+       "~",
+       57.935,
+       -133.9511
+      ],
+      [
+       "~",
+       57.8341,
+       -133.7783
+      ],
+      [
+       "~",
+       57.7872,
+       -133.7507
+      ],
+      [
+       "~",
+       57.7692,
+       -133.6816
+      ],
+      [
+       "Tracy Arm Fjord",
+       57.78,
+       -133.55
+      ],
+      [
+       "~",
+       57.7836,
+       -133.7507
+      ],
+      [
+       "~",
+       57.9782,
+       -134.1238
+      ],
+      [
+       "~",
+       58.0215,
+       -134.1722
+      ],
+      [
+       "~",
+       58.2233,
+       -134.5523
+      ],
+      [
+       "~",
+       58.2305,
+       -134.5868
+      ],
+      [
+       "~",
+       58.2341,
+       -134.5937
+      ],
+      [
+       "~",
+       58.2377,
+       -134.6007
+      ],
+      [
+       "~",
+       58.5404,
+       -134.9393
+      ],
+      [
+       "~",
+       58.8504,
+       -135.1811
+      ],
+      [
+       "Haines",
+       59.236,
+       -135.444
+      ],
+      [
+       "~",
+       59.1891,
+       -135.4161
+      ],
+      [
+       "~",
+       59.1747,
+       -135.3953
+      ],
+      [
+       "~",
+       59.1171,
+       -135.2917
+      ],
+      [
+       "Eldred Rock Lighthouse",
+       58.97,
+       -135.22
+      ],
+      [
+       "~",
+       58.663,
+       -135.0913
+      ],
+      [
+       "~",
+       58.3747,
+       -134.725
+      ],
+      [
+       "~",
+       58.3783,
+       -134.6767
+      ],
+      [
+       "~",
+       58.4287,
+       -134.5523
+      ],
+      [
+       "Mendenhall Glacier",
+       58.435,
+       -134.547
+      ],
+      [
+       "~",
+       58.3638,
+       -134.5799
+      ],
+      "PAJN"
+     ],
+     "review": "Automatikus terepkovetes (terrain_route) – az eredeti mellett, valassz: eredeti / auto."
     },
     {
      "id": "long-javitott",
@@ -65434,6 +69029,11 @@
      "Icy Strait Point",
      58.1194,
      -135.4519
+    ],
+    [
+     "Margerie Glacier",
+     58.9,
+     -137.1
     ]
    ],
    "new": true,
@@ -67295,6 +70895,327 @@
      "review": "2. kör – eredeti útvonal – mellette a javított (-javitott), válassz"
     },
     {
+     "id": "loop-auto",
+     "kind": "loop",
+     "kt": 100,
+     "alt_ft": 5500,
+     "stol": true,
+     "label": {
+      "en": "Gold Rush loop (auto)",
+      "hu": "Aranyláz-kör (auto)",
+      "de": "Goldrausch-Runde (auto)",
+      "es": "Circuito de la fiebre del oro (auto)",
+      "fr": "Boucle de la ruée vers l'or (auto)",
+      "it": "Giro della corsa all'oro (auto)",
+      "pl": "Pętla Gorączki Złota (auto)",
+      "ru": "Маршрут золотой лихорадки (auto)",
+      "sk": "Okruh zlatej horúčky (auto)",
+      "zh": "淘金热环线 (auto)"
+     },
+     "desc": {
+      "en": "White Pass, Chilkoot Pass, Davidson Glacier and Haines.",
+      "hu": "White Pass, Chilkoot-hágó, Davidson-gleccser és Haines.",
+      "de": "White Pass, Chilkoot Pass, Davidson-Gletscher und Haines.",
+      "es": "Paso White, paso Chilkoot, glaciar Davidson y Haines.",
+      "fr": "White Pass, Chilkoot Pass, glacier Davidson et Haines.",
+      "it": "White Pass, Chilkoot Pass, Ghiacciaio Davidson e Haines.",
+      "pl": "White Pass, Chilkoot Pass, lodowiec Davidson i Haines.",
+      "ru": "Уайт-Пасс, перевал Чилкут, ледник Дэвидсон и Хейнс.",
+      "sk": "White Pass, Chilkoot Pass, ľadovec Davidson a Haines.",
+      "zh": "白山口、奇尔库特山口、戴维森冰川和黑恩斯。"
+     },
+     "pts": [
+      "PAGY",
+      [
+       "~",
+       59.4755,
+       -135.293
+      ],
+      [
+       "~",
+       59.49,
+       -135.2717
+      ],
+      [
+       "~",
+       59.4936,
+       -135.2646
+      ],
+      [
+       "~",
+       59.4972,
+       -135.2575
+      ],
+      [
+       "~",
+       59.5008,
+       -135.2504
+      ],
+      [
+       "~",
+       59.5153,
+       -135.2504
+      ],
+      [
+       "~",
+       59.5189,
+       -135.2432
+      ],
+      [
+       "~",
+       59.5225,
+       -135.2361
+      ],
+      [
+       "~",
+       59.5261,
+       -135.229
+      ],
+      [
+       "~",
+       59.5297,
+       -135.2219
+      ],
+      [
+       "~",
+       59.5333,
+       -135.2148
+      ],
+      [
+       "~",
+       59.5406,
+       -135.2077
+      ],
+      [
+       "~",
+       59.5442,
+       -135.2006
+      ],
+      [
+       "~",
+       59.5586,
+       -135.1935
+      ],
+      [
+       "~",
+       59.5622,
+       -135.1935
+      ],
+      [
+       "~",
+       59.5658,
+       -135.1864
+      ],
+      [
+       "~",
+       59.5695,
+       -135.1935
+      ],
+      [
+       "~",
+       59.5731,
+       -135.1935
+      ],
+      [
+       "~",
+       59.602,
+       -135.1864
+      ],
+      [
+       "~",
+       59.6056,
+       -135.1793
+      ],
+      [
+       "~",
+       59.6128,
+       -135.1722
+      ],
+      [
+       "~",
+       59.6164,
+       -135.165
+      ],
+      [
+       "White Pass",
+       59.6167,
+       -135.15
+      ],
+      [
+       "~",
+       59.6092,
+       -135.1793
+      ],
+      [
+       "~",
+       59.5803,
+       -135.1935
+      ],
+      [
+       "~",
+       59.5731,
+       -135.1935
+      ],
+      [
+       "~",
+       59.5695,
+       -135.1935
+      ],
+      [
+       "~",
+       59.5658,
+       -135.1864
+      ],
+      [
+       "~",
+       59.5622,
+       -135.1935
+      ],
+      [
+       "~",
+       59.5514,
+       -135.1935
+      ],
+      [
+       "~",
+       59.5478,
+       -135.2006
+      ],
+      [
+       "~",
+       59.5369,
+       -135.2077
+      ],
+      [
+       "~",
+       59.5333,
+       -135.2148
+      ],
+      [
+       "~",
+       59.5297,
+       -135.2219
+      ],
+      [
+       "~",
+       59.5261,
+       -135.229
+      ],
+      [
+       "~",
+       59.5225,
+       -135.2361
+      ],
+      [
+       "~",
+       59.5189,
+       -135.2432
+      ],
+      [
+       "~",
+       59.5116,
+       -135.2504
+      ],
+      [
+       "~",
+       59.5008,
+       -135.2504
+      ],
+      [
+       "~",
+       59.4972,
+       -135.2575
+      ],
+      [
+       "~",
+       59.4936,
+       -135.2646
+      ],
+      [
+       "~",
+       59.49,
+       -135.2717
+      ],
+      [
+       "~",
+       59.4755,
+       -135.293
+      ],
+      [
+       "~",
+       59.461,
+       -135.3143
+      ],
+      [
+       "~",
+       59.4285,
+       -135.3499
+      ],
+      [
+       "~",
+       59.237,
+       -135.4139
+      ],
+      [
+       "~",
+       59.1647,
+       -135.4921
+      ],
+      [
+       "~",
+       59.1611,
+       -135.4992
+      ],
+      [
+       "~",
+       59.1575,
+       -135.4921
+      ],
+      [
+       "~",
+       59.1539,
+       -135.4921
+      ],
+      [
+       "~",
+       59.1503,
+       -135.4921
+      ],
+      [
+       "~",
+       59.1539,
+       -135.4921
+      ],
+      [
+       "~",
+       59.1575,
+       -135.4921
+      ],
+      [
+       "~",
+       59.1611,
+       -135.4992
+      ],
+      [
+       "~",
+       59.1756,
+       -135.4707
+      ],
+      [
+       "~",
+       59.3093,
+       -135.3854
+      ],
+      [
+       "~",
+       59.4394,
+       -135.3428
+      ],
+      "PAGY"
+     ],
+     "review": "Automatikus terepkovetes (terrain_route) – az eredeti mellett, valassz: eredeti / auto."
+    },
+    {
      "id": "loop-javitott",
      "kind": "loop",
      "kt": 100,
@@ -67401,6 +71322,11 @@
      "~=",
      59.5448,
      -135.256
+    ],
+    [
+     "Davidson Glacier",
+     59.15,
+     -135.5
     ]
    ],
    "new": true,
@@ -68386,7 +72312,13 @@
      ]
     }
    ],
-   "pois": [],
+   "pois": [
+    [
+     "Kanjiroba",
+     29.5333,
+     82.7667
+    ]
+   ],
    "new": true,
    "kw": "",
    "img": "Rara Lake|Jumla"
