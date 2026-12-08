@@ -5115,7 +5115,7 @@ RADIO_VARS = {"com1a": "COM_ACTIVE_FREQUENCY:1", "com1s": "COM_STANDBY_FREQUENCY
               "nav1a": "NAV_ACTIVE_FREQUENCY:1", "nav1s": "NAV_STANDBY_FREQUENCY:1", "nav2a": "NAV_ACTIVE_FREQUENCY:2", "nav2s": "NAV_STANDBY_FREQUENCY:2",
               "adf": "ADF_ACTIVE_FREQUENCY:1", "mb": "KOHLSMAN_SETTING_MB:1", "hg": "KOHLSMAN_SETTING_HG:1", "xpdr": "TRANSPONDER_CODE:1",
               "xst": "TRANSPONDER_STATE:1", "rxall": "COM_RECEIVE_ALL", "tx1": "COM_TRANSMIT:1", "tx2": "COM_TRANSMIT:2"}
-SIM_EV_OK = re.compile(r"^(COM[12]?_|COM_|NAV[12]_|ADF_|KOHLSMAN_|BAROMETRIC|XPNDR_|TRANSPONDER_)[A-Z0-9_]*$")
+SIM_EV_OK = re.compile(r"^(COM[12]?_|COM_|NAV[12]_|ADF_|KOHLSMAN_|BAROMETRIC|XPNDR_|TRANSPONDER_|HEADING_BUG_|AP_SPD_VAR_|AP_ALT_VAR_|AP_VS_VAR_)[A-Z0-9_]*$")
 SIM_SET_OK = ("TRANSPONDER_STATE:1",)
 BARO_PREV = [None]
 
@@ -5150,6 +5150,27 @@ def sim_radio_state():
     out["rxall"] = bool(raw.get("rxall"))
     out["mic"] = 2 if raw.get("tx2") and not raw.get("tx1") else 1
     out["raw"] = {k: raw[k] for k in ("adf", "xpdr", "xst")}
+    return out
+
+
+AP_VARS = {"hdgbug": "AUTOPILOT_HEADING_LOCK_DIR", "hdg": "HEADING_INDICATOR", "spdbug": "AUTOPILOT_AIRSPEED_HOLD_VAR",
+           "ias": "AIRSPEED_INDICATED", "altbug": "AUTOPILOT_ALTITUDE_LOCK_VAR", "alt": "INDICATED_ALTITUDE",
+           "vs": "VERTICAL_SPEED", "flc": "AUTOPILOT_FLIGHT_LEVEL_CHANGE", "hg": "KOHLSMAN_SETTING_HG:1", "mb": "KOHLSMAN_SETTING_MB:1"}
+
+
+def sim_ap_state():
+    """Autopilot-tarcsak (HDG/SPD/ALT/BARO) elo ertekei."""
+    with SIMX_LOCK:
+        rr = SIMX["rr"]
+        if rr is None:
+            return {"ok": False, "error": "nincs szimulátor-kapcsolat"}
+        out = {"ok": True}
+        for k, name in AP_VARS.items():
+            try:
+                v = rr.get(name)
+                out[k] = None if v is None else round(float(v), 3)
+            except Exception:
+                out[k] = None
     return out
 
 
@@ -18522,6 +18543,8 @@ class Handler(BaseHTTPRequestHandler):
                     self._json({"ok": True, "n": UI_SEQ[0]})
             elif path == "/api/sim/radio":
                 self._json(sim_radio_state())
+            elif path == "/api/sim/ap":
+                self._json(sim_ap_state())
             elif path == "/api/sim/ev":
                 self._json(sim_event(str(q.get("e", "")), q.get("v") if q.get("v") not in (None, "") else None))
             elif path == "/api/sim/set":
