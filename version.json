@@ -1,5 +1,5 @@
 {
-  "version": 917,
+  "version": 918,
   "notes": {
     "hu": "• Útlevél: minden országhoz, ahol felszálltál vagy leszálltál, egyedi pecsét jár, összesen 250. Követheted kontinensenként és mérföldkövenként, megnézheted térképen, és oklevélként képbe mentheted. Pecsétet csak valódi, legalább 30 perces repülés ad olyan helyeken, ahol leszálltál (a touch and go is számít, és a repülőtér nélküli leszállás is: síelős, vízi vagy szabadtéri; ilyenkor a helyzeted adja az országot). Repülj, gyűjtsd, oszd meg!\n• Pilot Book: ikonos gombok, a keresés mindig az éppen nyitott nézetben keres, rendezettebb margók. A repülés részleteinél feliratos gombbal megoszthatod képként, vagy elmentheted .pln útvonalként.\n• Az automatikus felolvasás a Beállítások › Megjelenés › Radar sugara szerint olvas (NM-ben és km-ben is látszik).\n• EFB: a Pilot Book és az Útlevél a szimulátor beépített EFB-jében is használható (a fájlt mentő vagy betöltő funkciók ott rejtve vannak).\n• Beállítások › Haladó › Személyes adatok: a repüléseid, helyeid, útvonalaid és beállításaid mentése és visszaállítása egyetlen fájlból.\n• Statisztika: áttekinthető nézet 7 nap / hónap / év / összes időszakkal, lapozással, gép szerinti szűréssel, ikonos adatcsempékkel, diagrammal és a repülések listájával. A kiválasztott időszak képként is megosztható, kérésre a szerzett pecsétekkel.\n• Pilótaprofil (fejléc, avatar ikon): becenév, avatar, rangok és XP, 90 trófea köztük rejtett poénokkal. A profil a mentésbe is bekerül.\n• Profil: a rangot a repült idő adja (1 / 3 / 10 / 50 / 100 / 250 / 500 / 1000 / 2000 óra), saját kép is feltölthető, az avatar rangjelzést kap.",
     "en": "• Passport: every country where you took off or landed earns its own stamp, 250 in total. Track your progress by continent and milestone, view it on a map and save it as a certificate image. A stamp is only earned by a real flight of at least 30 minutes, at places where you landed (touch and go counts too, and so do landings away from an airport, such as on skis, water or a bush strip: the country is determined from your position). Fly, collect, share!\n• Pilot Book: icon buttons, search always works in the view you have open, tidier margins. In the flight details, labelled buttons share the flight as an image or save it as a .pln route.\n• Auto-read follows the radius set in Settings › Appearance › Radar (shown in NM and km).\n• EFB: the Pilot Book and Passport also work in the in-sim EFB (functions that save or load files are hidden there).\n• Settings › Advanced › Personal data: back up and restore your flights, places, routes and settings from a single file.\n• Statistics: a clear view with 7 days / month / year / all-time periods, paging, filtering by aircraft, icon tiles, a chart and a list of flights. Share the selected period as an image, optionally with the stamps you earned.\n• Pilot profile (avatar icon in the header): nickname, avatar, ranks and XP, 90 trophies including hidden jokes. The profile is included in the backup.",
@@ -15,39 +15,39 @@
   "files": [
     {
       "path": "app.py",
-      "sha256": "d5c0659ddb8c063c11916702037f425e3579f28049785442ffc662cdf2df6142"
+      "sha256": "3d484c736d45e42a90f43ddca5e98b6b6bbeea8fe03658dc0cf7c0a899186db8"
     },
     {
       "path": "lang/de.json",
-      "sha256": "baa125a10eb684254459a5d4e7ea5b3928d23da0850633b3e1f96bc49560fc45"
+      "sha256": "d7ba2f879223d9fbf17343908ab8aef0b73028c3faf8e0faeb63b3a9f1c6de6d"
     },
     {
       "path": "lang/es.json",
-      "sha256": "85de2dc40f71049f3f6cd72d2b2d3bbf70b6a53e21b3faa2349a7ea4808006db"
+      "sha256": "d9fa88a624972bba93cbd5cec4c1f305f09763b5e7499eea40d28f2398595147"
     },
     {
       "path": "lang/fr.json",
-      "sha256": "ee01662ee77392e4ff50d9975e6cab269dad997768a2a79214c749917f413c70"
+      "sha256": "656d631142891a8bc06658c95f924cb20d2341275e3966f0d718252c60b1e904"
     },
     {
       "path": "lang/it.json",
-      "sha256": "e6509858a32287fc54fa2c4823d756b26d4c3000bfcd0d4215f5abd3d934674a"
+      "sha256": "2342c80ba44367560869f8babacb19ab6d9a546841e3cd8faadf02258eeb6120"
     },
     {
       "path": "lang/pl.json",
-      "sha256": "0207d8d67d8602e97c38128dd1390f2c5a1af159d0937b0e7408786d5bc3b390"
+      "sha256": "bf1c44b4d1c848c70f72eb16d5e10877e0f0b32bde701a322d5afc7fc9ed1bda"
     },
     {
       "path": "lang/ru.json",
-      "sha256": "1afcc0954c3cf2fed1155ccfc1ce27845a57cefd68afbe80e560e0cd228b5bf9"
+      "sha256": "c7012f20f402fb7734c3293d7a07ff4d3c7755bce85e8a9fe8fa6eaef65cf8a8"
     },
     {
       "path": "lang/sk.json",
-      "sha256": "f0f019415ce07218e1fca4f056f1f580387fd0288b611df097c0fbec9fd162d0"
+      "sha256": "a5617844426b1a0f38815c44cfa50548d52cf3772a912203242a511bd6817b70"
     },
     {
       "path": "lang/zh.json",
-      "sha256": "c59044ef9e87a8159e46086ac14a80a698d6978063ea6b98b42b10cdcc40d701"
+      "sha256": "7c1327001305995d43da944acf88118b0a0477efc9c24ef86a3f37d22ea3ec2f"
     },
     {
       "path": "data/airports_rwy.tsv.gz",
