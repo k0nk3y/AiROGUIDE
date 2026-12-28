@@ -8,3 +8,6 @@ tools/.dem/
 tools/.auto_done.json
 results/
 data/terrain_map/
+__pycache__/
+*.pyc
+airoguide_route_log.txt
